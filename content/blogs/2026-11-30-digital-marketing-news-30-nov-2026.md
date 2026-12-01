@@ -7,7 +7,7 @@
   "category": "Marketing News",
   "tags": ["digital marketing news", "google core update", "whatsapp business", "instagram", "linkedin ads"],
   "author": "Obsidian Six",
-  "coverImage": "https://obsidiansix.com/blog-cover/?title=Digital%20Marketing%20News%3A%2030%20Nov%202026&category=Marketing%20News",
+  "coverImage": "https://obsidiansix.com/blog-cover/?title=Digital%20Marketing%20News%3A%2030%20Nov%202026&category=Marketing%20News&v=2",
   "coverImageAlt": "Weekly digital marketing news roundup for Indian and UAE businesses, 30 November 2026",
   "seo": {
     "metaTitle": "Digital Marketing News: 30 Nov 2026 Roundup | Obsidian Six",

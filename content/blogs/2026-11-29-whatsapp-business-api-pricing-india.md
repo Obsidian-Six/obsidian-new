@@ -7,7 +7,7 @@
   "category": "WhatsApp Marketing",
   "tags": ["whatsapp business api", "whatsapp marketing", "whatsapp pricing", "meta business", "marketing automation india"],
   "author": "Obsidian Six",
-  "coverImage": "https://obsidiansix.com/blog-cover/?title=WhatsApp%20Business%20API%20Pricing%20in%20India&category=WhatsApp%20Marketing",
+  "coverImage": "https://obsidiansix.com/blog-cover/?title=WhatsApp%20Business%20API%20Pricing%20in%20India&category=WhatsApp%20Marketing&v=2",
   "coverImageAlt": "WhatsApp Business API pricing in India per message for marketing, utility, authentication and service messages",
   "seo": {
     "metaTitle": "WhatsApp Business API Pricing India 2026 | Obsidian Six",

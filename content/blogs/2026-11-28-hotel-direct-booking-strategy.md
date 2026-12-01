@@ -7,7 +7,7 @@
   "category": "Hospitality Marketing",
   "tags": ["hotel marketing", "direct bookings", "ota commission", "google hotels", "independent hotels india"],
   "author": "Obsidian Six",
-  "coverImage": "https://obsidiansix.com/blog-cover/?title=Hotel%20Direct%20Booking%20Strategy%20for%20Indian%20Hotels&category=Hospitality%20Marketing",
+  "coverImage": "https://obsidiansix.com/blog-cover/?title=Hotel%20Direct%20Booking%20Strategy%20for%20Indian%20Hotels&category=Hospitality%20Marketing&v=2",
   "coverImageAlt": "Hotel direct booking strategy for independent hotels in India to reduce OTA commission",
   "seo": {
     "metaTitle": "Hotel Direct Booking Strategy for India | Obsidian Six",

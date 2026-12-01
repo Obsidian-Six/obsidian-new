@@ -7,7 +7,7 @@
   "category": "Performance Marketing",
   "tags": ["google ads", "ai mode", "ai search", "search ads", "india"],
   "author": "Obsidian Six",
-  "coverImage": "https://obsidiansix.com/blog-cover/?title=Google%20AI%20Mode%20Ads%20Are%20Now%20Live%20in%20India&category=Performance%20Marketing",
+  "coverImage": "https://obsidiansix.com/blog-cover/?title=Google%20AI%20Mode%20Ads%20Are%20Now%20Live%20in%20India&category=Performance%20Marketing&v=2",
   "coverImageAlt": "Ads in Google AI Mode now live in India, what it means for Google Ads advertisers",
   "seo": {
     "metaTitle": "Google AI Mode Ads in India: What to Check | Obsidian Six",
