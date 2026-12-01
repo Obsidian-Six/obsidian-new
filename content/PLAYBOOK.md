@@ -55,7 +55,7 @@ No emojis. No exclamation marks except inside quotes. No "Introduction" or "Conc
 | Internal links | At least 3: the links listed in the calendar plus one related blog post that already exists. Descriptive anchor text, never "click here". |
 | External links | 2–5 authoritative sources (see section 3). |
 | FAQ | 3–4 questions people actually search (check Google's "People also ask" and AI Mode follow-ups). 1–3 sentence answers. |
-| Images | Cover image: `https://obsidiansix.com/blog-cover/?title=<url-encoded short title>&category=<url-encoded category>&v=2`. Cover title max 60 characters, category max 25. Always keep `&v=2` (it makes browsers load the current cover design; bump it only when the cover design in `Frontend/src/app/blog-cover/route.tsx` changes). The site crops covers to 4:3 on blog cards and 16:9 on the article page, so the cover design keeps all text in the centre. Alt text describes the topic. |
+| Images | Cover image: a real photo, not a text graphic. Use a free photo from Unsplash that shows the post's topic (a hotel lobby for a hotel post, a phone with WhatsApp for a WhatsApp post). Open the photo page and confirm it says it is free under the Unsplash License: never use Unsplash+ or premium photos (their image URL starts with `plus.unsplash.com`), Getty, Shutterstock or Adobe Stock images, photos of real public figures, or images with another brand's logo as the main subject. Use the photo's CDN URL in this exact form: `https://images.unsplash.com/photo-<id>?auto=format&fit=crop&w=1200&h=630&q=80`. Do not reuse a photo another post already uses. Alt text describes what the photo shows and links it to the topic. Fallback only if no fitting free photo exists: `https://obsidiansix.com/blog-cover/?title=<url-encoded short title>&category=<url-encoded category>&v=2`. |
 | Freshness | Put the month and year in the text where it matters ("as of November 2026"). |
 
 ## 5. Structure template (articles)
@@ -87,7 +87,7 @@ One file per post: `content/blogs/YYYY-MM-DD-<slug>.md`
   "category": "Performance Marketing",
   "tags": ["tag one", "tag two", "tag three"],
   "author": "Obsidian Six",
-  "coverImage": "https://obsidiansix.com/blog-cover/?title=...&category=...&v=2",
+  "coverImage": "https://images.unsplash.com/photo-<id>?auto=format&fit=crop&w=1200&h=630&q=80",
   "coverImageAlt": "What the cover shows",
   "seo": {
     "metaTitle": "... | Obsidian Six",
@@ -125,4 +125,4 @@ python3 deploy/sync-blogs.py --check content/blogs/<file>.md
 - [ ] Focus keyword placement and lengths match section 4.
 - [ ] 3+ internal links that exist, 2+ external links that load.
 - [ ] `sync-blogs.py --check` passes.
-- [ ] `coverImage` uses the `/blog-cover/` format above, ends with `&v=2`, and its title is 60 characters or less.
+- [ ] `coverImage` is a free Unsplash photo (Unsplash License, not Unsplash+) in the URL form from section 4, fits the topic, and is not used by another post.

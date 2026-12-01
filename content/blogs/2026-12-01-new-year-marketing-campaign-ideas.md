@@ -7,8 +7,8 @@
   "category": "Social Media Marketing",
   "tags": ["new year marketing", "seasonal campaigns", "social media marketing", "small business india", "festive offers"],
   "author": "Obsidian Six",
-  "coverImage": "https://obsidiansix.com/blog-cover/?title=New%20Year%20Marketing%20Campaign%20Ideas%20for%20Indian%20Brands&category=Social%20Media%20Marketing&v=2",
-  "coverImageAlt": "New Year marketing campaign ideas and a 10-day plan for Indian cafes, D2C brands, retail stores and hotels",
+  "coverImage": "https://images.unsplash.com/photo-1674037457874-50166a2b9d65?auto=format&fit=crop&w=1200&h=630&q=80",
+  "coverImageAlt": "People watching New Year fireworks in the night sky, for a post on New Year marketing campaign ideas",
   "seo": {
     "metaTitle": "New Year Marketing Campaign Ideas for India | Obsidian Six",
     "metaDescription": "New Year marketing campaign ideas for Indian cafes, D2C brands, shops and hotels, with a day-by-day plan from 22 to 31 December on a small budget.",

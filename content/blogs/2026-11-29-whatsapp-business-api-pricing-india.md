@@ -7,8 +7,8 @@
   "category": "WhatsApp Marketing",
   "tags": ["whatsapp business api", "whatsapp marketing", "whatsapp pricing", "meta business", "marketing automation india"],
   "author": "Obsidian Six",
-  "coverImage": "https://obsidiansix.com/blog-cover/?title=WhatsApp%20Business%20API%20Pricing%20in%20India&category=WhatsApp%20Marketing&v=2",
-  "coverImageAlt": "WhatsApp Business API pricing in India per message for marketing, utility, authentication and service messages",
+  "coverImage": "https://images.unsplash.com/photo-1643917567366-5afb8cf4bac9?auto=format&fit=crop&w=1200&h=630&q=80",
+  "coverImageAlt": "Close-up of a phone with WhatsApp on the screen, for a post on WhatsApp Business API pricing in India",
   "seo": {
     "metaTitle": "WhatsApp Business API Pricing India 2026 | Obsidian Six",
     "metaDescription": "WhatsApp Business API pricing India in plain words: rupee rates per message, the October 2026 changes, GST, BSP fees and a monthly bill you can copy.",
