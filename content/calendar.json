@@ -162,6 +162,25 @@
       "publishedFile": "2026-12-04-dpdp-act-marketing-compliance.md"
     },
     {
+      "day": 9,
+      "date": "2026-12-04",
+      "type": "article",
+      "extra": true,
+      "title": "How to Track AI Traffic in GA4: ChatGPT, Gemini, Perplexity and Google AI Overviews",
+      "slug": "track-ai-traffic-in-ga4",
+      "focusKeyword": "track ai traffic in ga4",
+      "icp": "Indian SMB owners and marketing heads",
+      "intent": "MOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "Extra AEO/GEO post. GA4 AI Assistant channel, what it misses, custom channel, Search Console Generative AI report, lead tracking.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/blogs/google-is-dead-not-quite-but-your-seo-strategy-needs-to-change-right-now-geo-aeo-explained/"
+      ],
+      "publishedFile": "2026-12-04-track-ai-traffic-in-ga4.md"
+    },
+    {
       "day": 10,
       "date": "2026-12-05",
       "type": "article",
@@ -454,17 +473,17 @@
       "day": 27,
       "date": "2026-12-22",
       "type": "article",
-      "title": "Instagram Reels for B2B: What Actually Brings Enquiries",
-      "slug": "instagram-reels-for-b2b",
-      "focusKeyword": "instagram reels for b2b",
-      "icp": "B2B founders and service firms",
+      "title": "How to Get Your Business Recommended by ChatGPT and AI Assistants",
+      "slug": "get-business-recommended-by-chatgpt",
+      "focusKeyword": "get business recommended by chatgpt",
+      "icp": "Indian SMB owners (clinics, hotels, institutes, service firms)",
       "intent": "MOFU",
-      "cluster": "Social",
-      "category": "Social Media Marketing",
-      "angle": "Formats that work for B2B (founder POV, process, myth-busting, client questions), hooks, posting rhythm, measuring DMs and profile visits.",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "What decides which businesses AI assistants name: website clarity, reviews, directory listings, mentions on trusted sites. Practical steps and what you cannot control. Test prompts to check your own visibility.",
       "internalLinks": [
-        "/services/social-media-management/",
-        "/services/content-marketing/"
+        "/services/search-engine-optimisation/",
+        "/digital-marketing-agency-mumbai/"
       ]
     },
     {
@@ -488,17 +507,17 @@
       "day": 29,
       "date": "2026-12-24",
       "type": "article",
-      "title": "Micro-Influencer Marketing in Tier 2 Cities: A Guide for Local Brands",
-      "slug": "micro-influencer-marketing-india",
-      "focusKeyword": "micro influencer marketing india",
-      "icp": "Local brands in Tier 2 and Tier 3 cities",
+      "title": "Schema Markup for AI Search: What Indian Business Websites Should Add",
+      "slug": "schema-markup-for-ai-search",
+      "focusKeyword": "schema markup for ai search",
+      "icp": "SMB owners and marketers with business websites",
       "intent": "MOFU",
-      "cluster": "Social",
-      "category": "Influencer Marketing",
-      "angle": "Finding creators, checking audience location, fair pay ranges only if sourced, briefs, ASCI disclosure rules, tracking.",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "Which structured data actually matters (Organization, LocalBusiness, Product, FAQ rules as of now), what Google says about schema and AI features, how to test, common mistakes.",
       "internalLinks": [
-        "/services/social-media-management/",
-        "/digital-marketing-agency-bhopal/"
+        "/services/search-engine-optimisation/",
+        "/services/web-development/"
       ]
     },
     {
@@ -539,17 +558,17 @@
       "day": 32,
       "date": "2026-12-27",
       "type": "article",
-      "title": "Cafe and Restaurant Marketing: Filling Tables in the First 90 Days After Launch",
-      "slug": "cafe-marketing-strategy",
-      "focusKeyword": "cafe marketing strategy",
-      "icp": "Cafe and restaurant owners in India",
+      "title": "Answer Engine Optimization: How to Write Pages That AI Answers Quote",
+      "slug": "answer-engine-optimization",
+      "focusKeyword": "answer engine optimization",
+      "icp": "Marketing heads and founders who publish content",
       "intent": "MOFU",
-      "cluster": "Industry: F&B",
-      "category": "Hospitality Marketing",
-      "angle": "Pre-launch buzz, GBP and Zomato/Swiggy listings, local creators, events, WhatsApp community, Meta ads by radius, measuring footfall.",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "Answer-first writing, clear facts, tables, original data, author and freshness signals, page structure; before/after example of a service page.",
       "internalLinks": [
-        "/services/social-media-management/",
-        "/services/performance-marketing/"
+        "/services/search-engine-optimisation/",
+        "/blogs/track-ai-traffic-in-ga4/"
       ]
     },
     {
@@ -692,17 +711,17 @@
       "day": 41,
       "date": "2027-01-05",
       "type": "article",
-      "title": "Email Marketing in India: Is It Still Worth It in 2027?",
-      "slug": "email-marketing-india",
-      "focusKeyword": "email marketing india",
-      "icp": "Indian D2C and B2B businesses",
-      "intent": "TOFU",
-      "cluster": "CRM",
-      "category": "Marketing Automation",
-      "angle": "Where email still wins (B2B, repeat purchase), deliverability basics (SPF/DKIM/DMARC, Gmail bulk sender rules), DPDP consent, simple flows.",
+      "title": "GEO Audit Checklist: 20 Checks Before You Spend on AI Search",
+      "slug": "geo-audit-checklist",
+      "focusKeyword": "geo audit checklist",
+      "icp": "Business owners deciding whether to invest in GEO",
+      "intent": "BOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "A 20-point audit: crawl access for AI bots, indexing, entity clarity, reviews, citations, content gaps, tracking. How to score it and what to fix first.",
       "internalLinks": [
-        "/services/marketing-automation/",
-        "/services/content-marketing/"
+        "/services/search-engine-optimisation/",
+        "/contactus/"
       ]
     },
     {
@@ -811,17 +830,17 @@
       "day": 48,
       "date": "2027-01-12",
       "type": "article",
-      "title": "Scaled Content and SEO: How to Publish More Pages Without Getting Penalised",
-      "slug": "scaled-content-abuse-seo",
-      "focusKeyword": "scaled content abuse seo",
-      "icp": "Marketers and founders publishing at scale",
+      "title": "llms.txt and AI Crawlers: What Your Website Actually Needs in 2027",
+      "slug": "llms-txt-ai-crawlers",
+      "focusKeyword": "llms.txt",
+      "icp": "Website owners and developers",
       "intent": "TOFU",
-      "cluster": "SEO",
+      "cluster": "AEO/GEO",
       "category": "SEO",
-      "angle": "Google's scaled content abuse policy explained, what quality looks like, how we write every post, programmatic pages done safely.",
+      "angle": "What llms.txt is, whether Google or OpenAI use it (check official statements), robots.txt rules for GPTBot, Google-Extended and others, what to allow or block and why.",
       "internalLinks": [
-        "/services/content-marketing/",
-        "/services/search-engine-optimisation/"
+        "/services/search-engine-optimisation/",
+        "/services/web-development/"
       ]
     },
     {
@@ -879,33 +898,33 @@
       "day": 52,
       "date": "2027-01-16",
       "type": "article",
-      "title": "Brand Identity on a Budget: What to Spend On First",
-      "slug": "brand-identity-design-cost",
-      "focusKeyword": "brand identity design cost",
-      "icp": "Startups and small businesses",
-      "intent": "BOFU",
-      "cluster": "Branding",
-      "category": "Branding",
-      "angle": "Order of priorities: positioning, name check/trademark, logo system, templates; what to skip; cost drivers.",
+      "title": "AI Search for Hotels: How Travellers Find Hotels Through ChatGPT and Google AI Mode",
+      "slug": "ai-search-for-hotels",
+      "focusKeyword": "ai search for hotels",
+      "icp": "Independent hotel and homestay owners in India",
+      "intent": "MOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "How AI assistants answer hotel questions, which sources they draw on (Google Business Profile, OTAs, reviews, your site), what a hotel can fix this month.",
       "internalLinks": [
-        "/services/brand-consulting/",
-        "/services/logo-design/"
+        "/services/search-engine-optimisation/",
+        "/blogs/hotel-direct-booking-strategy/"
       ]
     },
     {
       "day": 53,
       "date": "2027-01-17",
       "type": "article",
-      "title": "YouTube Ads for Local Businesses in India: A Starter Guide",
-      "slug": "youtube-ads-for-local-business",
-      "focusKeyword": "youtube ads for local business",
-      "icp": "Local businesses with video content",
+      "title": "Reviews, Reddit and Directories: The Off-Site Signals Behind AI Answers",
+      "slug": "brand-mentions-ai-search",
+      "focusKeyword": "brand mentions ai search",
+      "icp": "Indian and UAE SMB owners",
       "intent": "MOFU",
-      "cluster": "Paid ads",
-      "category": "Performance Marketing",
-      "angle": "Formats, location targeting, cheap test budgets, creative that works on mobile, measuring with brand search lift.",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "Why mentions on other sites matter for GEO, which platforms matter in India and UAE (Google reviews, JustDial, IndiaMART, Bayut, Reddit, Quora, LinkedIn), how to earn mentions without spam.",
       "internalLinks": [
-        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/",
         "/services/social-media-management/"
       ]
     },
@@ -964,17 +983,17 @@
       "day": 57,
       "date": "2027-01-21",
       "type": "article",
-      "title": "A Social Media Content Calendar That Small Teams Actually Follow",
-      "slug": "social-media-content-calendar-template",
-      "focusKeyword": "social media content calendar template",
-      "icp": "Small teams managing their own social media",
-      "intent": "TOFU",
-      "cluster": "Social",
-      "category": "Social Media Marketing",
-      "angle": "Weekly rhythm, content pillars, batching, approvals, a template layout, how to measure.",
+      "title": "AI Search for Real Estate: How Developers and Dubai Brokerages Show Up in AI Answers",
+      "slug": "ai-search-real-estate",
+      "focusKeyword": "ai search real estate",
+      "icp": "Real estate developers in India and brokerages in Dubai",
+      "intent": "MOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "How buyers use AI assistants for project research, what sources they cite (RERA/DLD data, portals, news, your site), project page structure, compliance points.",
       "internalLinks": [
-        "/services/social-media-management/",
-        "/blogs/build-authentic-organic-audience/"
+        "/services/search-engine-optimisation/",
+        "/digital-marketing-agency-mumbai/"
       ]
     },
     {
