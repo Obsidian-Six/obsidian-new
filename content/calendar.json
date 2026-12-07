@@ -221,7 +221,7 @@
       "date": "2026-12-07",
       "type": "news-roundup",
       "title": "Marketing News This Week: Ads, Search and Social Updates (7 Dec 2026)",
-      "slug": "marketing-news-7-dec-2026",
+      "slug": "digital-marketing-news-7-dec-2026",
       "focusKeyword": "digital marketing news",
       "icp": "Indian and UAE business owners and marketers",
       "intent": "TOFU",
@@ -231,7 +231,8 @@
       "internalLinks": [
         "/services/performance-marketing/",
         "/services/search-engine-optimisation/"
-      ]
+      ],
+      "publishedFile": "2026-12-07-digital-marketing-news-7-dec-2026.md"
     },
     {
       "day": 13,
