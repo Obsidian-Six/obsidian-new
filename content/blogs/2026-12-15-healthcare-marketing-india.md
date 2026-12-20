@@ -78,6 +78,23 @@ In practice: advertise services, facilities and the booking process. Do not adve
 
 **5. A booking flow that does not lose people.** Most clinic websites lose more patients to a broken contact form than to any competitor. Online booking, a WhatsApp option, and a call answered within a few rings matter more than any campaign.
 
+## Content ideas that stay within the rules
+
+Clinics often tell us they do not know what to post once promotion is off the table. There is plenty left, and most of it performs better than "book now" posts ever did.
+
+- **Symptom explainers.** "Five signs your child's fever needs a doctor today." Useful, shareable, and it builds trust before anyone needs you.
+- **What to expect.** A walk-through of what happens at an MRI, a first IVF consultation or a cataract surgery day. Patients are often scared of the unknown, not the procedure.
+- **Myth busting.** Common beliefs about diabetes diets or physiotherapy, answered by your doctors in simple language.
+- **Facility information.** New equipment, a new department, extended timings, cashless insurance tie-ups. Factual and allowed.
+- **Seasonal health.** Dengue precautions in the monsoon, air quality and asthma in winter, heat stroke in summer.
+- **Charges, openly.** A transparent price list for common tests and consultations. Few hospitals do it, and patients notice.
+
+Write in the languages your patients speak, and have a doctor review every piece before it goes out. That review step is your best protection.
+
+## How to measure it without patient data
+
+You do not need patient records to know if marketing works. Track calls from Google Business Profile, booking form submissions and WhatsApp enquiries by source. Keep medical details out of ad platforms and analytics completely. Our guide to [GA4 lead tracking](/blogs/ga4-lead-tracking/) shows how to count enquiries without sending sensitive data anywhere.
+
 ## A quick audit for your current marketing
 
 Go through your website, Instagram and ads with this list. Each "yes" needs fixing.

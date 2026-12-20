@@ -77,6 +77,6 @@ This roundup covers 7 to 13 December 2026, for business owners and marketers in 
 
 - **A Google core update.** After the spam update, a core update before the year ends would not surprise anyone. We will report it if it lands.
 - **The GA4 AI report rollout.** We will check when it appears for Indian properties.
-- **Year-end ad costs.** CPMs usually rise in late December. If your cost per lead jumps, check whether it is the season before changing campaigns.
+- **Year-end ad costs.** Holiday competition can push ad costs up. If your cost per lead jumps, compare with the same weeks last year before changing campaigns.
 
 If you want help reading what these changes mean for your own accounts, our [performance marketing](/services/performance-marketing/) and [SEO](/services/search-engine-optimisation/) teams can take a look. [Get in touch](/contactus/).
