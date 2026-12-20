@@ -83,6 +83,20 @@ Open days are the best conversion tool a college has. Promote them to everyone w
 
 Retarget website visitors and lead-form submitters who have not applied with a deadline message. Keep retargeting budgets small and specific.
 
+## What to say in your ads and posts
+
+Students and parents compare colleges on a short list of questions. Your ads, landing pages and counsellor scripts should answer them before they are asked.
+
+- **What will it cost, all in?** Tuition, hostel, exam fees. Hidden costs found later kill trust.
+- **What happens after?** Placement numbers with the year, the recruiters who actually came, the median package if you publish it. If your placement record is modest, talk about internships, skills and alumni stories instead of inflating numbers.
+- **Who teaches?** Faculty profiles with real experience beat "experienced faculty" in a bullet point.
+- **Is it safe and close to home?** For girls' colleges and outstation students, hostel, transport and campus security matter as much as rankings.
+- **Why now?** A scholarship test date, an early-bird fee or limited seats in a specialisation gives people a reason to enquire this week.
+
+Write the ad in the language the family speaks. In Madhya Pradesh, a Hindi headline with an English course name often gets more replies than an all-English ad, and a counsellor who can switch languages on the call converts better too.
+
+One more rule: every claim in an ad should be on the landing page, with proof. If the ad says "top recruiters", the page should list them.
+
 ## Budget split we would start with
 
 This is an example for a college spending ₹3 lakh across January to March. Adjust once real costs come in.
