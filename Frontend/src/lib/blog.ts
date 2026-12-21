@@ -50,7 +50,11 @@ const WP_IMAGE_HOST = /^https?:\/\/[^/]*(\.wordpress\.com|\.wp\.com)\//i;
  */
 export function wpSized(url: string, resize: string): string {
   if (!WP_IMAGE_HOST.test(url)) return url;
-  return `${url.split("?")[0]}?${resize}`;
+  const bare = url.split("?")[0] ?? url;
+  // Photon (i0.wp.com) is WordPress's image CDN: it resizes, compresses and serves WebP to
+  // browsers that accept it. Plain blog-domain upload URLs ignore resize parameters.
+  const photon = /^https?:\/\/i\d\.wp\.com\//i.test(bare) ? bare : bare.replace(/^https?:\/\//i, "https://i0.wp.com/");
+  return `${photon}?${resize}&quality=80&strip=all`;
 }
 
 /**
