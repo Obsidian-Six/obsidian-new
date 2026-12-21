@@ -42,6 +42,38 @@ export interface CmsPost {
 export const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
 const WP_API = "https://public-api.wordpress.com/wp/v2/sites/obsidiansixblogs.wordpress.com/posts";
 
+const WP_IMAGE_HOST = /^https?:\/\/[^/]*(\.wordpress\.com|\.wp\.com)\//i;
+
+/**
+ * Images from the old WordPress.com blog are full-size PNGs (several MB).
+ * WordPress.com resizes on its CDN when asked, so request only the size we show.
+ */
+export function wpSized(url: string, resize: string): string {
+  if (!WP_IMAGE_HOST.test(url)) return url;
+  return `${url.split("?")[0]}?${resize}`;
+}
+
+/**
+ * Cover image URL plus its size when we know it: Unsplash covers are requested at
+ * 1200x630 and old WordPress covers are cropped to 1200x630 on WordPress's CDN.
+ */
+export function coverImage(path?: string): { url: string; width?: number; height?: number } {
+  const url = mediaUrl(path);
+  if (!url) return { url: "" };
+  if (WP_IMAGE_HOST.test(url)) return { url: wpSized(url, "resize=1200,630"), width: 1200, height: 630 };
+  if (/images\.unsplash\.com\/.*[?&]w=1200&h=630/.test(url)) return { url, width: 1200, height: 630 };
+  return { url };
+}
+
+/** Shrinks old WordPress images inside post bodies and lets them load lazily. */
+export function optimizeBodyImages(html: string): string {
+  return html.replace(/<img\b([^>]*?)\bsrc="([^"]+)"([^>]*?)\s*\/?>/gi, (_m, before, src, after) => {
+    const attrs = `${before}${after}`;
+    const lazy = /\bloading=/i.test(attrs) ? "" : ' loading="lazy" decoding="async"';
+    return `<img${before}src="${wpSized(src, "w=800")}"${after}${lazy} />`;
+  });
+}
+
 /** Turns "/uploads/x.jpg" from the CMS into a full URL. */
 export function mediaUrl(path?: string): string {
   if (!path) return "";
@@ -153,7 +185,7 @@ export function toCardPost(p: CmsPost, index = 0) {
     title: { rendered: escapeHtml(p.title) },
     excerpt: { rendered: escapeHtml(p.excerpt || "") },
     content: { rendered: "" },
-    jetpack_featured_media_url: mediaUrl(p.coverImage) || undefined,
+    jetpack_featured_media_url: coverImage(p.coverImage).url || undefined,
     category: p.category || "",
     coverImageAlt: p.coverImageAlt || p.title,
   };

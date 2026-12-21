@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import BlogSidebarForm from "../../_components/Blogs/BlogsSidebarForm";
-import { getAllPosts, getPost, mediaUrl, stripHtml, trimTo, type CmsPost } from "@/lib/blog";
+import { coverImage, getAllPosts, getPost, mediaUrl, optimizeBodyImages, stripHtml, trimTo, type CmsPost } from "@/lib/blog";
 import { pageMeta, breadcrumbSchema, faqSchema, jsonLd, canonicalUrl, SITE_URL } from "@/lib/seo";
 
 // Edits in the CMS show up within a minute.
@@ -47,12 +47,15 @@ export async function generateMetadata({ params }: Params) {
   if (!found || "redirect" in found) return {};
   const post = found.post;
   const seo = post.seo || {};
+  const share = seo.ogImage ? { url: mediaUrl(seo.ogImage) } : coverImage(post.coverImage);
   const meta = pageMeta({
     path: `/blogs/${post.slug}`,
     title: trimTo(seo.metaTitle || post.title, 60),
     absoluteTitle: Boolean(seo.metaTitle),
     description: trimTo(seo.metaDescription || post.excerpt || stripHtml(post.content).slice(0, 200), 160),
-    image: mediaUrl(seo.ogImage || post.coverImage) || undefined,
+    image: share.url || undefined,
+    imageWidth: share.width,
+    imageHeight: share.height,
     noIndex: seo.noindex,
   });
   return {
@@ -77,8 +80,8 @@ export default async function BlogPostPage({ params }: Params) {
   if ("redirect" in found) permanentRedirect(`/blogs/${found.redirect}/`);
 
   const post: CmsPost = found.post;
-  const { html, toc } = withHeadingIds(post.content || "");
-  const cover = mediaUrl(post.coverImage);
+  const { html, toc } = withHeadingIds(optimizeBodyImages(post.content || ""));
+  const cover = coverImage(post.coverImage).url;
   const url = canonicalUrl(`/blogs/${post.slug}`);
   const related = (await getAllPosts(4)).filter((p) => p.slug !== post.slug).slice(0, 3);
 
@@ -244,7 +247,7 @@ export default async function BlogPostPage({ params }: Params) {
                 <Link href={`/blogs/${p.slug}/`} key={p.slug} className="group space-y-5">
                   <div className="aspect-[16/10] bg-slate-200 rounded-3xl overflow-hidden relative shadow-lg">
                     <Image
-                      src={mediaUrl(p.coverImage) || "/images/gradient-hero.png"}
+                      src={coverImage(p.coverImage).url || "/images/gradient-hero.png"}
                       alt={p.coverImageAlt || p.title}
                       fill
                       sizes="(max-width: 640px) 100vw, 33vw"

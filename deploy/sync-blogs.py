@@ -28,6 +28,12 @@ Usage:
     python3 deploy/sync-blogs.py content/blogs/2026-11-27-some-post.md [...]
     python3 deploy/sync-blogs.py --all
     python3 deploy/sync-blogs.py --check FILE   # validate only, no network
+    python3 deploy/sync-blogs.py --seo-overrides [--check]
+
+SEO overrides: content/blog-seo-overrides.json maps a slug to SEO fields
+({"metaTitle", "metaDescription", "focusKeyword"}) for posts that have no file in
+content/blogs/, such as those imported from the old WordPress blog. Only the
+fields given are changed; the post body, dates and other settings are kept.
 """
 import datetime as dt
 import glob
@@ -135,8 +141,60 @@ def find_existing(slug, key):
     return None
 
 
+OVERRIDES = os.path.join(REPO, "content", "blog-seo-overrides.json")
+SEO_KEYS = ("metaTitle", "metaDescription", "focusKeyword")
+
+
+def apply_seo_overrides(check_only):
+    with open(OVERRIDES, encoding="utf-8") as fh:
+        overrides = json.load(fh)
+    problems = 0
+    for slug, fields in overrides.items():
+        bad = [k for k in fields if k not in SEO_KEYS]
+        desc = fields.get("metaDescription", "")
+        title = fields.get("metaTitle", "")
+        if bad:
+            print(f"FAIL {slug}: unknown keys {bad}")
+            problems += 1
+        elif desc and not 110 <= len(desc) <= 160:
+            print(f"FAIL {slug}: metaDescription is {len(desc)} characters (keep 110 to 160)")
+            problems += 1
+        elif title and len(title) > 65:
+            print(f"FAIL {slug}: metaTitle is {len(title)} characters (keep under 65)")
+            problems += 1
+        elif check_only:
+            print(f"OK   {slug}: {len(desc)} char description")
+    if check_only or problems:
+        return 1 if problems else 0
+
+    key = read_api_key()
+    failures = 0
+    for slug, fields in overrides.items():
+        try:
+            post_id = find_existing(slug, key)
+            if not post_id:
+                raise RuntimeError("no post with this slug in the CMS")
+            status, data = request("GET", f"{API}/admin/{post_id}", key)
+            if status != 200:
+                raise RuntimeError(f"read failed ({status}): {data.get('message')}")
+            seo = dict((data.get("data") or {}).get("seo") or {})
+            if all(seo.get(k) == v for k, v in fields.items()):
+                continue
+            seo.update(fields)
+            status, data = request("PUT", f"{API}/{post_id}", key, {"seo": seo})
+            if status != 200:
+                raise RuntimeError(f"{status}: {data.get('message')}")
+            print(f"OK   {slug}: SEO fields updated")
+        except Exception as exc:
+            failures += 1
+            print(f"FAIL {slug}: {exc}")
+    return 1 if failures else 0
+
+
 def main(argv):
     check_only = "--check" in argv
+    if "--seo-overrides" in argv:
+        return apply_seo_overrides(check_only)
     args = [a for a in argv if not a.startswith("--")]
     if "--all" in argv:
         args = sorted(glob.glob(os.path.join(REPO, "content", "blogs", "*.md")))

@@ -52,6 +52,13 @@ git checkout --quiet "$BRANCH" && git merge --quiet --ff-only "origin/$BRANCH" |
   log "ERROR: could not fast-forward to origin/$BRANCH"; exit 1; }
 
 sync_posts() {
+  if echo "$CHANGED" | grep -qx 'content/blog-seo-overrides.json'; then
+    if python3 deploy/sync-blogs.py --seo-overrides; then
+      log "OK: applied blog SEO overrides."
+    else
+      log "ERROR: blog SEO overrides failed. See the lines above."
+    fi
+  fi
   [ -z "$CHANGED_POSTS" ] && return 0
   local files=()
   while IFS= read -r f; do [ -f "$f" ] && files+=("$f"); done <<< "$CHANGED_POSTS"

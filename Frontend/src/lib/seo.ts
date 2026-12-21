@@ -20,6 +20,9 @@ type PageMetaInput = {
   /** Use when the title already carries the brand or must skip the template. */
   absoluteTitle?: boolean | undefined;
   image?: string | undefined;
+  /** Declare the share image size so LinkedIn, Facebook and WhatsApp show it on the first share. */
+  imageWidth?: number | undefined;
+  imageHeight?: number | undefined;
   noIndex?: boolean | undefined;
 };
 
@@ -30,6 +33,8 @@ export function pageMeta({
   description,
   absoluteTitle,
   image,
+  imageWidth,
+  imageHeight,
   noIndex,
 }: PageMetaInput): Metadata {
   const url = canonicalUrl(path);
@@ -46,7 +51,9 @@ export function pageMeta({
       siteName: SITE_NAME,
       title: fullTitle,
       description,
-      images: [{ url: image }],
+      images: [
+        imageWidth && imageHeight ? { url: image, width: imageWidth, height: imageHeight } : { url: image },
+      ],
       locale: "en_IN",
     },
     twitter: {
