@@ -68,6 +68,12 @@ export function coverImage(path?: string): { url: string; width?: number; height
 /** Shrinks old WordPress images inside post bodies and lets them load lazily. */
 export function optimizeBodyImages(html: string): string {
   return html.replace(/<img\b([^>]*?)\bsrc="([^"]+)"([^>]*?)\s*\/?>/gi, (_m, before, src, after) => {
+    if (WP_IMAGE_HOST.test(src)) {
+      // WordPress adds srcset/sizes pointing at the full-size originals; browsers prefer those over src.
+      const strip = (a: string) => a.replace(/\s(?:srcset|sizes|data-orig-file|data-large-file)="[^"]*"/gi, "");
+      before = strip(before);
+      after = strip(after);
+    }
     const attrs = `${before}${after}`;
     const lazy = /\bloading=/i.test(attrs) ? "" : ' loading="lazy" decoding="async"';
     return `<img${before}src="${wpSized(src, "w=800")}"${after}${lazy} />`;
