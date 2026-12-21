@@ -16,6 +16,13 @@ The goal is not traffic for its own sake. The goal is **the right readers**: bus
 
 Write to one of them per post. The calendar says which.
 
+**Overseas clients are a priority (from December 2026).** At least two posts a week should be written for international readers: UK, US, EU and Australian founders and agencies, or GCC businesses. For those posts:
+
+- Use their currency (USD, GBP, EUR or AED) and their platforms and rules (GDPR, ICO, Shopify, HubSpot, G2), not Indian examples.
+- Answer the doubts they have about hiring a team in India: quality, communication, time-zone overlap, code and account ownership, data protection, contracts.
+- Point the soft CTA to [/web-development-company-india/](/web-development-company-india/) or the relevant service page, and offer a small paid pilot or a free audit rather than a sales call.
+- When the calendar runs low, keep this balance in the new entries.
+
 ## 2. Voice: sound like a person, not a machine
 
 Write like a senior marketer explaining something to a business owner over chai. Direct, practical, a little opinionated.

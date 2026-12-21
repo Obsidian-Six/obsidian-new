@@ -544,17 +544,17 @@
       "day": 30,
       "date": "2026-12-25",
       "type": "article",
-      "title": "Year-End Marketing Audit: 20 Things to Check Before Planning 2027",
-      "slug": "marketing-audit-checklist",
-      "focusKeyword": "marketing audit checklist",
-      "icp": "SMB owners and marketing heads",
-      "intent": "MOFU",
-      "cluster": "Strategy",
-      "category": "Digital Marketing",
-      "angle": "20-point audit across website, SEO, ads, social, CRM, reporting, with what good looks like.",
+      "title": "White-Label Digital Marketing: How Agencies Choose an Offshore Partner",
+      "slug": "white-label-digital-marketing-partner",
+      "focusKeyword": "white label digital marketing",
+      "icp": "UK, US and Australian agencies looking for a white-label delivery partner",
+      "intent": "BOFU",
+      "cluster": "International",
+      "category": "Agency Partnerships",
+      "angle": "What white-label SEO, ads and web delivery covers, how pricing models work, how to test a partner with a pilot, NDAs and client ownership, communication across time zones, red flags. Be honest about what we do and do not take on.",
       "internalLinks": [
-        "/digital-marketing-agency-india/",
-        "/contactus/"
+        "/web-development-company-india/",
+        "/services/performance-marketing/"
       ]
     },
     {
@@ -598,7 +598,7 @@
       "title": "Marketing News This Week: Ads, Search and Social Updates (28 Dec 2026)",
       "slug": "marketing-news-28-dec-2026",
       "focusKeyword": "digital marketing news",
-      "icp": "Indian and UAE business owners and marketers",
+      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
       "intent": "TOFU",
       "cluster": "Weekly news",
       "category": "Marketing News",
@@ -680,17 +680,17 @@
       "day": 38,
       "date": "2027-01-02",
       "type": "article",
-      "title": "Republic Day Marketing: Campaign Ideas That Stay Respectful and Still Sell",
-      "slug": "republic-day-marketing-ideas",
-      "focusKeyword": "republic day marketing ideas",
-      "icp": "D2C and retail brands in India",
-      "intent": "TOFU",
-      "cluster": "Seasonal",
-      "category": "Social Media Marketing",
-      "angle": "Ideas, Flag Code and emblem misuse rules, tone, offers, timeline.",
+      "title": "How B2B SaaS Companies Get Cited in ChatGPT, Perplexity and Google AI Overviews",
+      "slug": "ai-search-for-saas",
+      "focusKeyword": "ai search optimization for saas",
+      "icp": "US, UK and EU B2B SaaS founders and marketing leads",
+      "intent": "MOFU",
+      "cluster": "AI search",
+      "category": "SEO",
+      "angle": "Comparison and alternatives pages, docs and help content as citation sources, third-party reviews (G2, Capterra), original data, measuring AI referrals. Use official Google guidance; no hype.",
       "internalLinks": [
-        "/services/social-media-management/",
-        "/services/brand-consulting/"
+        "/services/search-engine-optimisation/",
+        "/services/content-marketing/"
       ]
     },
     {
@@ -717,7 +717,7 @@
       "title": "Marketing News This Week: Ads, Search and Social Updates (4 Jan 2027)",
       "slug": "marketing-news-4-jan-2027",
       "focusKeyword": "digital marketing news",
-      "icp": "Indian and UAE business owners and marketers",
+      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
       "intent": "TOFU",
       "cluster": "Weekly news",
       "category": "Marketing News",
@@ -799,17 +799,17 @@
       "day": 45,
       "date": "2027-01-09",
       "type": "article",
-      "title": "Wedding Season Marketing for Hotels, Banquets and Venues",
-      "slug": "wedding-venue-marketing",
-      "focusKeyword": "wedding venue marketing",
-      "icp": "Hotels, banquet halls and wedding venues in India",
-      "intent": "MOFU",
-      "cluster": "Industry: hospitality",
-      "category": "Hospitality Marketing",
-      "angle": "Planning calendar, venue pages with pricing cues, Instagram and wedding planners, enquiry handling, reviews.",
+      "title": "Outsourcing Shopify Development to India: What UK and US Brands Should Expect",
+      "slug": "shopify-development-outsourcing",
+      "focusKeyword": "outsource shopify development",
+      "icp": "UK and US D2C brands and Shopify agencies",
+      "intent": "BOFU",
+      "cluster": "International",
+      "category": "Web Development",
+      "angle": "What to outsource (themes, apps, migrations, speed), realistic timelines, how to brief, code and store ownership, QA, time-zone overlap, how to judge quotes. Sourced Shopify docs where facts are used.",
       "internalLinks": [
-        "/services/social-media-management/",
-        "/case-studies/"
+        "/web-development-company-india/",
+        "/services/e-commerce/"
       ]
     },
     {
@@ -836,7 +836,7 @@
       "title": "Marketing News This Week: Ads, Search and Social Updates (11 Jan 2027)",
       "slug": "marketing-news-11-jan-2027",
       "focusKeyword": "digital marketing news",
-      "icp": "Indian and UAE business owners and marketers",
+      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
       "intent": "TOFU",
       "cluster": "Weekly news",
       "category": "Marketing News",
@@ -884,17 +884,17 @@
       "day": 50,
       "date": "2027-01-14",
       "type": "article",
-      "title": "E-commerce Launch Checklist for Indian D2C Brands",
-      "slug": "ecommerce-launch-checklist-india",
-      "focusKeyword": "ecommerce launch checklist india",
-      "icp": "D2C founders launching an online store",
+      "title": "GDPR and Outsourcing to India: How to Protect Customer Data When You Hire an Offshore Team",
+      "slug": "gdpr-outsourcing-india",
+      "focusKeyword": "gdpr outsourcing india",
+      "icp": "UK and EU founders hiring development or marketing teams in India",
       "intent": "MOFU",
-      "cluster": "Web",
-      "category": "E-commerce",
-      "angle": "Legal pages, GST invoices, payment gateway setup, COD rules, shipping, tracking, launch ads, first 30 days.",
+      "cluster": "International",
+      "category": "Web Development",
+      "angle": "Controller vs processor, data processing agreements, international transfer safeguards, access control, India's DPDP Act in brief, a practical checklist. Link official ICO/EU sources; general information, not legal advice.",
       "internalLinks": [
-        "/services/e-commerce/",
-        "/case-studies/pachmarhi-ayurveda/"
+        "/blogs/dpdp-act-marketing-compliance/",
+        "/web-development-company-india/"
       ]
     },
     {
@@ -955,7 +955,7 @@
       "title": "Marketing News This Week: Ads, Search and Social Updates (18 Jan 2027)",
       "slug": "marketing-news-18-jan-2027",
       "focusKeyword": "digital marketing news",
-      "icp": "Indian and UAE business owners and marketers",
+      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
       "intent": "TOFU",
       "cluster": "Weekly news",
       "category": "Marketing News",
@@ -1020,17 +1020,17 @@
       "day": 58,
       "date": "2027-01-22",
       "type": "article",
-      "title": "Coaching Institute Marketing: Filling Batches Before Exam Season",
-      "slug": "coaching-institute-marketing",
-      "focusKeyword": "coaching institute marketing",
-      "icp": "Coaching and test-prep institutes in India",
+      "title": "AI Automation for Agencies and Consultancies: 7 Workflows Worth Building First",
+      "slug": "ai-automation-workflows-agencies",
+      "focusKeyword": "ai automation for agencies",
+      "icp": "UK, US and UAE agencies and consulting firms",
       "intent": "MOFU",
-      "cluster": "Industry: education",
-      "category": "Education Marketing",
-      "angle": "Demo-class funnels, results content, parents vs students, local SEO, WhatsApp follow-up, ad policy for education claims.",
+      "cluster": "Automation",
+      "category": "Marketing Automation",
+      "angle": "Lead intake and routing, proposal drafts, reporting, client onboarding, content repurposing, meeting notes to tasks, invoice chasing. Tools (n8n, Make, Zapier) with honest trade-offs, time saved shown as clearly labelled examples.",
       "internalLinks": [
-        "/digital-marketing-agency-bhopal/",
-        "/services/performance-marketing/"
+        "/services/marketing-automation/",
+        "/blogs/lead-follow-up-automation/"
       ]
     },
     {
