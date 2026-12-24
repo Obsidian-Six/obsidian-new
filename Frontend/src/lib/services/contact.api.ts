@@ -2,7 +2,7 @@ import type Contact from "../models/contact.types";
 
 // Web app URL of the script in the "Obsidian Six - Website Leads" Google Sheet.
 // The Free Audit page has its own copy: LEAD_WEBHOOK in public/ai-business-audit.html.
-const LEADS_SHEET_URL = "";
+const LEADS_SHEET_URL = "https://script.google.com/macros/s/AKfycbxI2yUyDpVA3YwvIIXw1gl9ruYeZnKHXyDAD4QkoIkoo5XGMjpSVJ14SmjFqF3rqYPp/exec";
 
 interface SheetLead {
   form: string;
