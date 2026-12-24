@@ -15,46 +15,48 @@ interface SheetLead {
 }
 
 /**
- * Saves a lead in the website leads sheet. Never throws, so a problem with the
- * sheet cannot stop a visitor from sending a form.
+ * Saves a lead in the website leads sheet, which also emails a copy to info@.
+ * Returns true when the lead was saved and emailed. Never throws.
  */
-export async function sendLeadToSheet(lead: SheetLead): Promise<void> {
-  if (!LEADS_SHEET_URL) return;
+export async function sendLeadToSheet(lead: SheetLead): Promise<boolean> {
   try {
-    await fetch(LEADS_SHEET_URL, {
+    // text/plain avoids a CORS preflight, which Apps Script does not answer.
+    const response = await fetch(LEADS_SHEET_URL, {
       method: "POST",
-      mode: "no-cors",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify({ ...lead, page: window.location.href }),
+      signal: AbortSignal.timeout(15000),
     });
+    const result = await response.json();
+    return result.ok === true && result.emailed === true;
   } catch (error) {
     console.error("Leads sheet error:", error);
+    return false;
   }
 }
 
 /**
- * Handles the submission of the Contact Us form by sending the data via email
- * and to a Google Apps Script endpoint.
+ * Handles the submission of the Contact Us form. The leads sheet saves and emails
+ * the lead. FormSubmit is only the backup, because it can hang without answering.
  * @param contactUs - The contact us form data.
  */
 export async function handleContactUsFormSubmission(
   contactUs: Contact
 ): Promise<void> {
-  return Promise.all([
-    sendEmailViaFormSubmit(contactUs),
-    sendContactUsToGAS(contactUs),
-    sendLeadToSheet({
-      form: contactUs.companyName === "Popup Lead" ? "Popup" : "Contact form",
-      name: [contactUs.firstName, contactUs.lastName].filter(Boolean).join(" "),
-      email: contactUs.email,
-      phone: contactUs.phone,
-      services: contactUs.selectedServices.join(", "),
-      company: contactUs.companyName === "Popup Lead" ? "" : contactUs.companyName || "",
-      website: contactUs.companyWebsite || "",
-    }),
-  ]).then(() => {
-    return;
+  // The older sheet. Not awaited, so it cannot hold up the visitor.
+  sendContactUsToGAS(contactUs).catch((error) => console.error("Old sheet error:", error));
+
+  const isPopup = contactUs.companyName === "Popup Lead";
+  const sent = await sendLeadToSheet({
+    form: isPopup ? "Popup" : "Contact form",
+    name: [contactUs.firstName, contactUs.lastName].filter(Boolean).join(" "),
+    email: contactUs.email,
+    phone: contactUs.phone,
+    services: contactUs.selectedServices.join(", "),
+    company: isPopup ? "" : contactUs.companyName || "",
+    website: contactUs.companyWebsite || "",
   });
+  if (!sent) await sendEmailViaFormSubmit(contactUs);
 }
 
 /**
@@ -81,6 +83,7 @@ async function sendEmailViaFormSubmit(contactUs: Contact): Promise<void> {
       "Company Name": contactUs.companyName || "",
       "Company Website": contactUs.companyWebsite || "",
     }),
+    signal: AbortSignal.timeout(10000),
   }).then((response) => {
     if (!response.ok) {
       throw new Error(`Error sending email: ${response.statusText}`);
