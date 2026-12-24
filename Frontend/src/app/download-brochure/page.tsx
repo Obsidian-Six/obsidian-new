@@ -6,6 +6,7 @@ import Image from "next/image";
 import "react-phone-input-2/lib/style.css";
 import PhoneInput from "react-phone-input-2";
 import { ArrowRight, CheckCircle2, Loader2 } from "lucide-react";
+import { sendLeadToSheet } from "@/lib/services/contact.api";
 
 export default function DownloadBrochurePage() {
   const [isMounted, setIsMounted] = useState(false);
@@ -36,6 +37,15 @@ export default function DownloadBrochurePage() {
     setIsSubmitting(true);
 
     const apiBase = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+
+    // Not awaited: the lead is saved even if the brochure email fails.
+    void sendLeadToSheet({
+      form: "Brochure",
+      name: `${firstName} ${lastName}`.trim(),
+      email,
+      phone,
+      services: "Brochure Request",
+    });
 
     try {
       const response = await fetch(`${apiBase}/api/documents/brochure`, {

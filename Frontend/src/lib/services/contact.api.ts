@@ -1,5 +1,37 @@
 import type Contact from "../models/contact.types";
 
+// Web app URL of the script in the "Obsidian Six - Website Leads" Google Sheet.
+// The Free Audit page has its own copy: LEAD_WEBHOOK in public/ai-business-audit.html.
+const LEADS_SHEET_URL = "";
+
+interface SheetLead {
+  form: string;
+  name?: string;
+  email: string;
+  phone?: string;
+  services?: string;
+  company?: string;
+  website?: string;
+}
+
+/**
+ * Saves a lead in the website leads sheet. Never throws, so a problem with the
+ * sheet cannot stop a visitor from sending a form.
+ */
+export async function sendLeadToSheet(lead: SheetLead): Promise<void> {
+  if (!LEADS_SHEET_URL) return;
+  try {
+    await fetch(LEADS_SHEET_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({ ...lead, page: window.location.href }),
+    });
+  } catch (error) {
+    console.error("Leads sheet error:", error);
+  }
+}
+
 /**
  * Handles the submission of the Contact Us form by sending the data via email
  * and to a Google Apps Script endpoint.
@@ -11,6 +43,15 @@ export async function handleContactUsFormSubmission(
   return Promise.all([
     sendEmailViaFormSubmit(contactUs),
     sendContactUsToGAS(contactUs),
+    sendLeadToSheet({
+      form: contactUs.companyName === "Popup Lead" ? "Popup" : "Contact form",
+      name: [contactUs.firstName, contactUs.lastName].filter(Boolean).join(" "),
+      email: contactUs.email,
+      phone: contactUs.phone,
+      services: contactUs.selectedServices.join(", "),
+      company: contactUs.companyName === "Popup Lead" ? "" : contactUs.companyName || "",
+      website: contactUs.companyWebsite || "",
+    }),
   ]).then(() => {
     return;
   });
