@@ -1,21 +1,27 @@
 import { cache } from "react";
 
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import TemplatePage from "./_template/template-page";
 import CustomPage from "./_custom/custom-page";
 import caseStudiesData from "@/lib/store/case-studies";
 import type CaseStudy from "@/lib/models/case-study.types";
 import type { TemplateCaseStudy } from "@/lib/models/case-study.types";
 import ContactUs from "@/app/_components/contact-us";
-import { normalizeMediaUrls } from "@/lib/utils";
+import { normalizeMediaUrls, cleanSlug } from "@/lib/utils";
 import { pageMeta, breadcrumbSchema, jsonLd } from "@/lib/seo";
 
-const loadCaseStudy = cache(async (slug: string): Promise<CaseStudy | null> => {
+const loadCaseStudy = cache(async (rawSlug: string): Promise<CaseStudy | null> => {
+  let slug = rawSlug;
+  try {
+    slug = decodeURIComponent(rawSlug);
+  } catch {
+    // keep as is
+  }
   const apiBase = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
   try {
     const res = await fetch(`${apiBase}/api/case-studies/slug/${encodeURIComponent(slug)}`, {
-      cache: "no-store",
-      signal: AbortSignal.timeout(5000),
+      next: { revalidate: 60 },
+      signal: AbortSignal.timeout(4000),
     });
     const data = await res.json();
     if (res.ok && data.success && data.data) {
@@ -24,7 +30,7 @@ const loadCaseStudy = cache(async (slug: string): Promise<CaseStudy | null> => {
   } catch (err) {
     console.error("Failed to fetch dynamic case study from backend:", err);
   }
-  return caseStudiesData.find((cs) => cs.slug === slug) ?? null;
+  return caseStudiesData.find((cs) => cs.slug === slug || cleanSlug(cs.slug) === cleanSlug(slug)) ?? null;
 });
 
 function trimTo(text: string, max: number) {
@@ -38,15 +44,27 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const cs = await loadCaseStudy(slug);
   if (!cs) return {};
   return pageMeta({
-    path: `/case-studies/${cs.slug}`,
+    path: `/case-studies/${cleanSlug(cs.slug)}`,
     title: trimTo(`${cs.name} – ${cs.category} Case Study`, 44),
     description: trimTo(cs.details, 158),
     image: cs.image || undefined,
   });
 }
 
-export const dynamic = 'force-dynamic';
-export const revalidate = 0;
+// Case studies taken off the site (27 Nov 2026). If someone opens an old link,
+// send them to the case studies list instead of a dead page.
+// (If the admin panel has a case study with the same slug, that one is still shown.)
+const REMOVED_SLUGS = new Set([
+  "tathyabaan-publishing",
+  "educational-institute",
+  "rezmytour",
+  "dubai-travel-storytelling-seo-conversion-platform",
+  "heavy-machinery-b2b-lead-generation",
+  "fourth-dimension-general-construction",
+]);
+
+// Cache each case study for a minute; edits in the admin panel appear within 60 seconds.
+export const revalidate = 60;
 
 export async function generateStaticParams() {
   return caseStudiesData.map((caseStudy) => ({
@@ -63,7 +81,14 @@ export default async function Page({
   const caseStudy = await loadCaseStudy(slug);
 
   if (!caseStudy) {
+    if (REMOVED_SLUGS.has(cleanSlug(slug))) permanentRedirect("/case-studies/");
     return notFound();
+  }
+
+  // Old or messy links (spaces, capitals) go to the one clean address.
+  const clean = cleanSlug(caseStudy.slug);
+  if (slug !== clean) {
+    permanentRedirect(`/case-studies/${clean}/`);
   }
 
   const crumbs = (
@@ -74,7 +99,7 @@ export default async function Page({
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "Case Studies", path: "/case-studies" },
-            { name: caseStudy.name, path: `/case-studies/${caseStudy.slug}` },
+            { name: caseStudy.name, path: `/case-studies/${clean}` },
           ])
         ),
       }}

@@ -3,10 +3,12 @@ import { canonicalUrl } from "@/lib/seo";
 import { servicesStore } from "@/lib/store/template-services";
 import { landingPageSlugs } from "@/lib/store/landing-pages";
 import caseStudiesData from "@/lib/store/case-studies";
+import { getAllPosts } from "@/lib/blog";
+import { cleanSlug } from "@/lib/utils";
 
-// Rebuild the sitemap at most once a day so new case studies and blog posts appear
-// without a redeploy.
-export const revalidate = 86400;
+// Rebuild the sitemap at most once an hour so new blog posts and case studies
+// appear without a redeploy.
+export const revalidate = 3600;
 
 type Entry = MetadataRoute.Sitemap[number];
 
@@ -21,7 +23,7 @@ function entry(path: string, priority: number, changeFrequency: Entry["changeFre
 
 async function fetchJson<T>(url: string): Promise<T | null> {
   try {
-    const res = await fetch(url, { next: { revalidate: 86400 }, signal: AbortSignal.timeout(5000) });
+    const res = await fetch(url, { next: { revalidate: 3600 }, signal: AbortSignal.timeout(5000) });
     if (!res.ok) return null;
     return (await res.json()) as T;
   } catch {
@@ -31,23 +33,31 @@ async function fetchJson<T>(url: string): Promise<T | null> {
 
 async function caseStudyEntries(): Promise<Entry[]> {
   const apiBase = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
-  const data = await fetchJson<{ success: boolean; data: { slug: string; updatedAt?: string }[] }>(
+  const data = await fetchJson<{ success: boolean; data: { slug: string; name?: string; updatedAt?: string }[] }>(
     `${apiBase}/api/case-studies`
   );
   const slugs = new Map<string, string | undefined>();
+  const names = new Set<string>();
   if (data?.success && Array.isArray(data.data)) {
-    for (const cs of data.data) if (cs.slug) slugs.set(cs.slug, cs.updatedAt);
+    for (const cs of data.data) {
+      if (!cs.slug) continue;
+      slugs.set(cleanSlug(cs.slug), cs.updatedAt);
+      if (cs.name) names.add(cleanSlug(cs.name));
+    }
   }
-  for (const cs of caseStudiesData) if (!slugs.has(cs.slug)) slugs.set(cs.slug, undefined);
+  // Built-in case studies only fill gaps: skip any the admin already has (same slug or same name)
+  for (const cs of caseStudiesData) {
+    const slug = cleanSlug(cs.slug);
+    if (!slugs.has(slug) && !names.has(cleanSlug(cs.name || ""))) slugs.set(slug, undefined);
+  }
   return [...slugs].map(([slug, updated]) => entry(`/case-studies/${slug}`, 0.7, "monthly", updated));
 }
 
 async function blogEntries(): Promise<Entry[]> {
-  const posts = await fetchJson<{ slug: string; modified: string }[]>(
-    "https://public-api.wordpress.com/wp/v2/sites/obsidiansixblogs.wordpress.com/posts?per_page=100&_fields=slug,modified"
-  );
-  if (!Array.isArray(posts)) return [];
-  return posts.map((p) => entry(`/blogs/${p.slug}`, 0.6, "monthly", p.modified));
+  const posts = await getAllPosts(500);
+  return posts
+    .filter((p) => !p.seo?.noindex && !p.seo?.canonicalUrl)
+    .map((p) => entry(`/blogs/${p.slug}`, 0.6, "monthly", p.updatedAt || p.publishedAt));
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

@@ -1245,7 +1245,7 @@
       const CONFIG = {
         AI_ENDPOINT:
           "https://obsidiansix-ai-business-audit.dev-obsidiansix.workers.dev/",
-        LEAD_WEBHOOK: "",
+        LEAD_WEBHOOK: "https://script.google.com/macros/s/AKfycbxI2yUyDpVA3YwvIIXw1gl9ruYeZnKHXyDAD4QkoIkoo5XGMjpSVJ14SmjFqF3rqYPp/exec",
         BOOKING_URL: "",
         PRIVACY_URL: "https://obsidiansix.com/privacy/",
       };
@@ -2981,6 +2981,8 @@ Give exactly 5 leaks (most important first), 4-5 channels, 5 ideas, 4 kpis, 3 tr
         }, 4200);
 
         const scores = score();
+        // Sent before the report is written, so a visitor who leaves early is still saved.
+        sendLead(lead, scores);
         const fb = fallbackReport(scores);
         let rep = fb,
           source = "rules";
@@ -3004,7 +3006,6 @@ Give exactly 5 leaks (most important first), 4-5 channels, 5 ideas, 4 kpis, 3 tr
         renderReport(LAST);
         show("result");
         top0();
-        sendLead(LAST);
       });
 
       function ring(n) {
@@ -3134,23 +3135,26 @@ Give exactly 5 leaks (most important first), 4-5 channels, 5 ideas, 4 kpis, 3 tr
         $("saveNote").hidden = true;
       }
 
-      function sendLead(d) {
+      function sendLead(lead, scores) {
         if (!CONFIG.LEAD_WEBHOOK) return;
-        const payload = {
-          ...d.lead,
-          ...cleanAnswers(),
-          overall: d.scores.overall,
-          scores: d.scores,
-          source: d.source,
-          headline: d.rep.headline,
-          booking: CONFIG.BOOKING_URL,
-          reportHtml: standaloneReport(d),
-        };
+        const details = Object.entries(cleanAnswers())
+          .map(([k, v]) => k + ": " + (Array.isArray(v) ? v.join(", ") : v))
+          .join("\n");
         fetch(CONFIG.LEAD_WEBHOOK, {
           method: "POST",
           mode: "no-cors",
           headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: JSON.stringify(payload),
+          body: JSON.stringify({
+            form: "Free Audit",
+            name: lead.name,
+            email: lead.email,
+            phone: lead.whatsapp,
+            services: "Free Audit",
+            company: lead.company,
+            website: lead.website,
+            page: location.href,
+            details: "Audit score: " + scores.overall + "\n" + details,
+          }),
         }).catch(() => {});
       }
 

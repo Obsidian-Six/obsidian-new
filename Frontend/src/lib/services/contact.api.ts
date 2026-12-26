@@ -1,19 +1,62 @@
 import type Contact from "../models/contact.types";
 
+// Web app URL of the script in the "Obsidian Six - Website Leads" Google Sheet.
+// The Free Audit page has its own copy: LEAD_WEBHOOK in public/ai-business-audit.html.
+const LEADS_SHEET_URL = "https://script.google.com/macros/s/AKfycbxI2yUyDpVA3YwvIIXw1gl9ruYeZnKHXyDAD4QkoIkoo5XGMjpSVJ14SmjFqF3rqYPp/exec";
+
+interface SheetLead {
+  form: string;
+  name?: string;
+  email: string;
+  phone?: string;
+  services?: string;
+  company?: string;
+  website?: string;
+}
+
 /**
- * Handles the submission of the Contact Us form by sending the data via email
- * and to a Google Apps Script endpoint.
+ * Saves a lead in the website leads sheet, which also emails a copy to info@.
+ * Returns true when the lead was saved and emailed. Never throws.
+ */
+export async function sendLeadToSheet(lead: SheetLead): Promise<boolean> {
+  try {
+    // text/plain avoids a CORS preflight, which Apps Script does not answer.
+    const response = await fetch(LEADS_SHEET_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({ ...lead, page: window.location.href }),
+      signal: AbortSignal.timeout(15000),
+    });
+    const result = await response.json();
+    return result.ok === true && result.emailed === true;
+  } catch (error) {
+    console.error("Leads sheet error:", error);
+    return false;
+  }
+}
+
+/**
+ * Handles the submission of the Contact Us form. The leads sheet saves and emails
+ * the lead. FormSubmit is only the backup, because it can hang without answering.
  * @param contactUs - The contact us form data.
  */
 export async function handleContactUsFormSubmission(
   contactUs: Contact
 ): Promise<void> {
-  return Promise.all([
-    sendEmailViaFormSubmit(contactUs),
-    sendContactUsToGAS(contactUs),
-  ]).then(() => {
-    return;
+  // The older sheet. Not awaited, so it cannot hold up the visitor.
+  sendContactUsToGAS(contactUs).catch((error) => console.error("Old sheet error:", error));
+
+  const isPopup = contactUs.companyName === "Popup Lead";
+  const sent = await sendLeadToSheet({
+    form: isPopup ? "Popup" : "Contact form",
+    name: [contactUs.firstName, contactUs.lastName].filter(Boolean).join(" "),
+    email: contactUs.email,
+    phone: contactUs.phone,
+    services: contactUs.selectedServices.join(", "),
+    company: isPopup ? "" : contactUs.companyName || "",
+    website: contactUs.companyWebsite || "",
   });
+  if (!sent) await sendEmailViaFormSubmit(contactUs);
 }
 
 /**
@@ -40,6 +83,7 @@ async function sendEmailViaFormSubmit(contactUs: Contact): Promise<void> {
       "Company Name": contactUs.companyName || "",
       "Company Website": contactUs.companyWebsite || "",
     }),
+    signal: AbortSignal.timeout(10000),
   }).then((response) => {
     if (!response.ok) {
       throw new Error(`Error sending email: ${response.statusText}`);

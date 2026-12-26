@@ -18,9 +18,12 @@ type PageMetaInput = {
   title: string;
   description: string;
   /** Use when the title already carries the brand or must skip the template. */
-  absoluteTitle?: boolean;
+  absoluteTitle?: boolean | undefined;
   image?: string | undefined;
-  noIndex?: boolean;
+  /** Declare the share image size so LinkedIn, Facebook and WhatsApp show it on the first share. */
+  imageWidth?: number | undefined;
+  imageHeight?: number | undefined;
+  noIndex?: boolean | undefined;
 };
 
 /** One place to build title, description, canonical and social tags for a page. */
@@ -30,13 +33,16 @@ export function pageMeta({
   description,
   absoluteTitle,
   image,
+  imageWidth,
+  imageHeight,
   noIndex,
 }: PageMetaInput): Metadata {
   const url = canonicalUrl(path);
   image = image || "/images/logo/logo2.png";
   const fullTitle = absoluteTitle ? title : `${title} | ${SITE_NAME}`;
   return {
-    title: absoluteTitle ? { absolute: title } : title,
+    // Always absolute so nested layouts can never drop or double the brand.
+    title: { absolute: fullTitle },
     description,
     alternates: { canonical: url },
     openGraph: {
@@ -45,7 +51,9 @@ export function pageMeta({
       siteName: SITE_NAME,
       title: fullTitle,
       description,
-      images: [{ url: image }],
+      images: [
+        imageWidth && imageHeight ? { url: image, width: imageWidth, height: imageHeight } : { url: image },
+      ],
       locale: "en_IN",
     },
     twitter: {

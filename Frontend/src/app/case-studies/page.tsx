@@ -4,7 +4,7 @@
 // import Image from "next/image";
 // import type CaseStudy from "@/lib/models/case-study.types";
 // import caseStudiesData from "@/lib/store/case-studies";
-// import { normalizeMediaUrls, getSlug } from "@/lib/utils";
+// import { normalizeMediaUrls, getSlug, cleanSlug } from "@/lib/utils";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
@@ -97,10 +97,11 @@ import Link from "next/link";
 import Image from "next/image";
 import type CaseStudy from "@/lib/models/case-study.types";
 import caseStudiesData from "@/lib/store/case-studies";
-import { normalizeMediaUrls, getSlug } from "@/lib/utils";
+import { normalizeMediaUrls, getSlug, cleanSlug } from "@/lib/utils";
 
-export const dynamic = "force-dynamic";
-export const revalidate = 0;
+// Re-fetch case studies at most once a minute instead of on every click.
+// New case studies from the admin panel still show up within a minute.
+export const revalidate = 60;
 
 export default async function Page() {
   const apiBase = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
@@ -108,7 +109,8 @@ export default async function Page() {
 
   try {
     const res = await fetch(`${apiBase}/api/case-studies`, {
-      cache: "no-store",
+      next: { revalidate: 60 },
+      signal: AbortSignal.timeout(4000),
     });
     const data = await res.json();
     if (res.ok && data.success && Array.isArray(data.data)) {
@@ -120,10 +122,12 @@ export default async function Page() {
 
   // Combine dynamic case studies with static ones, preventing duplicate slugs
   const combinedCaseStudies: CaseStudy[] = [...dynamicCaseStudies];
-  const dynamicSlugs = new Set(dynamicCaseStudies.map((cs) => cs.slug));
+  // Match on clean slug AND on name, so the same project is never listed twice
+  const dynamicSlugs = new Set(dynamicCaseStudies.map((cs) => cleanSlug(cs.slug)));
+  const dynamicNames = new Set(dynamicCaseStudies.map((cs) => cleanSlug(cs.name || "")));
 
   for (const staticCase of caseStudiesData) {
-    if (!dynamicSlugs.has(staticCase.slug)) {
+    if (!dynamicSlugs.has(cleanSlug(staticCase.slug)) && !dynamicNames.has(cleanSlug(staticCase.name || ""))) {
       // Cast static ID if missing to keep types happy
       combinedCaseStudies.push(staticCase as CaseStudy);
     }
@@ -170,6 +174,7 @@ export default async function Page() {
                   className="object-cover" /* Sabhi images uniformly crop hongi aur bilkul barabar dikhengi */
                   // sizes="(max-width: 768px) 100vw, 33vw"
                   sizes="300px"
+                  loading={index < 3 ? "eager" : "lazy"}
                   unoptimized
                 />
               </div>

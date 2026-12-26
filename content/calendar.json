@@ -1,0 +1,1076 @@
+{
+  "startDate": "2026-11-26",
+  "publishTimeIST": "09:30",
+  "posts": [
+    {
+      "day": 1,
+      "date": "2026-11-26",
+      "type": "article",
+      "title": "Google AI Mode Ads Are Now Live in India: What Changes for Your Google Ads",
+      "slug": "google-ai-mode-ads-india",
+      "focusKeyword": "google ai mode ads",
+      "icp": "Indian SMB owners running Google Ads",
+      "intent": "TOFU",
+      "cluster": "AI search",
+      "category": "Performance Marketing",
+      "angle": "Google expanded ads in AI Mode to India on 28 Oct 2026. Explain what it is, which campaigns are eligible, what to check in your account this week, and what it means for small budgets.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/digital-marketing-agency-india/"
+      ],
+      "publishedFile": "2026-11-26-google-ai-mode-ads-india.md"
+    },
+    {
+      "day": 2,
+      "date": "2026-11-27",
+      "type": "article",
+      "title": "How Much Do Meta Ads Cost in India? CPM, CPC and Cost per Lead Explained",
+      "slug": "meta-ads-cost-india",
+      "focusKeyword": "meta ads cost india",
+      "icp": "Indian SMB owners planning ad budgets",
+      "intent": "MOFU",
+      "cluster": "Paid ads",
+      "category": "Performance Marketing",
+      "angle": "Explain what drives CPM/CPC/CPL in India, give sourced ranges only, show a simple budget calculation, and list the levers that lower cost per lead.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/digital-marketing-agency-india/"
+      ],
+      "publishedFile": "2026-11-27-meta-ads-cost-india.md"
+    },
+    {
+      "day": 3,
+      "date": "2026-11-28",
+      "type": "article",
+      "title": "Hotel Direct Bookings: How Independent Hotels in India Can Cut OTA Commission",
+      "slug": "hotel-direct-booking-strategy",
+      "focusKeyword": "hotel direct booking strategy",
+      "icp": "Independent hotel and homestay owners in India",
+      "intent": "MOFU",
+      "cluster": "Industry: hospitality",
+      "category": "Hospitality Marketing",
+      "angle": "Practical plan: Google Business Profile, booking engine, rate parity, WhatsApp, Meta ads for weekends and events, repeat guests. Show the commission maths with a worked example.",
+      "internalLinks": [
+        "/services/web-development/",
+        "/case-studies/"
+      ],
+      "publishedFile": "2026-11-28-hotel-direct-booking-strategy.md"
+    },
+    {
+      "day": 4,
+      "date": "2026-11-29",
+      "type": "article",
+      "title": "WhatsApp Business API Pricing in India: What You Actually Pay per Message",
+      "slug": "whatsapp-business-api-pricing-india",
+      "focusKeyword": "whatsapp business api pricing india",
+      "icp": "Indian businesses using or considering WhatsApp marketing",
+      "intent": "MOFU",
+      "cluster": "WhatsApp",
+      "category": "WhatsApp Marketing",
+      "angle": "Per-message pricing since July 2025, India rates from Meta's rate card, BSP fees, GST, how categorisation changes cost, a monthly cost example.",
+      "internalLinks": [
+        "/services/marketing-automation/",
+        "/services/performance-marketing/"
+      ],
+      "publishedFile": "2026-11-29-whatsapp-business-api-pricing-india.md"
+    },
+    {
+      "day": 5,
+      "date": "2026-11-30",
+      "type": "news-roundup",
+      "title": "Digital Marketing News This Week: Search, Ads and Social Updates (30 Nov 2026)",
+      "slug": "digital-marketing-news-30-nov-2026",
+      "focusKeyword": "digital marketing news",
+      "icp": "Indian and UAE business owners and marketers",
+      "intent": "TOFU",
+      "cluster": "Weekly news",
+      "category": "Marketing News",
+      "angle": "Research what changed in the last 7 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/"
+      ],
+      "publishedFile": "2026-11-30-digital-marketing-news-30-nov-2026.md"
+    },
+    {
+      "day": 6,
+      "date": "2026-12-01",
+      "type": "article",
+      "title": "New Year Campaign Ideas for Indian Brands (With a 10-Day Plan)",
+      "slug": "new-year-marketing-campaign-ideas",
+      "focusKeyword": "new year marketing campaign ideas",
+      "icp": "D2C, retail, cafes and hotels in India",
+      "intent": "TOFU",
+      "cluster": "Seasonal",
+      "category": "Social Media Marketing",
+      "angle": "10 realistic campaign ideas by business type plus a day-by-day plan from 22 to 31 December, budgets kept small.",
+      "internalLinks": [
+        "/services/social-media-management/",
+        "/services/performance-marketing/"
+      ],
+      "publishedFile": "2026-12-01-new-year-marketing-campaign-ideas.md"
+    },
+    {
+      "day": 7,
+      "date": "2026-12-02",
+      "type": "article",
+      "title": "How to Generate Real Estate Leads in India Without Depending on Property Portals",
+      "slug": "real-estate-lead-generation-india",
+      "focusKeyword": "real estate lead generation india",
+      "icp": "Real estate developers and channel partners in India",
+      "intent": "MOFU",
+      "cluster": "Industry: real estate",
+      "category": "Real Estate Marketing",
+      "angle": "Own-channel lead system: project landing pages, Meta lead forms vs website forms, WhatsApp follow-up, site-visit tracking, RERA disclosure in ads.",
+      "internalLinks": [
+        "/digital-marketing-agency-mumbai/",
+        "/services/performance-marketing/"
+      ],
+      "publishedFile": "2026-12-02-real-estate-lead-generation-india.md"
+    },
+    {
+      "day": 8,
+      "date": "2026-12-03",
+      "type": "article",
+      "title": "Google Business Profile Optimisation: A Checklist for Indian Local Businesses",
+      "slug": "google-business-profile-optimization",
+      "focusKeyword": "google business profile optimization",
+      "icp": "Local businesses in India (clinics, hotels, stores, institutes)",
+      "intent": "MOFU",
+      "cluster": "Local SEO",
+      "category": "SEO",
+      "angle": "Field-by-field checklist, categories, photos, posts, Q&A, reviews, NAP consistency, common suspension triggers.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/digital-marketing-agency-bhopal/"
+      ],
+      "publishedFile": "2026-12-03-google-business-profile-optimization.md"
+    },
+    {
+      "day": 9,
+      "date": "2026-12-04",
+      "type": "article",
+      "title": "DPDP Rules for Marketers: What Indian Businesses Must Change in Lead Forms and Ads",
+      "slug": "dpdp-act-marketing-compliance",
+      "focusKeyword": "dpdp act marketing compliance",
+      "icp": "Indian businesses collecting leads online",
+      "intent": "TOFU",
+      "cluster": "Compliance",
+      "category": "Digital Marketing",
+      "angle": "DPDP Rules notified Nov 2025 with phased timeline. What changes for consent on lead forms, WhatsApp lists, retargeting audiences, data retention. Not legal advice; link official PIB/MeitY sources.",
+      "internalLinks": [
+        "/services/web-development/",
+        "/services/marketing-automation/"
+      ],
+      "publishedFile": "2026-12-04-dpdp-act-marketing-compliance.md"
+    },
+    {
+      "day": 9,
+      "date": "2026-12-04",
+      "type": "article",
+      "extra": true,
+      "title": "How to Track AI Traffic in GA4: ChatGPT, Gemini, Perplexity and Google AI Overviews",
+      "slug": "track-ai-traffic-in-ga4",
+      "focusKeyword": "track ai traffic in ga4",
+      "icp": "Indian SMB owners and marketing heads",
+      "intent": "MOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "Extra AEO/GEO post. GA4 AI Assistant channel, what it misses, custom channel, Search Console Generative AI report, lead tracking.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/blogs/google-is-dead-not-quite-but-your-seo-strategy-needs-to-change-right-now-geo-aeo-explained/"
+      ],
+      "publishedFile": "2026-12-04-track-ai-traffic-in-ga4.md"
+    },
+    {
+      "day": 10,
+      "date": "2026-12-05",
+      "type": "article",
+      "title": "Website Development Cost in India: What You Get at ₹30,000, ₹1 Lakh and ₹5 Lakh",
+      "slug": "website-development-cost-india",
+      "focusKeyword": "website development cost india",
+      "icp": "Indian SMB owners planning a new website",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Honest breakdown of what each budget buys, hidden costs (hosting, AMC, content, SEO setup), red flags in cheap quotes, questions to ask.",
+      "internalLinks": [
+        "/web-development-company-india/",
+        "/services/web-development/"
+      ],
+      "publishedFile": "2026-12-05-website-development-cost-india.md"
+    },
+    {
+      "day": 11,
+      "date": "2026-12-06",
+      "type": "article",
+      "title": "Ayurveda Brand Marketing: How D2C Ayurvedic Brands Grow Online Within the Rules",
+      "slug": "ayurveda-brand-marketing",
+      "focusKeyword": "ayurveda brand marketing",
+      "icp": "Ayurveda and wellness D2C founders",
+      "intent": "MOFU",
+      "cluster": "Industry: Ayurveda",
+      "category": "Ayurveda & Wellness Marketing",
+      "angle": "Trust-building content, claims you cannot make in ads (Drugs and Magic Remedies Act, ASCI, Meta health policies), marketplaces vs own store, influencer approach.",
+      "internalLinks": [
+        "/case-studies/pachmarhi-ayurveda/",
+        "/services/e-commerce/"
+      ],
+      "publishedFile": "2026-12-06-ayurveda-brand-marketing.md"
+    },
+    {
+      "day": 12,
+      "date": "2026-12-07",
+      "type": "news-roundup",
+      "title": "Marketing News This Week: Ads, Search and Social Updates (7 Dec 2026)",
+      "slug": "digital-marketing-news-7-dec-2026",
+      "focusKeyword": "digital marketing news",
+      "icp": "Indian and UAE business owners and marketers",
+      "intent": "TOFU",
+      "cluster": "Weekly news",
+      "category": "Marketing News",
+      "angle": "Research what changed in the last 7 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/"
+      ],
+      "publishedFile": "2026-12-07-digital-marketing-news-7-dec-2026.md"
+    },
+    {
+      "day": 13,
+      "date": "2026-12-08",
+      "type": "article",
+      "title": "UAE Advertiser Permit: What Brands Must Check Before Hiring Influencers in Dubai",
+      "slug": "uae-advertiser-permit",
+      "focusKeyword": "uae advertiser permit",
+      "icp": "UAE brands and agencies working with creators",
+      "intent": "TOFU",
+      "cluster": "UAE",
+      "category": "UAE Marketing",
+      "angle": "Permit rules in force since Feb 2026, what brands should ask creators for, visiting creators, penalties, contract checklist.",
+      "internalLinks": [
+        "/digital-marketing-agency-uae/",
+        "/services/social-media-management/"
+      ],
+      "publishedFile": "2026-12-08-uae-advertiser-permit.md"
+    },
+    {
+      "day": 14,
+      "date": "2026-12-09",
+      "type": "article",
+      "title": "GA4 Lead Tracking: Set Up Form, Call and WhatsApp Conversions in 30 Minutes",
+      "slug": "ga4-lead-tracking",
+      "focusKeyword": "ga4 lead tracking",
+      "icp": "Business owners and marketers running lead-gen sites",
+      "intent": "MOFU",
+      "cluster": "Analytics",
+      "category": "Analytics",
+      "angle": "Step-by-step: key events, form submit, tel: and wa.me click tracking, import to Google Ads, testing in DebugView.",
+      "internalLinks": [
+        "/services/analytics/",
+        "/services/performance-marketing/"
+      ],
+      "publishedFile": "2026-12-09-ga4-lead-tracking.md"
+    },
+    {
+      "day": 15,
+      "date": "2026-12-10",
+      "type": "article",
+      "title": "Custom Website vs WordPress: Which Is Better for a Growing Business?",
+      "slug": "custom-website-vs-wordpress",
+      "focusKeyword": "custom website vs wordpress",
+      "icp": "SMB owners and founders deciding on a rebuild",
+      "intent": "MOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Fair comparison: cost over 3 years, speed, security, plugins, who edits content, SEO, when WordPress is the right answer.",
+      "internalLinks": [
+        "/web-development-company-india/",
+        "/services/web-development/"
+      ],
+      "publishedFile": "2026-12-10-custom-website-vs-wordpress.md"
+    },
+    {
+      "day": 16,
+      "date": "2026-12-11",
+      "type": "article",
+      "title": "How to Choose a Digital Marketing Agency in India: 12 Questions to Ask First",
+      "slug": "how-to-choose-digital-marketing-agency",
+      "focusKeyword": "how to choose a digital marketing agency",
+      "icp": "Indian SMB owners shortlisting agencies",
+      "intent": "BOFU",
+      "cluster": "Agency selection",
+      "category": "Digital Marketing",
+      "angle": "12 questions with what a good and bad answer sounds like: account ownership, reporting, lock-ins, who does the work, case studies you can verify.",
+      "internalLinks": [
+        "/digital-marketing-agency-india/",
+        "/case-studies/"
+      ],
+      "publishedFile": "2026-12-11-how-to-choose-digital-marketing-agency.md"
+    },
+    {
+      "day": 17,
+      "date": "2026-12-12",
+      "type": "article",
+      "title": "Meta Advantage+ in 2026: When to Trust Automation and When to Take Control",
+      "slug": "meta-advantage-campaigns",
+      "focusKeyword": "meta advantage+ campaigns",
+      "icp": "Businesses running Meta ads in India and UAE",
+      "intent": "MOFU",
+      "cluster": "Paid ads",
+      "category": "Performance Marketing",
+      "angle": "Advantage+ is now the default; explain audience/placement/creative automation, when it works (enough conversions, good creative), when to add controls, recent changes.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/digital-marketing-agency-uae/"
+      ],
+      "publishedFile": "2026-12-12-meta-advantage-campaigns.md"
+    },
+    {
+      "day": 18,
+      "date": "2026-12-13",
+      "type": "article",
+      "title": "College Admission Marketing: A January to March Playbook",
+      "slug": "college-admission-marketing-strategy",
+      "focusKeyword": "college admission marketing strategy",
+      "icp": "Colleges, universities and institutes in India",
+      "intent": "MOFU",
+      "cluster": "Industry: education",
+      "category": "Education Marketing",
+      "angle": "Week-by-week plan for the admission season: search, Meta lead ads, counselling follow-up, alumni content, open-day events. Link to existing MBA post.",
+      "internalLinks": [
+        "/blogs/how-to-generate-admission-leads-for-mba-colleges-using-digital-marketing-in-2026/",
+        "/digital-marketing-agency-bhopal/"
+      ],
+      "publishedFile": "2026-12-13-college-admission-marketing-strategy.md"
+    },
+    {
+      "day": 19,
+      "date": "2026-12-14",
+      "type": "news-roundup",
+      "title": "Marketing News This Week: Ads, Search and Social Updates (14 Dec 2026)",
+      "slug": "marketing-news-14-dec-2026",
+      "focusKeyword": "digital marketing news",
+      "icp": "Indian and UAE business owners and marketers",
+      "intent": "TOFU",
+      "cluster": "Weekly news",
+      "category": "Marketing News",
+      "angle": "Research what changed in the last 7 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/"
+      ],
+      "publishedFile": "2026-12-14-marketing-news-14-dec-2026.md"
+    },
+    {
+      "day": 20,
+      "date": "2026-12-15",
+      "type": "article",
+      "title": "Healthcare Marketing in India: Getting Patients Without Breaking Ad Rules",
+      "slug": "healthcare-marketing-india",
+      "focusKeyword": "healthcare marketing india",
+      "icp": "Clinics, hospitals and doctors in India",
+      "intent": "MOFU",
+      "cluster": "Industry: healthcare",
+      "category": "Healthcare Marketing",
+      "angle": "NMC ethics limits for doctors, Google/Meta health ad policies, what works: GBP, condition pages, doctor videos, reviews, appointment flow.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/services/web-development/"
+      ],
+      "publishedFile": "2026-12-15-healthcare-marketing-india.md"
+    },
+    {
+      "day": 21,
+      "date": "2026-12-16",
+      "type": "article",
+      "title": "Local SEO for Multi-Location Businesses: How to Rank in Every City You Serve",
+      "slug": "local-seo-multiple-locations",
+      "focusKeyword": "local seo multiple locations",
+      "icp": "Businesses with branches or service areas in several cities",
+      "intent": "MOFU",
+      "cluster": "Local SEO",
+      "category": "SEO",
+      "angle": "Location pages that are not thin, one GBP per real location, internal linking, reviews per branch, tracking by city.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/digital-marketing-agency-mumbai/"
+      ],
+      "publishedFile": "2026-12-16-local-seo-multiple-locations.md"
+    },
+    {
+      "day": 22,
+      "date": "2026-12-17",
+      "type": "article",
+      "title": "How Dubai Business Setup Consultants Can Get Leads Online in 2027",
+      "slug": "business-setup-consultant-marketing-dubai",
+      "focusKeyword": "business setup consultant marketing dubai",
+      "icp": "UAE business setup and corporate service firms",
+      "intent": "MOFU",
+      "cluster": "UAE",
+      "category": "UAE Marketing",
+      "angle": "Search intent by free zone, comparison content, Google Ads in a costly niche, WhatsApp handling, trust signals; link existing consulting-leads post.",
+      "internalLinks": [
+        "/digital-marketing-agency-uae/",
+        "/blogs/consulting-leads-dubai-without-ads/"
+      ],
+      "publishedFile": "2026-12-17-business-setup-consultant-marketing-dubai.md"
+    },
+    {
+      "day": 23,
+      "date": "2026-12-18",
+      "type": "article",
+      "title": "Cost per Lead: How to Know If Your Ads Are Actually Working",
+      "slug": "cost-per-lead",
+      "focusKeyword": "cost per lead",
+      "icp": "SMB owners paying for ads",
+      "intent": "MOFU",
+      "cluster": "Paid ads",
+      "category": "Performance Marketing",
+      "angle": "Work backwards from customer value and close rate to an allowable CPL, why cheap leads can be expensive, a simple sheet to calculate it.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/analytics/"
+      ],
+      "publishedFile": "2026-12-18-cost-per-lead.md"
+    },
+    {
+      "day": 24,
+      "date": "2026-12-19",
+      "type": "article",
+      "title": "Lead Follow-Up Automation: Why Leads Go Cold in Minutes and How to Fix It",
+      "slug": "lead-follow-up-automation",
+      "focusKeyword": "lead follow up automation",
+      "icp": "Service businesses getting enquiries from ads",
+      "intent": "MOFU",
+      "cluster": "Automation",
+      "category": "Marketing Automation",
+      "angle": "Speed-to-lead, auto WhatsApp/email replies, call routing, CRM stages, a simple automation map for a small team.",
+      "internalLinks": [
+        "/services/marketing-automation/",
+        "/services/web-development/"
+      ],
+      "publishedFile": "2026-12-19-lead-follow-up-automation.md"
+    },
+    {
+      "day": 25,
+      "date": "2026-12-20",
+      "type": "article",
+      "title": "How to Get Your Business Mentioned in Google AI Overviews and ChatGPT Answers",
+      "slug": "how-to-appear-in-ai-overviews",
+      "focusKeyword": "how to appear in ai overviews",
+      "icp": "Business owners worried about AI search",
+      "intent": "MOFU",
+      "cluster": "AI search",
+      "category": "SEO",
+      "angle": "What Google says about AI features and SEO, clear answers on pages, structured data, third-party mentions, measuring AI referrals; no hype.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/services/content-marketing/"
+      ],
+      "publishedFile": "2026-12-20-how-to-appear-in-ai-overviews.md"
+    },
+    {
+      "day": 26,
+      "date": "2026-12-21",
+      "type": "news-roundup",
+      "title": "Marketing News This Week: Ads, Search and Social Updates (21 Dec 2026)",
+      "slug": "marketing-news-21-dec-2026",
+      "focusKeyword": "digital marketing news",
+      "icp": "Indian and UAE business owners and marketers",
+      "intent": "TOFU",
+      "cluster": "Weekly news",
+      "category": "Marketing News",
+      "angle": "Research what changed in the last 7 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/"
+      ],
+      "publishedFile": "2026-12-21-marketing-news-21-dec-2026.md"
+    },
+    {
+      "day": 27,
+      "date": "2026-12-22",
+      "type": "article",
+      "title": "How to Get Your Business Recommended by ChatGPT and AI Assistants",
+      "slug": "get-business-recommended-by-chatgpt",
+      "focusKeyword": "get business recommended by chatgpt",
+      "icp": "Indian SMB owners (clinics, hotels, institutes, service firms)",
+      "intent": "MOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "What decides which businesses AI assistants name: website clarity, reviews, directory listings, mentions on trusted sites. Practical steps and what you cannot control. Test prompts to check your own visibility.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/digital-marketing-agency-mumbai/"
+      ],
+      "publishedFile": "2026-12-22-get-business-recommended-by-chatgpt.md"
+    },
+    {
+      "day": 28,
+      "date": "2026-12-23",
+      "type": "article",
+      "title": "Landing Page Mistakes That Waste Your Ad Budget (and How to Fix Them)",
+      "slug": "landing-page-optimization",
+      "focusKeyword": "landing page optimization",
+      "icp": "Businesses running paid campaigns",
+      "intent": "MOFU",
+      "cluster": "Web/CRO",
+      "category": "Web Development",
+      "angle": "Message match, speed, one CTA, forms, trust, mobile, WhatsApp button; before/after checklist.",
+      "internalLinks": [
+        "/web-development-company-india/",
+        "/services/performance-marketing/"
+      ],
+      "publishedFile": "2026-12-23-landing-page-optimization.md"
+    },
+    {
+      "day": 29,
+      "date": "2026-12-24",
+      "type": "article",
+      "title": "Schema Markup for AI Search: What Indian Business Websites Should Add",
+      "slug": "schema-markup-for-ai-search",
+      "focusKeyword": "schema markup for ai search",
+      "icp": "SMB owners and marketers with business websites",
+      "intent": "MOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "Which structured data actually matters (Organization, LocalBusiness, Product, FAQ rules as of now), what Google says about schema and AI features, how to test, common mistakes.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/services/web-development/"
+      ],
+      "publishedFile": "2026-12-24-schema-markup-for-ai-search.md"
+    },
+    {
+      "day": 30,
+      "date": "2026-12-25",
+      "type": "article",
+      "title": "White-Label Digital Marketing: How Agencies Choose an Offshore Partner",
+      "slug": "white-label-digital-marketing-partner",
+      "focusKeyword": "white label digital marketing",
+      "icp": "UK, US and Australian agencies looking for a white-label delivery partner",
+      "intent": "BOFU",
+      "cluster": "International",
+      "category": "Agency Partnerships",
+      "angle": "What white-label SEO, ads and web delivery covers, how pricing models work, how to test a partner with a pilot, NDAs and client ownership, communication across time zones, red flags. Be honest about what we do and do not take on.",
+      "internalLinks": [
+        "/web-development-company-india/",
+        "/services/performance-marketing/"
+      ],
+      "publishedFile": "2026-12-25-white-label-digital-marketing-partner.md"
+    },
+    {
+      "day": 31,
+      "date": "2026-12-26",
+      "type": "article",
+      "title": "Google Ads for Service Businesses: Search Campaigns vs Performance Max",
+      "slug": "performance-max-vs-search-campaigns",
+      "focusKeyword": "performance max vs search campaigns",
+      "icp": "Service businesses running Google Ads",
+      "intent": "MOFU",
+      "cluster": "Paid ads",
+      "category": "Performance Marketing",
+      "angle": "When to use each, lead quality issues with PMax, brand exclusions, offline conversion imports, AI Mode impact.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/analytics/"
+      ],
+      "publishedFile": "2026-12-26-performance-max-vs-search-campaigns.md"
+    },
+    {
+      "day": 32,
+      "date": "2026-12-27",
+      "type": "article",
+      "title": "Answer Engine Optimization: How to Write Pages That AI Answers Quote",
+      "slug": "answer-engine-optimization",
+      "focusKeyword": "answer engine optimization",
+      "icp": "Marketing heads and founders who publish content",
+      "intent": "MOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "Answer-first writing, clear facts, tables, original data, author and freshness signals, page structure; before/after example of a service page.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/blogs/track-ai-traffic-in-ga4/"
+      ]
+    },
+    {
+      "day": 33,
+      "date": "2026-12-28",
+      "type": "news-roundup",
+      "title": "Marketing News This Week: Ads, Search and Social Updates (28 Dec 2026)",
+      "slug": "marketing-news-28-dec-2026",
+      "focusKeyword": "digital marketing news",
+      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
+      "intent": "TOFU",
+      "cluster": "Weekly news",
+      "category": "Marketing News",
+      "angle": "Research what changed in the last 7 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/"
+      ]
+    },
+    {
+      "day": 34,
+      "date": "2026-12-29",
+      "type": "article",
+      "title": "How Much Does SEO Cost in India? Monthly Pricing Explained",
+      "slug": "seo-cost-india",
+      "focusKeyword": "seo cost india",
+      "icp": "Indian SMB owners comparing SEO quotes",
+      "intent": "BOFU",
+      "cluster": "SEO",
+      "category": "SEO",
+      "angle": "What drives price, what a monthly retainer should include, why ₹5,000 packages fail, timelines, what to ask. Can state Obsidian Six SEO starts from ₹30,000/month with 5–7 keywords.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/blogs/build-authentic-organic-audience/"
+      ]
+    },
+    {
+      "day": 35,
+      "date": "2026-12-30",
+      "type": "article",
+      "title": "Hiring an Indian Development Team from the UK or Europe: What to Know",
+      "slug": "outsource-web-development-india",
+      "focusKeyword": "outsource web development india",
+      "icp": "UK/EU founders and agencies outsourcing development",
+      "intent": "BOFU",
+      "cluster": "International",
+      "category": "Web Development",
+      "angle": "Engagement models, time-zone overlap, IP and code ownership, GDPR/DPA, how to test a team with a paid pilot, red flags.",
+      "internalLinks": [
+        "/web-development-company-india/",
+        "/services/web-development/"
+      ]
+    },
+    {
+      "day": 36,
+      "date": "2026-12-31",
+      "type": "article",
+      "title": "Custom CRM Development: Build Around Your Sales Process, Not the Other Way Round",
+      "slug": "custom-crm-development",
+      "focusKeyword": "custom crm development",
+      "icp": "SMBs outgrowing spreadsheets and off-the-shelf CRMs",
+      "intent": "MOFU",
+      "cluster": "Automation",
+      "category": "Marketing Automation",
+      "angle": "When off-the-shelf is enough, when custom wins, telephony/WhatsApp integration, cost drivers, phased build.",
+      "internalLinks": [
+        "/services/marketing-automation/",
+        "/web-development-company-india/"
+      ]
+    },
+    {
+      "day": 37,
+      "date": "2027-01-01",
+      "type": "article",
+      "title": "A One-Page Marketing Plan for 2027: Template for Small Businesses",
+      "slug": "marketing-plan-template",
+      "focusKeyword": "marketing plan template",
+      "icp": "Small business owners planning next year",
+      "intent": "TOFU",
+      "cluster": "Strategy",
+      "category": "Digital Marketing",
+      "angle": "One-page template: goal, customer, offer, channels, budget split, monthly rhythm, metrics; a filled example.",
+      "internalLinks": [
+        "/digital-marketing-agency-india/",
+        "/services/content-marketing/"
+      ]
+    },
+    {
+      "day": 38,
+      "date": "2027-01-02",
+      "type": "article",
+      "title": "How B2B SaaS Companies Get Cited in ChatGPT, Perplexity and Google AI Overviews",
+      "slug": "ai-search-for-saas",
+      "focusKeyword": "ai search optimization for saas",
+      "icp": "US, UK and EU B2B SaaS founders and marketing leads",
+      "intent": "MOFU",
+      "cluster": "AI search",
+      "category": "SEO",
+      "angle": "Comparison and alternatives pages, docs and help content as citation sources, third-party reviews (G2, Capterra), original data, measuring AI referrals. Use official Google guidance; no hype.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/services/content-marketing/"
+      ]
+    },
+    {
+      "day": 39,
+      "date": "2027-01-03",
+      "type": "article",
+      "title": "Core Web Vitals for Business Owners: What a Slow Website Costs You",
+      "slug": "core-web-vitals",
+      "focusKeyword": "core web vitals",
+      "icp": "SMB owners with slow websites",
+      "intent": "MOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "LCP, INP, CLS in plain words, how to test, common causes (heavy video, sliders, plugins), fixes, link to Google docs.",
+      "internalLinks": [
+        "/web-development-company-india/",
+        "/services/web-development/"
+      ]
+    },
+    {
+      "day": 40,
+      "date": "2027-01-04",
+      "type": "news-roundup",
+      "title": "Marketing News This Week: Ads, Search and Social Updates (4 Jan 2027)",
+      "slug": "marketing-news-4-jan-2027",
+      "focusKeyword": "digital marketing news",
+      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
+      "intent": "TOFU",
+      "cluster": "Weekly news",
+      "category": "Marketing News",
+      "angle": "Research what changed in the last 7 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/"
+      ]
+    },
+    {
+      "day": 41,
+      "date": "2027-01-05",
+      "type": "article",
+      "title": "GEO Audit Checklist: 20 Checks Before You Spend on AI Search",
+      "slug": "geo-audit-checklist",
+      "focusKeyword": "geo audit checklist",
+      "icp": "Business owners deciding whether to invest in GEO",
+      "intent": "BOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "A 20-point audit: crawl access for AI bots, indexing, entity clarity, reviews, citations, content gaps, tracking. How to score it and what to fix first.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/contactus/"
+      ]
+    },
+    {
+      "day": 42,
+      "date": "2027-01-06",
+      "type": "article",
+      "title": "Founder Personal Branding on LinkedIn: A 30-Day Starter Plan",
+      "slug": "founder-personal-branding-linkedin",
+      "focusKeyword": "founder personal branding linkedin",
+      "icp": "Founders and consultants in India and UAE",
+      "intent": "MOFU",
+      "cluster": "Social",
+      "category": "Personal Branding",
+      "angle": "Profile fixes, 30 post ideas grouped by type, comment strategy, turning attention into conversations, what to avoid.",
+      "internalLinks": [
+        "/services/social-media-management/",
+        "/services/content-marketing/"
+      ]
+    },
+    {
+      "day": 43,
+      "date": "2027-01-07",
+      "type": "article",
+      "title": "Dubai Real Estate Marketing: How Brokerages Generate Off-Plan Leads",
+      "slug": "dubai-real-estate-marketing",
+      "focusKeyword": "dubai real estate marketing",
+      "icp": "Dubai real estate brokerages and agents",
+      "intent": "MOFU",
+      "cluster": "UAE",
+      "category": "UAE Marketing",
+      "angle": "Lead sources, Trakheesi/DLD advertising permit rules, landing pages per project, multilingual ads, follow-up speed.",
+      "internalLinks": [
+        "/digital-marketing-agency-uae/",
+        "/services/performance-marketing/"
+      ]
+    },
+    {
+      "day": 44,
+      "date": "2027-01-08",
+      "type": "article",
+      "title": "Retargeting Ads Done Right: Bring Visitors Back Without Annoying Them",
+      "slug": "retargeting-ads-strategy",
+      "focusKeyword": "retargeting ads strategy",
+      "icp": "Businesses with website traffic but few conversions",
+      "intent": "MOFU",
+      "cluster": "Paid ads",
+      "category": "Performance Marketing",
+      "angle": "Audience windows, frequency caps, sequencing, creative per stage, consent and DPDP, measuring incrementality simply.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/analytics/"
+      ]
+    },
+    {
+      "day": 45,
+      "date": "2027-01-09",
+      "type": "article",
+      "title": "Outsourcing Shopify Development to India: What UK and US Brands Should Expect",
+      "slug": "shopify-development-outsourcing",
+      "focusKeyword": "outsource shopify development",
+      "icp": "UK and US D2C brands and Shopify agencies",
+      "intent": "BOFU",
+      "cluster": "International",
+      "category": "Web Development",
+      "angle": "What to outsource (themes, apps, migrations, speed), realistic timelines, how to brief, code and store ownership, QA, time-zone overlap, how to judge quotes. Sourced Shopify docs where facts are used.",
+      "internalLinks": [
+        "/web-development-company-india/",
+        "/services/e-commerce/"
+      ]
+    },
+    {
+      "day": 46,
+      "date": "2027-01-10",
+      "type": "article",
+      "title": "How to Get More Google Reviews Without Breaking Google's Rules",
+      "slug": "how-to-get-google-reviews",
+      "focusKeyword": "how to get google reviews",
+      "icp": "Local businesses in India and UAE",
+      "intent": "MOFU",
+      "cluster": "Local SEO",
+      "category": "SEO",
+      "angle": "Review link, timing, staff scripts, replying, what counts as review gating or fake reviews, handling negative reviews.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/digital-marketing-agency-india/"
+      ]
+    },
+    {
+      "day": 47,
+      "date": "2027-01-11",
+      "type": "news-roundup",
+      "title": "Marketing News This Week: Ads, Search and Social Updates (11 Jan 2027)",
+      "slug": "marketing-news-11-jan-2027",
+      "focusKeyword": "digital marketing news",
+      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
+      "intent": "TOFU",
+      "cluster": "Weekly news",
+      "category": "Marketing News",
+      "angle": "Research what changed in the last 7 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/"
+      ]
+    },
+    {
+      "day": 48,
+      "date": "2027-01-12",
+      "type": "article",
+      "title": "llms.txt and AI Crawlers: What Your Website Actually Needs in 2027",
+      "slug": "llms-txt-ai-crawlers",
+      "focusKeyword": "llms.txt",
+      "icp": "Website owners and developers",
+      "intent": "TOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "What llms.txt is, whether Google or OpenAI use it (check official statements), robots.txt rules for GPTBot, Google-Extended and others, what to allow or block and why.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/services/web-development/"
+      ]
+    },
+    {
+      "day": 49,
+      "date": "2027-01-13",
+      "type": "article",
+      "title": "AI Chatbots on Business Websites: When They Help Sales and When They Hurt",
+      "slug": "ai-chatbot-for-business-website",
+      "focusKeyword": "ai chatbot for business website",
+      "icp": "SMBs considering website chatbots",
+      "intent": "MOFU",
+      "cluster": "Automation",
+      "category": "Marketing Automation",
+      "angle": "Good use cases, bad experiences, handoff to humans, data privacy, cost, measuring impact.",
+      "internalLinks": [
+        "/services/ai-machine-learning/",
+        "/services/marketing-automation/"
+      ]
+    },
+    {
+      "day": 50,
+      "date": "2027-01-14",
+      "type": "article",
+      "title": "GDPR and Outsourcing to India: How to Protect Customer Data When You Hire an Offshore Team",
+      "slug": "gdpr-outsourcing-india",
+      "focusKeyword": "gdpr outsourcing india",
+      "icp": "UK and EU founders hiring development or marketing teams in India",
+      "intent": "MOFU",
+      "cluster": "International",
+      "category": "Web Development",
+      "angle": "Controller vs processor, data processing agreements, international transfer safeguards, access control, India's DPDP Act in brief, a practical checklist. Link official ICO/EU sources; general information, not legal advice.",
+      "internalLinks": [
+        "/blogs/dpdp-act-marketing-compliance/",
+        "/web-development-company-india/"
+      ]
+    },
+    {
+      "day": 51,
+      "date": "2027-01-15",
+      "type": "article",
+      "title": "Marketing Attribution for Small Businesses: Which Channel Really Brought the Sale?",
+      "slug": "marketing-attribution-small-business",
+      "focusKeyword": "marketing attribution small business",
+      "icp": "SMB owners running several channels",
+      "intent": "MOFU",
+      "cluster": "Analytics",
+      "category": "Analytics",
+      "angle": "UTMs, GA4 models, ask-how-did-you-hear, CRM source field, offline conversions, a simple weekly view.",
+      "internalLinks": [
+        "/services/analytics/",
+        "/services/performance-marketing/"
+      ]
+    },
+    {
+      "day": 52,
+      "date": "2027-01-16",
+      "type": "article",
+      "title": "AI Search for Hotels: How Travellers Find Hotels Through ChatGPT and Google AI Mode",
+      "slug": "ai-search-for-hotels",
+      "focusKeyword": "ai search for hotels",
+      "icp": "Independent hotel and homestay owners in India",
+      "intent": "MOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "How AI assistants answer hotel questions, which sources they draw on (Google Business Profile, OTAs, reviews, your site), what a hotel can fix this month.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/blogs/hotel-direct-booking-strategy/"
+      ]
+    },
+    {
+      "day": 53,
+      "date": "2027-01-17",
+      "type": "article",
+      "title": "Reviews, Reddit and Directories: The Off-Site Signals Behind AI Answers",
+      "slug": "brand-mentions-ai-search",
+      "focusKeyword": "brand mentions ai search",
+      "icp": "Indian and UAE SMB owners",
+      "intent": "MOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "Why mentions on other sites matter for GEO, which platforms matter in India and UAE (Google reviews, JustDial, IndiaMART, Bayut, Reddit, Quora, LinkedIn), how to earn mentions without spam.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/services/social-media-management/"
+      ]
+    },
+    {
+      "day": 54,
+      "date": "2027-01-18",
+      "type": "news-roundup",
+      "title": "Marketing News This Week: Ads, Search and Social Updates (18 Jan 2027)",
+      "slug": "marketing-news-18-jan-2027",
+      "focusKeyword": "digital marketing news",
+      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
+      "intent": "TOFU",
+      "cluster": "Weekly news",
+      "category": "Marketing News",
+      "angle": "Research what changed in the last 7 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/"
+      ]
+    },
+    {
+      "day": 55,
+      "date": "2027-01-19",
+      "type": "article",
+      "title": "B2B Lead Generation for Manufacturers and Exporters in India",
+      "slug": "b2b-lead-generation-india",
+      "focusKeyword": "b2b lead generation india",
+      "icp": "Indian manufacturers and exporters",
+      "intent": "MOFU",
+      "cluster": "Industry: B2B",
+      "category": "B2B Marketing",
+      "angle": "Website as a catalogue, LinkedIn, Google Ads on product terms, trade directories, export SEO, case studies, sales follow-up.",
+      "internalLinks": [
+        "/case-studies/heavy-machinery-b2b-lead-generation/",
+        "/services/search-engine-optimisation/"
+      ]
+    },
+    {
+      "day": 56,
+      "date": "2027-01-20",
+      "type": "article",
+      "title": "Agency vs In-House Marketing Team: The Real Cost Comparison",
+      "slug": "agency-vs-in-house-marketing",
+      "focusKeyword": "agency vs in house marketing",
+      "icp": "SMB owners deciding how to staff marketing",
+      "intent": "BOFU",
+      "cluster": "Agency selection",
+      "category": "Digital Marketing",
+      "angle": "Salary ranges only if sourced, tools, management time, hybrid models, when each is right.",
+      "internalLinks": [
+        "/digital-marketing-agency-india/",
+        "/contactus/"
+      ]
+    },
+    {
+      "day": 57,
+      "date": "2027-01-21",
+      "type": "article",
+      "title": "AI Search for Real Estate: How Developers and Dubai Brokerages Show Up in AI Answers",
+      "slug": "ai-search-real-estate",
+      "focusKeyword": "ai search real estate",
+      "icp": "Real estate developers in India and brokerages in Dubai",
+      "intent": "MOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "How buyers use AI assistants for project research, what sources they cite (RERA/DLD data, portals, news, your site), project page structure, compliance points.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/digital-marketing-agency-mumbai/"
+      ]
+    },
+    {
+      "day": 58,
+      "date": "2027-01-22",
+      "type": "article",
+      "title": "AI Automation for Agencies and Consultancies: 7 Workflows Worth Building First",
+      "slug": "ai-automation-workflows-agencies",
+      "focusKeyword": "ai automation for agencies",
+      "icp": "UK, US and UAE agencies and consulting firms",
+      "intent": "MOFU",
+      "cluster": "Automation",
+      "category": "Marketing Automation",
+      "angle": "Lead intake and routing, proposal drafts, reporting, client onboarding, content repurposing, meeting notes to tasks, invoice chasing. Tools (n8n, Make, Zapier) with honest trade-offs, time saved shown as clearly labelled examples.",
+      "internalLinks": [
+        "/services/marketing-automation/",
+        "/blogs/lead-follow-up-automation/"
+      ]
+    },
+    {
+      "day": 59,
+      "date": "2027-01-23",
+      "type": "article",
+      "title": "Travel Agency Marketing: How to Sell Tour Packages Online",
+      "slug": "travel-agency-marketing-ideas",
+      "focusKeyword": "travel agency marketing ideas",
+      "icp": "Travel agencies and tour operators in India and UAE",
+      "intent": "MOFU",
+      "cluster": "Industry: travel",
+      "category": "Travel Marketing",
+      "angle": "Package pages with prices, itinerary content, Instagram, WhatsApp catalogue, seasonal ads, reviews.",
+      "internalLinks": [
+        "/case-studies/dubai-travel-storytelling-seo-conversion-platform/",
+        "/services/web-development/"
+      ]
+    },
+    {
+      "day": 60,
+      "date": "2027-01-24",
+      "type": "article",
+      "title": "What a Good Monthly Marketing Report Should Show You",
+      "slug": "digital-marketing-report-template",
+      "focusKeyword": "digital marketing report template",
+      "icp": "Business owners paying an agency",
+      "intent": "BOFU",
+      "cluster": "Agency selection",
+      "category": "Digital Marketing",
+      "angle": "The 8 numbers that matter, what vanity metrics hide, a report layout, questions to ask your agency each month.",
+      "internalLinks": [
+        "/services/analytics/",
+        "/digital-marketing-agency-india/"
+      ]
+    }
+  ]
+}

@@ -172,6 +172,7 @@ const requestBrochure = async (req, res) => {
     try {
       await fetch(submitUrl, {
         method: 'POST',
+        signal: AbortSignal.timeout(5000), // FormSubmit can hang without answering
         headers: {
           'Content-Type': 'application/json',
           Accept: 'application/json',
