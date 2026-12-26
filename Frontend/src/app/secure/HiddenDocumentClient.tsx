@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import {
   Lock,
   Mail,
+  Phone,
   Loader2,
   ZoomIn,
   ZoomOut,
@@ -141,6 +142,7 @@ interface HiddenDocumentClientProps {
 
 export default function HiddenDocumentClient({ pdfFilename }: HiddenDocumentClientProps) {
   const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
   const [isGated, setIsGated] = useState(true);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
@@ -252,11 +254,11 @@ export default function HiddenDocumentClient({ pdfFilename }: HiddenDocumentClie
   // 4b. Log document access when pdfFilename changes (after verified)
   useEffect(() => {
     if (!isGated && email) {
-      recordDocumentAccess(email, pdfFilename).catch((err) =>
+      recordDocumentAccess(email, pdfFilename, phone).catch((err) =>
         console.error("Failed to log document access:", err)
       );
     }
-  }, [pdfFilename, isGated, email]);
+  }, [pdfFilename, isGated, email, phone]);
 
   // 5. Handle Gated Form Submission
   const handleVerify = async (e: React.FormEvent) => {
@@ -275,6 +277,20 @@ export default function HiddenDocumentClient({ pdfFilename }: HiddenDocumentClie
       return;
     }
 
+    const cleanedPhone = phone.trim();
+    if (!cleanedPhone) {
+      setErrorMessage("Phone number is required.");
+      return;
+    }
+
+    // Allow an optional leading +, spaces, dashes and brackets; require 10-15 digits
+    const phoneDigits = cleanedPhone.replace(/\D/g, "");
+    const phoneFormatOk = /^\+?[\d\s\-()]+$/.test(cleanedPhone);
+    if (!phoneFormatOk || phoneDigits.length < 10 || phoneDigits.length > 15) {
+      setErrorMessage("Please enter a valid phone number (10-15 digits).");
+      return;
+    }
+
     // Security check: restrict access to authorized emails & domains only
     const domain = cleanedEmail.split("@")[1];
     const isWhitelisted = domain === "obsidiansix.com" || cleanedEmail === "dev.obsidiansix@gmail.com";
@@ -287,7 +303,7 @@ export default function HiddenDocumentClient({ pdfFilename }: HiddenDocumentClie
     setIsSubmitting(true);
 
     try {
-      await recordDocumentAccess(cleanedEmail, pdfFilename);
+      await recordDocumentAccess(cleanedEmail, pdfFilename, cleanedPhone);
       setIsGated(false);
     } catch (error: any) {
       console.error("Verification failed:", error);
@@ -375,7 +391,7 @@ export default function HiddenDocumentClient({ pdfFilename }: HiddenDocumentClie
                   Protected Document Access
                 </h2>
                 <p className="text-slate-400 text-sm md:text-base font-medium mt-3.5 max-w-[320px] mx-auto leading-relaxed">
-                  Enter your email address to unlock and securely view the requested document.
+                  Enter your email address and phone number to unlock and securely view the requested document.
                 </p>
               </div>
 
@@ -398,6 +414,20 @@ export default function HiddenDocumentClient({ pdfFilename }: HiddenDocumentClie
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="Enter your email address..."
+                    required
+                    className="w-full bg-slate-950/50 border border-slate-900/80 pl-13 pr-4 py-4.5 rounded-2xl text-sm md:text-base font-medium text-slate-100 placeholder:text-slate-500 outline-none focus:border-[#086ddd] focus:ring-4 focus:ring-[#086ddd]/5 transition-all shadow-inner"
+                  />
+                </div>
+
+                <div className="relative group">
+                  <Phone className="absolute left-4.5 top-1/2 -translate-y-1/2 text-slate-500 group-focus-within:text-[#086ddd] transition-all size-5" />
+                  <input
+                    type="tel"
+                    inputMode="tel"
+                    autoComplete="tel"
+                    value={phone}
+                    onChange={(e) => setPhone(e.target.value)}
+                    placeholder="Enter your phone number..."
                     required
                     className="w-full bg-slate-950/50 border border-slate-900/80 pl-13 pr-4 py-4.5 rounded-2xl text-sm md:text-base font-medium text-slate-100 placeholder:text-slate-500 outline-none focus:border-[#086ddd] focus:ring-4 focus:ring-[#086ddd]/5 transition-all shadow-inner"
                   />
