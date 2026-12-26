@@ -251,15 +251,6 @@ export default function HiddenDocumentClient({ pdfFilename }: HiddenDocumentClie
       });
   }, [isPdfJsLoaded, pdfFilename]);
 
-  // 4b. Log document access when pdfFilename changes (after verified)
-  useEffect(() => {
-    if (!isGated && email) {
-      recordDocumentAccess(email, pdfFilename, phone).catch((err) =>
-        console.error("Failed to log document access:", err)
-      );
-    }
-  }, [pdfFilename, isGated, email, phone]);
-
   // 5. Handle Gated Form Submission
   const handleVerify = async (e: React.FormEvent) => {
     e.preventDefault();

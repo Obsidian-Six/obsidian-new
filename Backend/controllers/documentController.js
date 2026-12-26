@@ -11,6 +11,10 @@ async function sendAccessEmail(userEmail, documentName, userPhone) {
       user: process.env.SMTP_USER ,
       pass: process.env.SMTP_PASS ,
     },
+    // Fail fast instead of hanging if the mail server is slow
+    connectionTimeout: 10000,
+    greetingTimeout: 10000,
+    socketTimeout: 15000,
   });
 
   const mailOptions = {
@@ -47,16 +51,41 @@ const logDocumentAccess = async (req, res) => {
         phone: phone || '',
         documentName,
       });
-      // Send notification email via SMTP
-      await sendAccessEmail(email, documentName, phone);
 
-    // Notify info@obsidiansix.com using FormSubmit.co
-    const ENQUIRY_EMAIL = 'info@obsidiansix.com';
-    const submitUrl = `https://formsubmit.co/ajax/${encodeURIComponent(ENQUIRY_EMAIL)}`;
+    // Answer the visitor right away so the document opens without waiting.
+    res.status(201).json({
+      success: true,
+      message: 'Access logged successfully',
+      data: accessLog,
+    });
 
-    try {
+    // Admin notifications run in the background. They never block the visitor.
+    notifyDocumentAccess(email, documentName, phone).catch((err) =>
+      console.error('Document access notification error:', err.message)
+    );
+  } catch (error) {
+    console.error('Log Document Access Error:', error.message);
+    res.status(500).json({
+      success: false,
+      message: 'Server error',
+      error: error.message,
+    });
+  }
+};
+
+// Sends the SMTP email and the FormSubmit notification for a document view.
+async function notifyDocumentAccess(email, documentName, phone) {
+  // Send notification email via SMTP
+  await sendAccessEmail(email, documentName, phone);
+
+  // Notify info@obsidiansix.com using FormSubmit.co
+  const ENQUIRY_EMAIL = 'info@obsidiansix.com';
+  const submitUrl = `https://formsubmit.co/ajax/${encodeURIComponent(ENQUIRY_EMAIL)}`;
+
+  try {
       await fetch(submitUrl, {
         method: 'POST',
+        signal: AbortSignal.timeout(10000), // FormSubmit can hang without answering
         headers: {
           'Content-Type': 'application/json',
           Accept: 'application/json',
@@ -69,25 +98,11 @@ const logDocumentAccess = async (req, res) => {
           'Access Timestamp': new Date().toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }),
         }),
       });
-    } catch (emailError) {
-      // Log the email notification error but don't fail the API request (since DB record is saved successfully)
-      console.error('Email Notification Error:', emailError.message);
-    }
-
-    res.status(201).json({
-      success: true,
-      message: 'Access logged successfully',
-      data: accessLog,
-    });
-  } catch (error) {
-    console.error('Log Document Access Error:', error.message);
-    res.status(500).json({
-      success: false,
-      message: 'Server error',
-      error: error.message,
-    });
+  } catch (emailError) {
+    // The DB record is already saved, so only log this
+    console.error('Email Notification Error:', emailError.message);
   }
-};
+}
 
 // --- NEW CODE: BROCHURE EMAILING CONTROLLER ---
 const path = require('path');
