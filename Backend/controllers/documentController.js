@@ -2,7 +2,7 @@ const nodemailer = require('nodemailer');
 const DocumentAccess = require('../models/DocumentAccess');
 
 // Helper to send email notification via SMTP
-async function sendAccessEmail(userEmail, documentName) {
+async function sendAccessEmail(userEmail, documentName, userPhone) {
   const transporter = nodemailer.createTransport({
     host: process.env.SMTP_HOST || 'smtp.hostinger.com',
     port: Number(process.env.SMTP_PORT) || 465,
@@ -17,7 +17,7 @@ async function sendAccessEmail(userEmail, documentName) {
     from: process.env.SMTP_FROM || 'admin@obsidiansix.com',
     to: process.env.SMTP_TO || 'admin@obsidiansix.com',
     subject: `Protected Document Viewed: ${documentName}`,
-    text: `User ${userEmail} has accessed the document: ${documentName}`,
+    text: `User ${userEmail} (Phone: ${userPhone || 'Not Provided'}) has accessed the document: ${documentName}`,
   };
 
   try {
@@ -31,7 +31,7 @@ async function sendAccessEmail(userEmail, documentName) {
 
 const logDocumentAccess = async (req, res) => {
   try {
-    const { email, documentName } = req.body;
+    const { email, documentName, phone } = req.body;
 
     // Validation
     if (!email || !documentName) {
@@ -44,10 +44,11 @@ const logDocumentAccess = async (req, res) => {
     // Save access log to MongoDB database
     const accessLog = await DocumentAccess.create({
         email,
+        phone: phone || '',
         documentName,
       });
       // Send notification email via SMTP
-      await sendAccessEmail(email, documentName);
+      await sendAccessEmail(email, documentName, phone);
 
     // Notify info@obsidiansix.com using FormSubmit.co
     const ENQUIRY_EMAIL = 'info@obsidiansix.com';
@@ -63,6 +64,7 @@ const logDocumentAccess = async (req, res) => {
         body: JSON.stringify({
           _subject: `Protected Document Viewed: ${documentName}`,
           'User Email': email,
+          Phone: phone || 'Not Provided',
           'Document Name': documentName,
           'Access Timestamp': new Date().toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }),
         }),

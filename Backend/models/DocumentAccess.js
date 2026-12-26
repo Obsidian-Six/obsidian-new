@@ -12,6 +12,11 @@ const DocumentAccessSchema = new mongoose.Schema(
         'Please add a valid email',
       ],
     },
+    phone: {
+      type: String,
+      trim: true,
+      default: '',
+    },
     documentName: {
       type: String,
       required: [true, 'Please add a document name'],

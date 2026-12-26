@@ -120,10 +120,12 @@ async function sendContactUsToGAS(contactUs: Contact): Promise<void> {
  * Sends a POST request to log gated document access in the Express Backend and trigger email alerts.
  * @param email - User's email address.
  * @param documentName - Name of the document accessed (e.g., 'task1.pdf').
+ * @param phone - User's phone number.
  */
 export async function recordDocumentAccess(
   email: string,
-  documentName: string
+  documentName: string,
+  phone: string = ""
 ): Promise<any> {
   const apiBase = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
   const response = await fetch(`${apiBase}/api/documents/access`, {
@@ -132,7 +134,7 @@ export async function recordDocumentAccess(
       "Content-Type": "application/json",
       Accept: "application/json",
     },
-    body: JSON.stringify({ email, documentName }),
+    body: JSON.stringify({ email, documentName, phone }),
   });
 
   if (!response.ok) {
