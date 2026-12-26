@@ -22,16 +22,16 @@ const documents = [
     size: "60 KB",
   },
   {
-    title: "Task 3 Blueprint",
-    description: "Gated blueprint and detailed asset specifications.",
+    title: "Meta Ads Results",
+    description: "Ads Manager screenshots: leads, cost per lead, purchases and ROAS.",
     slug: "Task-3.pdf",
-    size: "2.6 MB",
+    size: "3.9 MB",
   },
   {
-    title: "Google Ads Brochure",
-    description: "Marketing and strategy brochure overview.",
+    title: "Google Ads Case Studies",
+    description: "Five Google Ads accounts: spend, leads, orders and ROAS.",
     slug: "GOOGLE_ADS_X_OBS.pdf",
-    size: "16.9 MB",
+    size: "2.1 MB",
   },
   {
     title: "Google Ads Final Blueprint",
