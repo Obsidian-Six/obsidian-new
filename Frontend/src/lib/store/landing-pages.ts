@@ -849,6 +849,366 @@ export const landingPages: Record<string, LandingPageData> = {
     areaServed: { type: "Country", name: "India" },
     serviceType: "Real estate website development",
   },
+
+  "website-development-company-dubai": {
+    path: "/website-development-company-dubai",
+    metaTitle: "Website Development Company in Dubai",
+    metaDescription:
+      "Website development for Dubai and UAE businesses by Obsidian Six. Custom, fast, SEO-ready websites and stores in English and Arabic. Fixed quotes in AED.",
+    breadcrumb: "Website Development Company Dubai",
+    eyebrow: "Websites for Dubai and UAE businesses",
+    h1: "Website Development Company for Dubai Businesses",
+    intro:
+      "Obsidian Six builds custom websites, online stores and web apps for businesses in Dubai and across the UAE. We already run marketing for UAE clients, so we build sites around how customers in the Emirates search, compare and enquire.",
+    sections: [
+      {
+        heading: "Built for a crowded, high-cost market",
+        paragraphs: [
+          "Clicks are expensive in Dubai, so a slow or unclear website wastes real money. We build fast custom sites where the offer, the proof and the next step are visible on the first screen, with WhatsApp and call buttons that work the way UAE customers prefer to enquire.",
+          "We work with business setup and consulting firms, real estate brokerages, travel and tourism operators, clinics and service companies.",
+        ],
+      },
+      {
+        heading: "English and Arabic, built properly",
+        paragraphs: [
+          "Where you need Arabic, we build true right-to-left layouts with separate URLs for each language so Google can index both. Pages are structured around the services, free zones and areas your customers search for.",
+          "Forms connect to your CRM, WhatsApp and email so every enquiry reaches your team in seconds, tagged with its source.",
+        ],
+      },
+      {
+        heading: "A senior team at a sensible price",
+        paragraphs: [
+          "Our designers and developers are based in India and work UAE hours, with a 1.5 hour time difference. You get a written scope, a fixed quote in AED and designs to approve before any code is written. The domain, hosting and code stay in your company's name.",
+        ],
+      },
+    ],
+    servicesHeading: "Website services for UAE businesses",
+    services: SERVICES_WEB,
+    processHeading: "How a website project runs",
+    process: PROCESS_WEB,
+    industries: ["Business setup and consulting", "Real estate", "Travel and tourism", "Healthcare", "Finance", "E-commerce"],
+    caseStudySlugs: ["ab-capital-lead-generation", "usa-based-ngo", "sportsxcoin"],
+    faq: [
+      {
+        question: "Do you have an office in Dubai?",
+        answer: "Our teams are based in Mumbai and Bhopal, India. We work with UAE clients over calls, video and WhatsApp during UAE business hours.",
+      },
+      {
+        question: "Can you build the website in Arabic and English?",
+        answer: "Yes. We build right-to-left Arabic layouts alongside English, each with its own URLs so both can rank.",
+      },
+      {
+        question: "How do you price a website for a UAE business?",
+        answer: "We give a fixed quote in AED after a short scoping call. The price depends on pages, design, languages and integrations.",
+      },
+      {
+        question: "Do you also run marketing in the UAE?",
+        answer: "Yes. The same team runs SEO and paid campaigns for UAE clients. See our digital marketing agency UAE page.",
+      },
+    ],
+    ctaHeading: "Get a website quote for your UAE business",
+    ctaText: "Tell us what you need built. We reply within one working day with a scope, timeline and fixed price.",
+    areaServed: { type: "City", name: "Dubai" },
+    serviceType: "Web development",
+  },
+
+  "website-development-company-london": {
+    path: "/website-development-company-london",
+    metaTitle: "Website Development for London Businesses",
+    metaDescription:
+      "Website development for London and UK businesses by Obsidian Six, a senior Next.js and React team in India. Fixed quotes in GBP, UK-hours overlap, you own the code.",
+    breadcrumb: "Website Development Company London",
+    eyebrow: "Websites for London and UK businesses",
+    h1: "Website Development Company for London Businesses",
+    intro:
+      "Obsidian Six builds custom websites, online stores and web apps for London and UK businesses and agencies. You work with a senior design and development team in India, with a clear scope, a fixed price in pounds and daily overlap with UK working hours.",
+    sections: [
+      {
+        heading: "The doubts UK clients have, answered",
+        paragraphs: [
+          "Hiring an overseas team raises fair questions about quality, communication and control. So we keep it simple. One named project lead. Designs approved in Figma before development. A staging link you can check at any time. Weekly calls in UK hours and written updates in between.",
+          "The repository, hosting and domain are in your name from the first day, so you are never locked in.",
+        ],
+      },
+      {
+        heading: "Built for speed, search and data protection",
+        paragraphs: [
+          "We write custom code in Next.js and React, which keeps pages fast and Core Web Vitals healthy. Sites ship with clean URLs, structured data, redirects and analytics in place.",
+          "For UK projects we build cookie consent and form consent with UK GDPR in mind, collect only the data you need and sign a data processing agreement where one is required. This is general information, not legal advice.",
+        ],
+      },
+      {
+        heading: "For businesses and for agencies",
+        paragraphs: [
+          "Founders and marketing teams use us to design and build the whole site. UK agencies use us as a white-label development partner for builds, Shopify work and overflow. Either way you get a fixed quote and a start date in writing.",
+        ],
+      },
+    ],
+    servicesHeading: "Website services for UK businesses",
+    services: SERVICES_WEB,
+    processHeading: "How a website project runs",
+    process: PROCESS_WEB,
+    industries: ["Professional services", "E-commerce and D2C", "SaaS and startups", "Agencies", "Charities and non-profits", "Hospitality"],
+    caseStudySlugs: ["usa-based-ngo", "sportsxcoin", "ab-capital-lead-generation"],
+    faq: [
+      {
+        question: "Do you have an office in London?",
+        answer: "No. Our teams are in Mumbai and Bhopal, India. We work with UK clients remotely, with calls during UK working hours.",
+      },
+      {
+        question: "How much overlap is there with UK hours?",
+        answer: "India is 4.5 to 5.5 hours ahead of the UK, so UK mornings and early afternoons overlap with our working day.",
+      },
+      {
+        question: "Who owns the code?",
+        answer: "You do. The repository, hosting and domain are in your name, and we hand over all logins.",
+      },
+      {
+        question: "Can we start with a small project?",
+        answer: "Yes. Many clients start with a small paid pilot, such as one landing page or a speed fix, before a full build.",
+      },
+    ],
+    ctaHeading: "Get a website quote in pounds",
+    ctaText: "Tell us what you need built. We reply within one working day with a scope, timeline and fixed price.",
+    areaServed: { type: "City", name: "London" },
+    serviceType: "Web development",
+  },
+
+  "website-development-company-bangalore": {
+    path: "/website-development-company-bangalore",
+    metaTitle: "Website Development Company for Bangalore",
+    metaDescription:
+      "Website development for Bangalore startups and businesses by Obsidian Six. Custom Next.js websites, web apps and stores that load fast and convert.",
+    breadcrumb: "Website Development Company Bangalore",
+    eyebrow: "Websites for Bangalore startups and businesses",
+    h1: "Website Development Company for Bangalore Businesses",
+    intro:
+      "Obsidian Six builds custom websites, web apps and online stores for startups and established businesses in Bangalore. We write the code ourselves in Next.js and React and plan every site around the action you want a visitor to take.",
+    sections: [
+      {
+        heading: "For startups that need more than a template",
+        paragraphs: [
+          "A Bangalore startup's website has to explain a new product quickly, capture demo requests and keep up as the company changes. We design clear product and pricing pages, build them in fast custom code and add an admin panel so your team can publish updates without a developer.",
+          "For SaaS and B2B companies we connect forms to your CRM and set up conversion tracking from day one.",
+        ],
+      },
+      {
+        heading: "For established businesses",
+        paragraphs: [
+          "Clinics, institutes, real estate firms, manufacturers and service companies use us to replace slow, dated sites with ones that bring calls and enquiries. We rebuild without losing your Google rankings by redirecting every old URL to its new page.",
+          "For brands that sell online we build stores with Indian payment gateways, shipping rules and order emails.",
+        ],
+      },
+      {
+        heading: "Clear scope and full ownership",
+        paragraphs: [
+          "You get a written scope, a fixed price and designs to approve before development. We work with Bangalore clients over calls and video. The domain, hosting and code are in your name.",
+        ],
+      },
+    ],
+    servicesHeading: "Website services for Bangalore businesses",
+    services: SERVICES_WEB,
+    processHeading: "How a website project runs",
+    process: PROCESS_WEB,
+    industries: ["SaaS and startups", "B2B technology", "Healthcare", "Education", "Real estate", "E-commerce and D2C"],
+    caseStudySlugs: ["sportsxcoin", "usa-based-ngo", "pachmarhi-ayurveda"],
+    faq: [
+      {
+        question: "Do you have an office in Bangalore?",
+        answer: "Our offices are in Mumbai and Bhopal. We work with Bangalore clients remotely over calls and video.",
+      },
+      {
+        question: "Can you build a web app as well as a marketing website?",
+        answer: "Yes. We build marketing sites, web apps with logins and dashboards, and the backend and hosting they need.",
+      },
+      {
+        question: "How much does a website cost?",
+        answer: "We give a fixed quote after a short call. Our website cost calculator shows a rough range in a minute.",
+      },
+    ],
+    ctaHeading: "Get a website quote for your Bangalore business",
+    ctaText: "Tell us what you need built. We reply within one working day with a scope, timeline and fixed price.",
+    areaServed: { type: "City", name: "Bengaluru" },
+    serviceType: "Web development",
+  },
+
+  "website-development-company-chennai": {
+    path: "/website-development-company-chennai",
+    metaTitle: "Website Development Company for Chennai",
+    metaDescription:
+      "Website development for Chennai businesses by Obsidian Six. Custom, fast, SEO-ready websites, B2B catalogues and online stores with fixed quotes.",
+    breadcrumb: "Website Development Company Chennai",
+    eyebrow: "Websites for Chennai businesses",
+    h1: "Website Development Company for Chennai Businesses",
+    intro:
+      "Obsidian Six builds custom websites, product catalogues and online stores for businesses in Chennai. Every site is coded for speed, set up for Google and built to turn visitors into enquiries.",
+    sections: [
+      {
+        heading: "For manufacturers, exporters and B2B companies",
+        paragraphs: [
+          "Chennai's manufacturing, automotive and export businesses are often judged by buyers who have never visited the plant. We build websites that show capability clearly: product and capability pages, certifications, industries served and a request-for-quote form that reaches your sales team immediately.",
+          "Catalogues can be managed from an admin panel so your team adds products and specifications without a developer.",
+        ],
+      },
+      {
+        heading: "For hospitals, institutes and service businesses",
+        paragraphs: [
+          "We build doctor and treatment pages for healthcare providers, course and admission pages for institutes, and service pages for professional firms, each with a short enquiry form and WhatsApp button.",
+          "Sites load fast on mobile data and ship with clean URLs, structured data and Search Console connected, so they can start appearing for local searches.",
+        ],
+      },
+      {
+        heading: "Fixed price, your ownership",
+        paragraphs: [
+          "We agree the scope and price in writing and show designs before building. We work with Chennai clients over calls and video. The domain, hosting and code stay in your name.",
+        ],
+      },
+    ],
+    servicesHeading: "Website services for Chennai businesses",
+    services: SERVICES_WEB,
+    processHeading: "How a website project runs",
+    process: PROCESS_WEB,
+    industries: ["Manufacturing and automotive", "Exporters", "Healthcare", "Education", "IT services", "Retail and D2C"],
+    caseStudySlugs: ["usa-based-ngo", "sportsxcoin", "shim-bhopal-mba-admissions"],
+    faq: [
+      {
+        question: "Do you have an office in Chennai?",
+        answer: "Our offices are in Mumbai and Bhopal. We work with Chennai clients remotely over calls and video.",
+      },
+      {
+        question: "Can you build a product catalogue with quote requests?",
+        answer: "Yes. We build catalogues with categories, specifications and request-for-quote forms that go straight to your sales team.",
+      },
+      {
+        question: "How much does a website cost?",
+        answer: "We give a fixed quote after a short call. Our website cost calculator shows a rough range in a minute.",
+      },
+    ],
+    ctaHeading: "Get a website quote for your Chennai business",
+    ctaText: "Tell us what you need built. We reply within one working day with a scope, timeline and fixed price.",
+    areaServed: { type: "City", name: "Chennai" },
+    serviceType: "Web development",
+  },
+
+  "website-development-company-las-vegas": {
+    path: "/website-development-company-las-vegas",
+    metaTitle: "Website Development for Las Vegas Businesses",
+    metaDescription:
+      "Website development for Las Vegas businesses by Obsidian Six. Custom, fast websites and stores built by a senior team in India. Fixed USD quotes.",
+    breadcrumb: "Website Development Company Las Vegas",
+    eyebrow: "Websites for Las Vegas businesses",
+    h1: "Website Development for Las Vegas Businesses",
+    intro:
+      "Obsidian Six builds custom websites, online stores and web apps for businesses in Las Vegas. We currently work with a Las Vegas client, and deliver from our studios in India with a fixed price in US dollars and scheduled calls in Pacific time.",
+    sections: [
+      {
+        heading: "Websites for a city that sells experiences",
+        paragraphs: [
+          "Las Vegas businesses compete for visitors and locals who decide fast and mostly on a phone. Hospitality and events, real estate, home services, clinics and local retailers all need a site that loads quickly, shows the offer and makes booking or calling one tap away.",
+          "We design around that single action and build in custom code so the site stays fast when traffic spikes.",
+        ],
+      },
+      {
+        heading: "How working with an overseas team actually goes",
+        paragraphs: [
+          "You get one project lead, a written scope and a fixed quote. You approve designs in Figma before development and can open a staging link at any time. We hold calls in your morning and send written updates while you are offline, so work moves while you sleep.",
+          "The repository, hosting and domain are in your name. You are never locked in.",
+        ],
+      },
+      {
+        heading: "Ready for search and ads",
+        paragraphs: [
+          "Sites ship with clean URLs, local business structured data, Google Business Profile links, analytics and conversion tracking, so local SEO and paid campaigns can start on launch day.",
+        ],
+      },
+    ],
+    servicesHeading: "Website services for Las Vegas businesses",
+    services: SERVICES_WEB,
+    processHeading: "How a website project runs",
+    process: PROCESS_WEB,
+    industries: ["Hospitality and events", "Real estate", "Home services", "Healthcare and wellness", "Retail and e-commerce", "Professional services"],
+    caseStudySlugs: ["usa-based-ngo", "sportsxcoin", "ten-on-ten-stays"],
+    faq: [
+      {
+        question: "Are you based in Las Vegas?",
+        answer: "No. Our teams are in Mumbai and Bhopal, India. We work with our Las Vegas client remotely, with calls scheduled in Pacific time.",
+      },
+      {
+        question: "How do calls work across time zones?",
+        answer: "We schedule calls in your morning, which is our evening, and keep written updates flowing in between.",
+      },
+      {
+        question: "Who owns the website and code?",
+        answer: "You do. The domain, hosting and repository are in your name and we hand over all logins.",
+      },
+    ],
+    ctaHeading: "Get a website quote in US dollars",
+    ctaText: "Tell us what you need built. We reply within one working day with a scope, timeline and fixed price.",
+    areaServed: { type: "City", name: "Las Vegas" },
+    serviceType: "Web development",
+  },
+
+  "web-development-company-usa": {
+    path: "/web-development-company-usa",
+    metaTitle: "Web Development Team for US Businesses",
+    metaDescription:
+      "Web development for US businesses and agencies by Obsidian Six. A senior Next.js, React and Shopify team in India. Fixed USD quotes. You own the code.",
+    breadcrumb: "Web Development Company USA",
+    eyebrow: "For US businesses, startups and agencies",
+    h1: "Web Development Company for US Businesses",
+    intro:
+      "Obsidian Six is a web development team in India that builds custom websites, Shopify and e-commerce stores and web apps for US businesses, startups and agencies. You get senior people, a fixed price in dollars and full ownership of the code.",
+    sections: [
+      {
+        heading: "Why US companies work with us",
+        paragraphs: [
+          "The usual worries about offshore development are quality, communication and control. We handle each one directly: a named project lead, designs approved before development, a staging site you can open at any time, and calls in your morning with written updates in between.",
+          "We have delivered for a US-based non-profit and currently work with a client in Las Vegas.",
+        ],
+      },
+      {
+        heading: "What we build",
+        paragraphs: [
+          "Marketing websites in Next.js and React that load fast and rank. Shopify and custom stores. Web apps with logins, dashboards and integrations. For agencies, white-label builds and overflow development under your brand.",
+          "Every build includes clean URLs, structured data, analytics and conversion tracking, and accessibility basics such as contrast, labels and keyboard navigation.",
+        ],
+      },
+      {
+        heading: "Simple commercial terms",
+        paragraphs: [
+          "A written scope and fixed quote in USD, milestone payments, and a contract that assigns the code and designs to you. The repository, hosting and domain are in your name from day one. Many clients start with a small paid pilot before a full project.",
+        ],
+      },
+    ],
+    servicesHeading: "Web development services for US clients",
+    services: SERVICES_WEB,
+    processHeading: "How a project runs",
+    process: PROCESS_WEB,
+    industries: ["Startups and SaaS", "E-commerce and D2C", "Agencies", "Non-profits", "Hospitality", "Professional services"],
+    caseStudySlugs: ["usa-based-ngo", "sportsxcoin", "ab-capital-lead-generation"],
+    faq: [
+      {
+        question: "Do you have a US office?",
+        answer: "No. Our teams are in Mumbai and Bhopal, India. We work with US clients remotely and schedule calls in US morning hours.",
+      },
+      {
+        question: "Who owns the code and designs?",
+        answer: "You do. Ownership is assigned to you in the contract, and the repository, hosting and domain are in your name.",
+      },
+      {
+        question: "Can we start with a small pilot?",
+        answer: "Yes. A landing page, a speed fix or a single feature is a common first project.",
+      },
+      {
+        question: "Do you work white-label for agencies?",
+        answer: "Yes. We build under your brand and stay behind the scenes.",
+      },
+    ],
+    ctaHeading: "Get a fixed quote in US dollars",
+    ctaText: "Tell us what you need built. We reply within one working day with a scope, timeline and fixed price.",
+    areaServed: { type: "Country", name: "United States" },
+    serviceType: "Web development",
+  },
 };
 
 export const landingPageSlugs = Object.keys(landingPages);
