@@ -66,6 +66,8 @@ This is the setup we build for most service businesses with one to five salespeo
 | 6. Nurture | Leads not ready to buy get useful follow-ups over days or weeks | WhatsApp templates, email |
 | 7. Report | Weekly: leads by source, response time, conversion | CRM dashboard, GA4 |
 
+![Seven-step lead follow-up automation map from capture to weekly report](/blog-diagrams/lead-follow-up-automation-map.svg)
+
 ## Step by step
 
 ### Capture every lead in one place

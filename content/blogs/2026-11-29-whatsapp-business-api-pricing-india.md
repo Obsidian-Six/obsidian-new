@@ -71,6 +71,8 @@ Meta publishes the rate card as downloadable files, and Indian news and billing 
 | Authentication | ₹0.115 |
 | Service (after 1,000 free per number per month) | ₹0.115 |
 
+![Bar chart of WhatsApp Business API pricing in India per message: marketing ₹0.8631, utility, authentication and service ₹0.115](/blog-diagrams/whatsapp-business-api-pricing-india-rates.svg)
+
 The marketing, utility and authentication figures are from [Cashify's November 2026 breakdown of the revised rates](https://www.cashify.in/news/business-whatsapp-messages-price-revised-in-india-new-rates-explained). [IBTimes India reported the same ₹0.115 rate](https://www.ibtimes.co.in/whatsapp-business-messages-become-paid-october-1-india-prices-rules-what-changes-906727) for utility, authentication and service messages, before GST. Meta's own documentation confirms that [service messages are charged at the same rate as utility and authentication in each market](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages/).
 
 Look at the gap. One marketing message costs about 7.5 times a utility message. That one ratio explains most surprise bills: a business that sends a lot of promotions pays for promotions, not for "WhatsApp".

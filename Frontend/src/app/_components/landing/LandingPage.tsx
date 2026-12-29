@@ -2,7 +2,7 @@ import { getSlug } from "@/lib/utils";
 import Link from "next/link";
 import Image from "next/image";
 import caseStudiesData from "@/lib/store/case-studies";
-import type { LandingPageData } from "@/lib/store/landing-pages";
+import { landingPages, type LandingPageData } from "@/lib/store/landing-pages";
 import {
   BUSINESS,
   SITE_URL,
@@ -242,6 +242,31 @@ export default function LandingPage({ data }: { data: LandingPageData }) {
               </details>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* RELATED PAGES: keeps every landing page one click from the others */}
+      <section className="px-6 pb-16">
+        <div className="mx-auto max-w-6xl border-t border-slate-200 pt-10">
+          <h2 className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">More from Obsidian Six</h2>
+          <ul className="mt-5 flex flex-wrap gap-3">
+            {data.serviceType !== "Digital marketing" && (
+              <li>
+                <Link href="/website-cost-calculator/" className="inline-block rounded-full border border-[#052D69] px-4 py-2 text-sm font-semibold text-[#052D69] hover:bg-[#E6F0F9]">
+                  Website cost calculator
+                </Link>
+              </li>
+            )}
+            {Object.values(landingPages)
+              .filter((p) => p.path !== data.path)
+              .map((p) => (
+                <li key={p.path}>
+                  <Link href={`${p.path}/`} className="inline-block rounded-full border border-slate-200 px-4 py-2 text-sm text-slate-700 hover:border-[#052D69] hover:text-[#052D69]">
+                    {p.breadcrumb}
+                  </Link>
+                </li>
+              ))}
+          </ul>
         </div>
       </section>
 

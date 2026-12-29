@@ -374,6 +374,481 @@ export const landingPages: Record<string, LandingPageData> = {
     areaServed: { type: "City", name: "Bhopal" },
     serviceType: "Digital marketing",
   },
+
+  "website-development-company-bhopal": {
+    path: "/website-development-company-bhopal",
+    metaTitle: "Website Development Company in Bhopal",
+    metaDescription:
+      "Website development company in Bhopal. Custom, fast, SEO-ready websites and online stores built by Obsidian Six on Hoshangabad Road. Get a fixed quote.",
+    breadcrumb: "Website Development Company Bhopal",
+    eyebrow: "Danish Nagar, Hoshangabad Road, Bhopal",
+    h1: "Website Development Company in Bhopal",
+    intro:
+      "Obsidian Six builds custom websites, online stores and web apps for businesses in Bhopal and across Madhya Pradesh. Our developers and designers work from our Bhopal office, so you can meet the people who write your code.",
+    sections: [
+      {
+        heading: "A website team you can meet in Bhopal",
+        paragraphs: [
+          "Most Bhopal businesses get their first website from a freelancer or a template seller. It works for a while, then the freelancer stops answering, the plugins break and nobody knows where the domain login is. We work differently. You get a written scope, a fixed price, a timeline and a team you can visit on Hoshangabad Road.",
+          "We build for colleges and coaching institutes, hotels, clinics and hospitals, showrooms, manufacturers and local brands. The same team also builds for clients in Mumbai and Dubai, so a Bhopal project gets the same design and code standards.",
+        ],
+      },
+      {
+        heading: "Websites that bring calls, enquiries and walk-ins",
+        paragraphs: [
+          "A website is only useful if it brings business. Every site we build has click-to-call and WhatsApp buttons, short enquiry forms that reach your phone and email at once, a Google Maps link to your location and pages written around what your customers in Bhopal search for.",
+          "Sites are coded to load fast on mobile data, because most local visitors arrive from a phone. We set up Google Search Console and Google Business Profile links at launch so the site can start showing in local searches.",
+        ],
+      },
+      {
+        heading: "You own everything",
+        paragraphs: [
+          "The domain, hosting account and source code are registered in your name. At launch we hand over the logins and show your team how to update content. If you want us to maintain the site, we offer a yearly support plan. If you do not, you are free to take the code anywhere.",
+        ],
+      },
+    ],
+    servicesHeading: "Website services for Bhopal businesses",
+    services: SERVICES_WEB,
+    processHeading: "How a website project runs",
+    process: PROCESS_WEB,
+    industries: ["Colleges and coaching", "Hotels and restaurants", "Clinics and hospitals", "Retail and showrooms", "Real estate", "Manufacturing"],
+    caseStudySlugs: ["sweet-protection-custom-tech-ecommerce-performance-gear", "usa-based-ngo", "sportsxcoin"],
+    faq: [
+      {
+        question: "How much does a website cost in Bhopal?",
+        answer:
+          "It depends on the number of pages, the design work and features such as online payments or an admin panel. We give a fixed quote after a short call, and you can get a rough range first from our website cost calculator.",
+      },
+      {
+        question: "Can we meet your team in Bhopal?",
+        answer: "Yes. Our office is in Danish Nagar, Hoshangabad Road, Bhopal 462026. Call +91 80856 52729 to fix a time.",
+      },
+      {
+        question: "How long does a business website take?",
+        answer: "A focused business website usually takes three to five weeks from approved design to launch. Online stores and web apps take longer.",
+      },
+      {
+        question: "Do you also redesign old websites?",
+        answer: "Yes. We redesign and rebuild existing sites and redirect every old page to its new address so your Google rankings carry over.",
+      },
+    ],
+    ctaHeading: "Get a website quote in Bhopal",
+    ctaText: "Tell us what you need built. We reply within one working day with a scope, timeline and fixed price.",
+    areaServed: { type: "City", name: "Bhopal" },
+    serviceType: "Web development",
+  },
+
+  "website-development-company-mumbai": {
+    path: "/website-development-company-mumbai",
+    metaTitle: "Website Development Company in Mumbai",
+    metaDescription:
+      "Website development company in Mumbai. Obsidian Six builds custom Next.js websites, e-commerce stores and web apps that load fast and rank. Get a fixed quote.",
+    breadcrumb: "Website Development Company Mumbai",
+    eyebrow: "Platinum BKC, Bandra, Mumbai",
+    h1: "Website Development Company in Mumbai",
+    intro:
+      "Obsidian Six designs and builds custom websites, e-commerce stores and web apps for Mumbai businesses. We write the code ourselves in Next.js and React, and the same team handles design, SEO setup and launch.",
+    sections: [
+      {
+        heading: "Built for a market where every competitor has a website",
+        paragraphs: [
+          "In Mumbai, having a website is not an advantage. Having one that loads in a second, explains your offer clearly and turns a visitor into an enquiry is. We build sites around that one job, for D2C brands, finance and consulting firms, real estate developers, clinics and startups.",
+          "We avoid heavy page builders and stacks of plugins. Custom code keeps the site fast, secure and cheap to run, and it means the design is yours and not a template three other firms in your category are using.",
+        ],
+      },
+      {
+        heading: "Design, development and marketing in one team",
+        paragraphs: [
+          "Because our team also runs SEO and paid campaigns, your site is built the way marketers need it: clean URLs, correct titles, structured data, conversion tracking and landing pages designed around one action. You do not need a second agency to fix the site before ads can run.",
+          "For online stores we set up catalogues, Razorpay and other Indian payment gateways, shipping rules and order emails. For service firms we connect forms to your CRM and WhatsApp so no lead is lost.",
+        ],
+      },
+      {
+        heading: "Clear scope, fixed price, full ownership",
+        paragraphs: [
+          "You approve every screen in Figma before development starts, and the price is fixed against that scope. At launch the domain, hosting and source code are in your name, with logins handed over.",
+        ],
+      },
+    ],
+    servicesHeading: "Website services for Mumbai businesses",
+    services: SERVICES_WEB,
+    processHeading: "How a website project runs",
+    process: PROCESS_WEB,
+    industries: ["E-commerce and D2C", "Finance and consulting", "Real estate", "Healthcare", "Hospitality", "Startups"],
+    caseStudySlugs: ["sweet-protection-custom-tech-ecommerce-performance-gear", "usa-based-ngo", "sportsxcoin"],
+    faq: [
+      {
+        question: "What does website development cost in Mumbai?",
+        answer:
+          "A business website, an online store and a custom web app are priced very differently. We share a fixed quote after a short scoping call. Our website cost calculator gives a rough range in a minute.",
+      },
+      {
+        question: "Do you build on WordPress or Shopify?",
+        answer:
+          "We build most sites in custom Next.js and React code. For stores where Shopify is the better fit, we build on Shopify. If you already run WordPress, we can improve it or move you off it without losing SEO.",
+      },
+      {
+        question: "Can you take over a half-finished website?",
+        answer: "Yes. We review the existing code and design first, then tell you honestly whether to finish it or rebuild it.",
+      },
+      {
+        question: "Where is your Mumbai office?",
+        answer: "Platinum BKC, 3rd Floor, Bandra, Mumbai 400051. Call +91 80856 52729 to book a meeting.",
+      },
+    ],
+    ctaHeading: "Get a website quote in Mumbai",
+    ctaText: "Share what you need built and we will come back within one working day with a scope, timeline and fixed price.",
+    areaServed: { type: "City", name: "Mumbai" },
+    serviceType: "Web development",
+  },
+
+  "website-development-company-indore": {
+    path: "/website-development-company-indore",
+    metaTitle: "Website Development Company for Indore",
+    metaDescription:
+      "Website development for Indore businesses by Obsidian Six. Custom, fast, SEO-ready websites and online stores from our Madhya Pradesh team. Fixed quotes.",
+    breadcrumb: "Website Development Company Indore",
+    eyebrow: "Serving Indore from our Bhopal office",
+    h1: "Website Development Company for Indore Businesses",
+    intro:
+      "Obsidian Six builds custom websites, online stores and web apps for businesses in Indore. Our Madhya Pradesh team is based in Bhopal, a few hours away, and works with Indore clients over calls, video and on-site visits when a project needs them.",
+    sections: [
+      {
+        heading: "For Indore's traders, manufacturers, institutes and startups",
+        paragraphs: [
+          "Indore businesses sell across India: namkeen and food brands, pharma and packaging manufacturers, garment wholesalers, coaching institutes and a growing startup scene. A good website lets a buyer in another state check your products, trust your company and send an enquiry without a phone call.",
+          "We build product catalogues with enquiry and price-request forms for B2B sellers, online stores with payment gateways for consumer brands, and course and admission pages for institutes.",
+        ],
+      },
+      {
+        heading: "Fast, simple to update, easy to find",
+        paragraphs: [
+          "Every site is coded to load quickly on mobile and built with clean URLs, titles and structured data so Google can read it properly. Where you need to add products, blogs or results yourself, we include a simple admin panel.",
+          "Enquiries go straight to your WhatsApp and email, and can be connected to a CRM or a Google Sheet so your sales team sees every lead.",
+        ],
+      },
+      {
+        heading: "A fixed quote and full ownership",
+        paragraphs: [
+          "We scope the project in writing, fix the price and timeline, and show designs before any code is written. The domain, hosting and code stay in your name.",
+        ],
+      },
+    ],
+    servicesHeading: "Website services for Indore businesses",
+    services: SERVICES_WEB,
+    processHeading: "How a website project runs",
+    process: PROCESS_WEB,
+    industries: ["Food and FMCG brands", "Manufacturing and pharma", "Wholesale and B2B", "Coaching and education", "Retail", "Startups"],
+    caseStudySlugs: ["sweet-protection-custom-tech-ecommerce-performance-gear", "usa-based-ngo", "sportsxcoin"],
+    faq: [
+      {
+        question: "Do you have an office in Indore?",
+        answer: "No. Our Madhya Pradesh office is in Bhopal. We work with Indore clients remotely and visit for kick-offs, shoots and handovers when needed.",
+      },
+      {
+        question: "How much does a website cost for an Indore business?",
+        answer: "The price depends on pages, design and features. We give a fixed quote after a short call, and our website cost calculator shows a rough range.",
+      },
+      {
+        question: "Can you build a B2B catalogue website with enquiry forms?",
+        answer: "Yes. We build product catalogues with categories, specifications, price-request forms and WhatsApp enquiry buttons.",
+      },
+    ],
+    ctaHeading: "Get a website quote for your Indore business",
+    ctaText: "Tell us what you sell and what you need the website to do. We reply within one working day.",
+    areaServed: { type: "City", name: "Indore" },
+    serviceType: "Web development",
+  },
+
+  "hotel-website-development": {
+    path: "/hotel-website-development",
+    metaTitle: "Hotel Website Development Company",
+    metaDescription:
+      "Hotel website development by Obsidian Six. Fast hotel and resort websites with booking engine links, room pages and local SEO, built for direct bookings.",
+    breadcrumb: "Hotel Website Development",
+    eyebrow: "Websites for hotels, resorts and homestays",
+    h1: "Hotel Website Development for More Direct Bookings",
+    intro:
+      "Obsidian Six builds websites for hotels, resorts and homestays that are designed to win direct bookings. We combine fast custom code, clear room pages and booking engine integration, built by a team that also runs hotel marketing.",
+    sections: [
+      {
+        heading: "Why hotels need their own strong website",
+        paragraphs: [
+          "Every booking that comes through an online travel agency costs a commission. Guests often find a hotel on an OTA, then search its name on Google to check the official site. If that site is slow, dated or hard to book on, they go back and book through the OTA.",
+          "A good hotel website gives those guests a reason to book direct: clear room details, real photos, visible rates or a best-rate promise, and a booking button that is never more than one tap away.",
+        ],
+      },
+      {
+        heading: "What we build into a hotel website",
+        paragraphs: [
+          "Room and suite pages with photos, amenities and occupancy details. A booking button linked to your booking engine or channel manager. Pages for banquets, weddings and conferences with their own enquiry forms. Restaurant and menu pages. A location page with map, distances and how to reach you. Click-to-call and WhatsApp on every screen.",
+          "We also set up hotel structured data, Google Business Profile links and tracking, so you can see how many visitors clicked to book, call or enquire.",
+        ],
+      },
+      {
+        heading: "Built by people who market hotels",
+        paragraphs: [
+          "Our team runs SEO and paid campaigns for hospitality brands, so the website is planned around how guests actually search and book. You own the domain, hosting and code.",
+        ],
+      },
+    ],
+    servicesHeading: "Services for hotels",
+    services: SERVICES_WEB,
+    processHeading: "How a hotel website project runs",
+    process: PROCESS_WEB,
+    industries: ["Business hotels", "Resorts", "Boutique hotels", "Homestays and villas", "Banquet and wedding venues", "Restaurants"],
+    caseStudySlugs: ["ten-on-ten-stays", "pachmarhi-ayurveda", "usa-based-ngo"],
+    faq: [
+      {
+        question: "Can you connect the website to our booking engine?",
+        answer: "Yes. We link the booking buttons and room pages to the booking engine or channel manager you already use, or help you choose one.",
+      },
+      {
+        question: "Will the website help us reduce OTA commissions?",
+        answer: "A fast website with clear rooms and an easy booking path gives guests who search your hotel by name a reason to book direct. How much it shifts depends on your rates, photos and marketing.",
+      },
+      {
+        question: "Do you also handle hotel SEO and ads?",
+        answer: "Yes. The same team runs local SEO, Google Business Profile work and paid campaigns for hotels.",
+      },
+    ],
+    ctaHeading: "Plan your hotel website",
+    ctaText: "Tell us about your property and current website. We reply within one working day with a scope and fixed price.",
+    areaServed: { type: "Country", name: "India" },
+    serviceType: "Hotel website development",
+  },
+
+  "clinic-website-development": {
+    path: "/clinic-website-development",
+    metaTitle: "Website Development for Clinics & Hospitals",
+    metaDescription:
+      "Website development for clinics, hospitals and doctors by Obsidian Six. Fast, trustworthy websites with appointment forms, doctor pages and local SEO.",
+    breadcrumb: "Clinic Website Development",
+    eyebrow: "Websites for clinics, hospitals and doctors",
+    h1: "Website Development for Clinics and Hospitals",
+    intro:
+      "Obsidian Six builds websites for clinics, hospitals, diagnostic centres and individual doctors. The goal is simple: a patient who searches for a treatment or a doctor near them should find you, trust you and book an appointment.",
+    sections: [
+      {
+        heading: "What patients look for before they call",
+        paragraphs: [
+          "Patients check a few things quickly: which doctor they will see and their qualifications, whether the clinic treats their problem, where it is, when it is open and how to book. A website that answers these in the first screen gets the call. One that hides them behind sliders and stock photos does not.",
+          "We build doctor profile pages, treatment and department pages written in plain language, a clear timings and location block, and appointment buttons that work by phone, WhatsApp or form.",
+        ],
+      },
+      {
+        heading: "Local search and trust",
+        paragraphs: [
+          "Most healthcare searches are local. We structure the site so each treatment and each location has its own page, add medical organisation and physician structured data, and connect your Google Business Profile.",
+          "Health content has to be accurate and responsible. We keep claims factual, avoid promises about outcomes and leave room for your doctors to review every page before launch.",
+        ],
+      },
+      {
+        heading: "Appointments without the phone tag",
+        paragraphs: [
+          "Appointment requests reach your front desk by WhatsApp and email at once, and can be logged in a sheet or CRM. Patient details are collected only where needed and sent over a secure connection. You own the domain, hosting and code.",
+        ],
+      },
+    ],
+    servicesHeading: "Services for healthcare providers",
+    services: SERVICES_WEB,
+    processHeading: "How a clinic website project runs",
+    process: PROCESS_WEB,
+    industries: ["Multi-speciality hospitals", "Dental clinics", "Skin and hair clinics", "Eye care", "Diagnostic centres", "Ayurveda and wellness centres"],
+    caseStudySlugs: ["pachmarhi-ayurveda", "usa-based-ngo", "sweet-protection-custom-tech-ecommerce-performance-gear"],
+    faq: [
+      {
+        question: "Can patients book appointments on the website?",
+        answer: "Yes. We add appointment forms and WhatsApp booking, and can connect an online scheduling tool if you use one.",
+      },
+      {
+        question: "Can each doctor and treatment have its own page?",
+        answer: "Yes. Separate pages for doctors, treatments and locations help patients and help the site appear for specific searches.",
+      },
+      {
+        question: "Who writes the medical content?",
+        answer: "We draft the pages in plain language from your inputs, and your doctors review and approve them before launch.",
+      },
+    ],
+    ctaHeading: "Plan your clinic or hospital website",
+    ctaText: "Tell us about your practice. We reply within one working day with a scope, timeline and fixed price.",
+    areaServed: { type: "Country", name: "India" },
+    serviceType: "Healthcare website development",
+  },
+
+  "school-college-website-development": {
+    path: "/school-college-website-development",
+    metaTitle: "School, College & Coaching Website Development",
+    metaDescription:
+      "Website development for colleges, schools and coaching institutes by Obsidian Six. Course pages, admission enquiry forms and SEO built to bring admissions.",
+    breadcrumb: "College Website Development",
+    eyebrow: "Websites for colleges, schools and coaching institutes",
+    h1: "Website Development for Colleges, Schools and Coaching Institutes",
+    intro:
+      "Obsidian Six builds websites for colleges, schools and coaching institutes that are designed around one outcome: more admission enquiries from the right students and parents.",
+    sections: [
+      {
+        heading: "Built around the admission decision",
+        paragraphs: [
+          "Students and parents compare several institutes before they enquire. They look for courses and fees, placements or results, faculty, campus and how to apply. We give each course its own page with eligibility, duration, fees where you choose to show them and a short enquiry form, so a visitor never has to hunt for the next step.",
+          "Results, placements and student stories are shown with real names and numbers you supply. We do not invent figures.",
+        ],
+      },
+      {
+        heading: "Enquiries your counsellors can act on",
+        paragraphs: [
+          "Every enquiry form asks only what a counsellor needs: name, phone, course and city. Leads reach your team on WhatsApp and email immediately and are saved in a sheet or CRM, so follow-up starts the same day.",
+          "Course pages double as landing pages for Google and Meta admission campaigns, with tracking in place to show which course and which source brought each enquiry.",
+        ],
+      },
+      {
+        heading: "Easy for your staff to update",
+        paragraphs: [
+          "Notices, events, results and blog posts can be added by your own staff from a simple admin panel. The domain, hosting and code stay in your institution's name.",
+        ],
+      },
+    ],
+    servicesHeading: "Services for education",
+    services: SERVICES_WEB,
+    processHeading: "How an education website project runs",
+    process: PROCESS_WEB,
+    industries: ["MBA and engineering colleges", "Universities", "Schools", "Coaching institutes", "Skill and training centres", "EdTech startups"],
+    caseStudySlugs: ["shim-bhopal-mba-admissions", "usa-based-ngo", "sweet-protection-custom-tech-ecommerce-performance-gear"],
+    faq: [
+      {
+        question: "Can each course have its own admission enquiry form?",
+        answer: "Yes. Each course page has its own form, so you know which course every enquiry is for.",
+      },
+      {
+        question: "Can our staff update notices and results themselves?",
+        answer: "Yes. We add a simple admin panel for notices, events, results and blogs.",
+      },
+      {
+        question: "Do you also run admission campaigns?",
+        answer: "Yes. The same team plans and runs Google and Meta admission campaigns and SEO for course searches.",
+      },
+    ],
+    ctaHeading: "Plan your institute's website",
+    ctaText: "Tell us about your courses and admission goals. We reply within one working day with a scope and fixed price.",
+    areaServed: { type: "Country", name: "India" },
+    serviceType: "Education website development",
+  },
+
+  "ca-firm-website-development": {
+    path: "/ca-firm-website-development",
+    metaTitle: "Website Development for CA & Consulting Firms",
+    metaDescription:
+      "Website development for CA firms, tax consultants and business advisors in India and the UAE by Obsidian Six. Clear service pages that bring enquiries.",
+    breadcrumb: "CA Firm Website Development",
+    eyebrow: "Websites for CA, tax and consulting firms",
+    h1: "Website Development for CA and Consulting Firms",
+    intro:
+      "Obsidian Six builds websites for chartered accountants, tax and compliance consultants, business setup advisors and consulting firms in India and the UAE. The site should make a prospect confident enough to book a call.",
+    sections: [
+      {
+        heading: "Clear services, visible expertise",
+        paragraphs: [
+          "People looking for an accountant or advisor want to know three things: do you handle my exact problem, are you qualified, and how do I talk to someone. We give each service its own page, such as GST, audit, company registration, corporate tax or business setup, written in plain language with a clear next step.",
+          "Partner and team pages show qualifications and experience. Articles on rule changes and deadlines show you are current, and bring search visitors who need exactly that help.",
+        ],
+      },
+      {
+        heading: "Professional, accurate and compliant",
+        paragraphs: [
+          "Professional bodies place limits on how members can advertise. We keep the site informational, avoid superlatives and unverifiable claims, and leave final wording to your review so it stays within the rules that apply to your firm.",
+          "For UAE firms we build in English with room for Arabic, and structure pages around the services and free zones clients search for.",
+        ],
+      },
+      {
+        heading: "Enquiries that reach a partner",
+        paragraphs: [
+          "Consultation forms and WhatsApp buttons send enquiries to the right person immediately and log them in a sheet or CRM. The domain, hosting and code are in your firm's name.",
+        ],
+      },
+    ],
+    servicesHeading: "Services for professional firms",
+    services: SERVICES_WEB,
+    processHeading: "How a firm website project runs",
+    process: PROCESS_WEB,
+    industries: ["Chartered accountants", "Tax and GST consultants", "Business setup advisors", "Audit firms", "Legal and compliance firms", "Financial advisors"],
+    caseStudySlugs: ["ab-capital-lead-generation", "usa-based-ngo", "sweet-protection-custom-tech-ecommerce-performance-gear"],
+    faq: [
+      {
+        question: "Can you build a website that follows professional advertising rules?",
+        answer: "We keep the content informational and factual, and your firm reviews every page before launch so it meets the rules that apply to you. This is general guidance, not legal advice.",
+      },
+      {
+        question: "Can we publish articles and updates ourselves?",
+        answer: "Yes. We add an admin panel so your team can post articles on deadlines and rule changes.",
+      },
+      {
+        question: "Do you work with firms in the UAE?",
+        answer: "Yes. We build for consulting and business setup firms in Dubai and the wider UAE as well as India.",
+      },
+    ],
+    ctaHeading: "Plan your firm's website",
+    ctaText: "Tell us about your practice and services. We reply within one working day with a scope and fixed price.",
+    areaServed: { type: "Country", name: "India" },
+    serviceType: "Professional services website development",
+  },
+
+  "real-estate-website-development": {
+    path: "/real-estate-website-development",
+    metaTitle: "Real Estate Website Development Company",
+    metaDescription:
+      "Real estate website development by Obsidian Six. Project and listing pages, lead forms, WhatsApp and CRM integration for developers and brokers.",
+    breadcrumb: "Real Estate Website Development",
+    eyebrow: "Websites for developers, builders and brokers",
+    h1: "Real Estate Website Development for Developers and Brokers",
+    intro:
+      "Obsidian Six builds websites for real estate developers, builders and brokerages in India and the UAE. Each project or listing gets a page built to capture a serious buyer's enquiry and pass it to your sales team in seconds.",
+    sections: [
+      {
+        heading: "Project pages that answer a buyer's questions",
+        paragraphs: [
+          "A buyer wants location, configuration, price range, floor plans, amenities, possession date and approvals. We lay these out on one fast page per project, with gallery, map, downloadable brochure and an enquiry form that stays in reach as they scroll.",
+          "Registration and approval details such as RERA numbers are shown where the rules require them. We publish only the details you confirm.",
+        ],
+      },
+      {
+        heading: "Leads into your CRM, not a forgotten inbox",
+        paragraphs: [
+          "Speed of follow-up decides most property sales. Enquiries go to your sales team on WhatsApp and email immediately and into your CRM or a lead sheet with the project name and source attached.",
+          "Project pages work as landing pages for Google and Meta campaigns, with tracking set up so you can see cost per enquiry by project and channel.",
+        ],
+      },
+      {
+        heading: "For brokerages: listings your team can manage",
+        paragraphs: [
+          "Brokerages get a listings section with filters for location, type and budget, managed from an admin panel so agents can add and remove properties themselves. The domain, hosting and code are in your name.",
+        ],
+      },
+    ],
+    servicesHeading: "Services for real estate",
+    services: SERVICES_WEB,
+    processHeading: "How a real estate website project runs",
+    process: PROCESS_WEB,
+    industries: ["Residential developers", "Commercial projects", "Plotted developments", "Brokerages", "Dubai off-plan agencies", "Interior and construction firms"],
+    caseStudySlugs: ["usa-based-ngo", "sweet-protection-custom-tech-ecommerce-performance-gear", "sportsxcoin"],
+    faq: [
+      {
+        question: "Can each project have its own page and lead form?",
+        answer: "Yes. Each project gets its own page and form, so every enquiry is tagged with the project it came from.",
+      },
+      {
+        question: "Can the website send leads to our CRM?",
+        answer: "Yes. We connect forms to common CRMs, WhatsApp and Google Sheets so leads reach your sales team immediately.",
+      },
+      {
+        question: "Can our team add and remove listings?",
+        answer: "Yes. Brokerage sites include an admin panel for adding, editing and removing listings.",
+      },
+    ],
+    ctaHeading: "Plan your real estate website",
+    ctaText: "Tell us about your projects or listings. We reply within one working day with a scope and fixed price.",
+    areaServed: { type: "Country", name: "India" },
+    serviceType: "Real estate website development",
+  },
 };
 
 export const landingPageSlugs = Object.keys(landingPages);

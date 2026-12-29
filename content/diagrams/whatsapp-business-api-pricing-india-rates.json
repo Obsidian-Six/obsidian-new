@@ -1,0 +1,28 @@
+{
+  "type": "bars",
+  "title": "WhatsApp Business API rates in India",
+  "subtitle": "Meta rate per delivered message, before GST, as of November 2026",
+  "highlight": 0,
+  "items": [
+    {
+      "label": "Marketing",
+      "value": 0.8631,
+      "display": "₹0.8631"
+    },
+    {
+      "label": "Utility",
+      "value": 0.115,
+      "display": "₹0.115"
+    },
+    {
+      "label": "Authentication",
+      "value": 0.115,
+      "display": "₹0.115"
+    },
+    {
+      "label": "Service, after 1,000 free a month",
+      "value": 0.115,
+      "display": "₹0.115"
+    }
+  ]
+}

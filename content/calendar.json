@@ -665,7 +665,8 @@
       "internalLinks": [
         "/services/marketing-automation/",
         "/web-development-company-india/"
-      ]
+      ],
+      "diagram": "choose one chart or flow that shows the post's main comparison, cost or process"
     },
     {
       "day": 37,
@@ -682,11 +683,87 @@
       "internalLinks": [
         "/digital-marketing-agency-india/",
         "/services/content-marketing/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
       "day": 38,
       "date": "2027-01-02",
+      "type": "article",
+      "title": "E-commerce Website Cost in India: Shopify, WooCommerce and Custom Compared",
+      "slug": "ecommerce-website-cost-india",
+      "focusKeyword": "ecommerce website cost in india",
+      "icp": "D2C founders and retailers in India planning an online store",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Build cost and yearly running cost on Shopify, WooCommerce and custom, with sourced plan and gateway fees. What pushes the price up (catalogue size, integrations, shipping rules). A worked first-year example. When each option wins.",
+      "internalLinks": [
+        "/website-cost-calculator/",
+        "/services/e-commerce/",
+        "/web-development-company-india/"
+      ],
+      "diagram": "bars: first-year cost of the same store on Shopify, WooCommerce and custom (worked example)"
+    },
+    {
+      "day": 39,
+      "date": "2027-01-03",
+      "type": "article",
+      "title": "Website Redesign Cost in India and When a Redesign Pays Off",
+      "slug": "website-redesign-cost-india",
+      "focusKeyword": "website redesign cost",
+      "icp": "Indian business owners with a 3 to 6 year old website",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Refresh vs rebuild, what each costs and why, the SEO risks of a redesign (redirects, URL changes), signs you need one, how to brief it. Checklist to protect rankings.",
+      "internalLinks": [
+        "/website-cost-calculator/",
+        "/web-development-company-india/",
+        "/blogs/custom-website-vs-wordpress/"
+      ],
+      "diagram": "steps: the redesign process that protects Google rankings"
+    },
+    {
+      "day": 40,
+      "date": "2027-01-04",
+      "type": "news-roundup",
+      "title": "Marketing News This Fortnight: Ads, Search and Social Updates (4 Jan 2027)",
+      "slug": "marketing-news-4-jan-2027",
+      "focusKeyword": "digital marketing news",
+      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
+      "intent": "TOFU",
+      "cluster": "Weekly news",
+      "category": "Marketing News",
+      "angle": "Research what changed in the last 14 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/"
+      ],
+      "diagram": "one summary graphic: the 4 to 6 changes and who each affects"
+    },
+    {
+      "day": 41,
+      "date": "2027-01-05",
+      "type": "article",
+      "title": "Website Maintenance Cost in India: What an AMC Should Include",
+      "slug": "website-maintenance-cost-india",
+      "focusKeyword": "website maintenance cost in india",
+      "icp": "Owners of a live business website in India",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "What a website AMC covers (updates, backups, security, uptime, small changes), typical ways it is priced, what is not included, questions to ask, how to check the work is being done. Sourced hosting and tool prices only.",
+      "internalLinks": [
+        "/services/web-development/",
+        "/website-cost-calculator/",
+        "/blogs/website-development-cost-india/"
+      ],
+      "diagram": "cards: basic, standard and full maintenance plans and what each includes"
+    },
+    {
+      "day": 42,
+      "date": "2027-01-06",
       "type": "article",
       "title": "How B2B SaaS Companies Get Cited in ChatGPT, Perplexity and Google AI Overviews",
       "slug": "ai-search-for-saas",
@@ -699,45 +776,31 @@
       "internalLinks": [
         "/services/search-engine-optimisation/",
         "/services/content-marketing/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
-      "day": 39,
-      "date": "2027-01-03",
+      "day": 43,
+      "date": "2027-01-07",
       "type": "article",
-      "title": "Core Web Vitals for Business Owners: What a Slow Website Costs You",
-      "slug": "core-web-vitals",
-      "focusKeyword": "core web vitals",
-      "icp": "SMB owners with slow websites",
-      "intent": "MOFU",
+      "title": "How to Choose a Website Development Company in India: 12 Questions to Ask",
+      "slug": "how-to-choose-website-development-company",
+      "focusKeyword": "website development company in india",
+      "icp": "Business owners comparing two or three website quotes",
+      "intent": "BOFU",
       "cluster": "Web",
       "category": "Web Development",
-      "angle": "LCP, INP, CLS in plain words, how to test, common causes (heavy video, sliders, plugins), fixes, link to Google docs.",
+      "angle": "Twelve questions on ownership, scope, tech stack, SEO, tracking, timelines, payment terms and support, with what a good and a bad answer sounds like. A scorecard to compare quotes.",
       "internalLinks": [
         "/web-development-company-india/",
-        "/services/web-development/"
-      ]
+        "/website-cost-calculator/",
+        "/blogs/website-development-cost-india/"
+      ],
+      "diagram": "pairs: good answer vs red-flag answer for the key questions"
     },
     {
-      "day": 40,
-      "date": "2027-01-04",
-      "type": "news-roundup",
-      "title": "Marketing News This Week: Ads, Search and Social Updates (4 Jan 2027)",
-      "slug": "marketing-news-4-jan-2027",
-      "focusKeyword": "digital marketing news",
-      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
-      "intent": "TOFU",
-      "cluster": "Weekly news",
-      "category": "Marketing News",
-      "angle": "Research what changed in the last 7 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
-      "internalLinks": [
-        "/services/performance-marketing/",
-        "/services/search-engine-optimisation/"
-      ]
-    },
-    {
-      "day": 41,
-      "date": "2027-01-05",
+      "day": 44,
+      "date": "2027-01-08",
       "type": "article",
       "title": "GEO Audit Checklist: 20 Checks Before You Spend on AI Search",
       "slug": "geo-audit-checklist",
@@ -750,62 +813,30 @@
       "internalLinks": [
         "/services/search-engine-optimisation/",
         "/contactus/"
-      ]
-    },
-    {
-      "day": 42,
-      "date": "2027-01-06",
-      "type": "article",
-      "title": "Founder Personal Branding on LinkedIn: A 30-Day Starter Plan",
-      "slug": "founder-personal-branding-linkedin",
-      "focusKeyword": "founder personal branding linkedin",
-      "icp": "Founders and consultants in India and UAE",
-      "intent": "MOFU",
-      "cluster": "Social",
-      "category": "Personal Branding",
-      "angle": "Profile fixes, 30 post ideas grouped by type, comment strategy, turning attention into conversations, what to avoid.",
-      "internalLinks": [
-        "/services/social-media-management/",
-        "/services/content-marketing/"
-      ]
-    },
-    {
-      "day": 43,
-      "date": "2027-01-07",
-      "type": "article",
-      "title": "Dubai Real Estate Marketing: How Brokerages Generate Off-Plan Leads",
-      "slug": "dubai-real-estate-marketing",
-      "focusKeyword": "dubai real estate marketing",
-      "icp": "Dubai real estate brokerages and agents",
-      "intent": "MOFU",
-      "cluster": "UAE",
-      "category": "UAE Marketing",
-      "angle": "Lead sources, Trakheesi/DLD advertising permit rules, landing pages per project, multilingual ads, follow-up speed.",
-      "internalLinks": [
-        "/digital-marketing-agency-uae/",
-        "/services/performance-marketing/"
-      ]
-    },
-    {
-      "day": 44,
-      "date": "2027-01-08",
-      "type": "article",
-      "title": "Retargeting Ads Done Right: Bring Visitors Back Without Annoying Them",
-      "slug": "retargeting-ads-strategy",
-      "focusKeyword": "retargeting ads strategy",
-      "icp": "Businesses with website traffic but few conversions",
-      "intent": "MOFU",
-      "cluster": "Paid ads",
-      "category": "Performance Marketing",
-      "angle": "Audience windows, frequency caps, sequencing, creative per stage, consent and DPDP, measuring incrementality simply.",
-      "internalLinks": [
-        "/services/performance-marketing/",
-        "/services/analytics/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
       "day": 45,
       "date": "2027-01-09",
+      "type": "article",
+      "title": "Core Web Vitals for Business Owners: What a Slow Website Costs You",
+      "slug": "core-web-vitals",
+      "focusKeyword": "core web vitals",
+      "icp": "SMB owners with slow websites",
+      "intent": "MOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "LCP, INP, CLS in plain words, how to test, common causes (heavy video, sliders, plugins), fixes, link to Google docs.",
+      "internalLinks": [
+        "/web-development-company-india/",
+        "/services/web-development/"
+      ],
+      "diagram": "choose one chart or flow that shows the post's main comparison, cost or process"
+    },
+    {
+      "day": 46,
+      "date": "2027-01-10",
       "type": "article",
       "title": "Outsourcing Shopify Development to India: What UK and US Brands Should Expect",
       "slug": "shopify-development-outsourcing",
@@ -818,79 +849,198 @@
       "internalLinks": [
         "/web-development-company-india/",
         "/services/e-commerce/"
-      ]
-    },
-    {
-      "day": 46,
-      "date": "2027-01-10",
-      "type": "article",
-      "title": "How to Get More Google Reviews Without Breaking Google's Rules",
-      "slug": "how-to-get-google-reviews",
-      "focusKeyword": "how to get google reviews",
-      "icp": "Local businesses in India and UAE",
-      "intent": "MOFU",
-      "cluster": "Local SEO",
-      "category": "SEO",
-      "angle": "Review link, timing, staff scripts, replying, what counts as review gating or fake reviews, handling negative reviews.",
-      "internalLinks": [
-        "/services/search-engine-optimisation/",
-        "/digital-marketing-agency-india/"
-      ]
+      ],
+      "diagram": "choose one chart or flow that shows the post's main comparison, cost or process"
     },
     {
       "day": 47,
       "date": "2027-01-11",
-      "type": "news-roundup",
-      "title": "Marketing News This Week: Ads, Search and Social Updates (11 Jan 2027)",
-      "slug": "marketing-news-11-jan-2027",
-      "focusKeyword": "digital marketing news",
-      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
-      "intent": "TOFU",
-      "cluster": "Weekly news",
-      "category": "Marketing News",
-      "angle": "Research what changed in the last 7 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "type": "article",
+      "title": "Freelancer vs Agency vs In-House Developer: Who Should Build Your Website?",
+      "slug": "freelancer-vs-agency-website",
+      "focusKeyword": "freelancer vs agency website",
+      "icp": "Small business owners and startup founders in India",
+      "intent": "MOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Honest trade-offs on cost, speed, risk, continuity and skills. Which fits which project size. How to reduce risk with each. Decision table.",
       "internalLinks": [
-        "/services/performance-marketing/",
-        "/services/search-engine-optimisation/"
-      ]
+        "/web-development-company-india/",
+        "/services/web-development/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "cards: freelancer, agency and in-house compared on cost, speed and risk"
     },
     {
       "day": 48,
       "date": "2027-01-12",
       "type": "article",
-      "title": "llms.txt and AI Crawlers: What Your Website Actually Needs in 2027",
-      "slug": "llms-txt-ai-crawlers",
-      "focusKeyword": "llms.txt",
-      "icp": "Website owners and developers",
-      "intent": "TOFU",
-      "cluster": "AEO/GEO",
-      "category": "SEO",
-      "angle": "What llms.txt is, whether Google or OpenAI use it (check official statements), robots.txt rules for GPTBot, Google-Extended and others, what to allow or block and why.",
+      "title": "How Long Does It Take to Build a Website? A Week-by-Week Timeline",
+      "slug": "how-long-to-build-a-website",
+      "focusKeyword": "how long does it take to build a website",
+      "icp": "First-time website buyers in India and the UAE",
+      "intent": "MOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Realistic timelines for a business site, a store and a web app. Week-by-week plan from scope to launch. What delays projects (content, approvals, scope changes) and how to avoid it.",
       "internalLinks": [
-        "/services/search-engine-optimisation/",
-        "/services/web-development/"
-      ]
+        "/web-development-company-india/",
+        "/services/web-development/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "steps: week-by-week timeline for a business website"
     },
     {
       "day": 49,
       "date": "2027-01-13",
       "type": "article",
-      "title": "AI Chatbots on Business Websites: When They Help Sales and When They Hurt",
-      "slug": "ai-chatbot-for-business-website",
-      "focusKeyword": "ai chatbot for business website",
-      "icp": "SMBs considering website chatbots",
+      "title": "Founder Personal Branding on LinkedIn: A 30-Day Starter Plan",
+      "slug": "founder-personal-branding-linkedin",
+      "focusKeyword": "founder personal branding linkedin",
+      "icp": "Founders and consultants in India and UAE",
       "intent": "MOFU",
-      "cluster": "Automation",
-      "category": "Marketing Automation",
-      "angle": "Good use cases, bad experiences, handoff to humans, data privacy, cost, measuring impact.",
+      "cluster": "Social",
+      "category": "Personal Branding",
+      "angle": "Profile fixes, 30 post ideas grouped by type, comment strategy, turning attention into conversations, what to avoid.",
       "internalLinks": [
-        "/services/ai-machine-learning/",
-        "/services/marketing-automation/"
-      ]
+        "/services/social-media-management/",
+        "/services/content-marketing/"
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
       "day": 50,
       "date": "2027-01-14",
+      "type": "article",
+      "title": "Hotel Website Development: Features That Bring Direct Bookings",
+      "slug": "hotel-website-features-direct-bookings",
+      "focusKeyword": "hotel website development",
+      "icp": "Independent hotel and resort owners in India",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "The pages and features a hotel site needs, booking engine integration, speed, photos, local SEO, tracking booking clicks. Checklist. Link the hotel direct booking post.",
+      "internalLinks": [
+        "/hotel-website-development/",
+        "/blogs/hotel-direct-booking-strategy/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "steps: guest journey from Google search to direct booking"
+    },
+    {
+      "day": 51,
+      "date": "2027-01-15",
+      "type": "article",
+      "title": "Dubai Real Estate Marketing: How Brokerages Generate Off-Plan Leads",
+      "slug": "dubai-real-estate-marketing",
+      "focusKeyword": "dubai real estate marketing",
+      "icp": "Dubai real estate brokerages and agents",
+      "intent": "MOFU",
+      "cluster": "UAE",
+      "category": "UAE Marketing",
+      "angle": "Lead sources, Trakheesi/DLD advertising permit rules, landing pages per project, multilingual ads, follow-up speed.",
+      "internalLinks": [
+        "/digital-marketing-agency-uae/",
+        "/services/performance-marketing/"
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
+    },
+    {
+      "day": 52,
+      "date": "2027-01-16",
+      "type": "article",
+      "title": "Website for Clinics and Hospitals: What Patients Look For Before They Book",
+      "slug": "clinic-website-what-patients-look-for",
+      "focusKeyword": "website for clinic",
+      "icp": "Doctors, clinic owners and hospital marketing heads in India",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "First-screen essentials, doctor and treatment pages, appointment flow, local SEO, responsible health content. General information, not legal advice, where rules are mentioned, with official sources.",
+      "internalLinks": [
+        "/clinic-website-development/",
+        "/blogs/healthcare-marketing-india/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "cards: what the first screen, doctor page and appointment flow must show"
+    },
+    {
+      "day": 53,
+      "date": "2027-01-17",
+      "type": "article",
+      "title": "College and Coaching Institute Websites That Bring Admission Enquiries",
+      "slug": "college-website-admission-enquiries",
+      "focusKeyword": "college website development",
+      "icp": "Directors and marketing heads of colleges and coaching institutes",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Course pages, fee and eligibility clarity, enquiry forms counsellors can act on, proof (results, placements) with real data, tracking by course and source.",
+      "internalLinks": [
+        "/school-college-website-development/",
+        "/blogs/college-admission-marketing-strategy/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "steps: enquiry funnel from course search to counsellor call"
+    },
+    {
+      "day": 54,
+      "date": "2027-01-18",
+      "type": "news-roundup",
+      "title": "Marketing News This Fortnight: Ads, Search and Social Updates (18 Jan 2027)",
+      "slug": "marketing-news-18-jan-2027",
+      "focusKeyword": "digital marketing news",
+      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
+      "intent": "TOFU",
+      "cluster": "Weekly news",
+      "category": "Marketing News",
+      "angle": "Research what changed in the last 14 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/"
+      ],
+      "diagram": "one summary graphic: the 4 to 6 changes and who each affects"
+    },
+    {
+      "day": 55,
+      "date": "2027-01-19",
+      "type": "article",
+      "title": "Real Estate Website Development: Project Pages, Lead Forms and CRM",
+      "slug": "real-estate-website-project-pages-crm",
+      "focusKeyword": "real estate website development",
+      "icp": "Real estate developers and brokerages in India and Dubai",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "What a project page must answer, lead forms, CRM and WhatsApp routing, speed of follow-up, RERA details from official sources, tracking cost per enquiry by project.",
+      "internalLinks": [
+        "/real-estate-website-development/",
+        "/blogs/real-estate-lead-generation-india/",
+        "/blogs/lead-follow-up-automation/"
+      ],
+      "diagram": "steps: lead flow from project page to CRM and sales call"
+    },
+    {
+      "day": 56,
+      "date": "2027-01-20",
+      "type": "article",
+      "title": "Retargeting Ads Done Right: Bring Visitors Back Without Annoying Them",
+      "slug": "retargeting-ads-strategy",
+      "focusKeyword": "retargeting ads strategy",
+      "icp": "Businesses with website traffic but few conversions",
+      "intent": "MOFU",
+      "cluster": "Paid ads",
+      "category": "Performance Marketing",
+      "angle": "Audience windows, frequency caps, sequencing, creative per stage, consent and DPDP, measuring incrementality simply.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/analytics/"
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
+    },
+    {
+      "day": 57,
+      "date": "2027-01-21",
       "type": "article",
       "title": "GDPR and Outsourcing to India: How to Protect Customer Data When You Hire an Offshore Team",
       "slug": "gdpr-outsourcing-india",
@@ -903,11 +1053,236 @@
       "internalLinks": [
         "/blogs/dpdp-act-marketing-compliance/",
         "/web-development-company-india/"
-      ]
+      ],
+      "diagram": "choose one chart or flow that shows the post's main comparison, cost or process"
     },
     {
-      "day": 51,
-      "date": "2027-01-15",
+      "day": 58,
+      "date": "2027-01-22",
+      "type": "article",
+      "title": "How to Get More Google Reviews Without Breaking Google's Rules",
+      "slug": "how-to-get-google-reviews",
+      "focusKeyword": "how to get google reviews",
+      "icp": "Local businesses in India and UAE",
+      "intent": "MOFU",
+      "cluster": "Local SEO",
+      "category": "SEO",
+      "angle": "Review link, timing, staff scripts, replying, what counts as review gating or fake reviews, handling negative reviews.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/digital-marketing-agency-india/"
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
+    },
+    {
+      "day": 59,
+      "date": "2027-01-23",
+      "type": "article",
+      "title": "Website for CA and Consulting Firms: What to Include and What to Avoid",
+      "slug": "website-for-ca-firm",
+      "focusKeyword": "website for ca firm",
+      "icp": "Chartered accountants and consulting firm partners in India and the UAE",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Service pages, partner profiles, articles, enquiry flow. Summarise professional advertising limits from the official source with a not-legal-advice line. UAE angle for business setup advisors.",
+      "internalLinks": [
+        "/ca-firm-website-development/",
+        "/digital-marketing-agency-uae/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "cards: must-have pages for a professional firm website"
+    },
+    {
+      "day": 60,
+      "date": "2027-01-24",
+      "type": "article",
+      "title": "Next.js vs WordPress for Business Websites: Speed, Cost and SEO",
+      "slug": "nextjs-vs-wordpress",
+      "focusKeyword": "next.js vs wordpress",
+      "icp": "Growing companies and marketing heads choosing a platform",
+      "intent": "MOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Plain-language comparison on speed, security, editing, cost and SEO, with sourced Core Web Vitals guidance. Who should pick which. Avoid repeating the custom vs WordPress post: focus on Next.js specifically.",
+      "internalLinks": [
+        "/blogs/custom-website-vs-wordpress/",
+        "/web-development-company-india/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "pairs: WordPress vs Next.js on speed, security, editing, cost and SEO"
+    },
+    {
+      "day": 61,
+      "date": "2027-01-25",
+      "type": "article",
+      "title": "Moving from WordPress to a Custom Website Without Losing Google Rankings",
+      "slug": "wordpress-to-custom-website-migration",
+      "focusKeyword": "wordpress migration",
+      "icp": "Businesses whose WordPress site has become slow or fragile",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Step-by-step migration: crawl and URL map, redirects, content and metadata, tracking, launch checks, monitoring in Search Console. Sourced Google guidance on site moves.",
+      "internalLinks": [
+        "/web-development-company-india/",
+        "/blogs/custom-website-vs-wordpress/",
+        "/services/search-engine-optimisation/"
+      ],
+      "diagram": "steps: migration checklist from URL map to post-launch monitoring"
+    },
+    {
+      "day": 62,
+      "date": "2027-01-26",
+      "type": "article",
+      "title": "Website Development Company in Bhopal: Costs, Options and What to Expect",
+      "slug": "website-development-in-bhopal-guide",
+      "focusKeyword": "website development company in bhopal",
+      "icp": "Business owners in Bhopal and Madhya Pradesh",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Options in Bhopal (freelancer, local studio, agency), what each budget buys, what to check, how local businesses use websites for calls and walk-ins. Honest and useful, not a sales page.",
+      "internalLinks": [
+        "/website-development-company-bhopal/",
+        "/website-cost-calculator/",
+        "/digital-marketing-agency-bhopal/"
+      ],
+      "diagram": "cards: freelancer, studio and agency options in Bhopal"
+    },
+    {
+      "day": 63,
+      "date": "2027-01-27",
+      "type": "article",
+      "title": "llms.txt and AI Crawlers: What Your Website Actually Needs in 2027",
+      "slug": "llms-txt-ai-crawlers",
+      "focusKeyword": "llms.txt",
+      "icp": "Website owners and developers",
+      "intent": "TOFU",
+      "cluster": "AEO/GEO",
+      "category": "SEO",
+      "angle": "What llms.txt is, whether Google or OpenAI use it (check official statements), robots.txt rules for GPTBot, Google-Extended and others, what to allow or block and why.",
+      "internalLinks": [
+        "/services/search-engine-optimisation/",
+        "/services/web-development/"
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
+    },
+    {
+      "day": 64,
+      "date": "2027-01-28",
+      "type": "article",
+      "title": "What to Put in a Website Brief: A Free Template for Business Owners",
+      "slug": "website-brief-template",
+      "focusKeyword": "website brief template",
+      "icp": "Business owners about to ask for website quotes",
+      "intent": "MOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "A copy-paste brief template: goals, audience, pages, features, examples, content, budget range, timeline, ownership. Why a brief gets better quotes.",
+      "internalLinks": [
+        "/website-cost-calculator/",
+        "/web-development-company-india/",
+        "/blogs/website-development-cost-india/"
+      ],
+      "diagram": "steps: the sections of a good website brief in order"
+    },
+    {
+      "day": 65,
+      "date": "2027-01-29",
+      "type": "article",
+      "title": "AI Chatbots on Business Websites: When They Help Sales and When They Hurt",
+      "slug": "ai-chatbot-for-business-website",
+      "focusKeyword": "ai chatbot for business website",
+      "icp": "SMBs considering website chatbots",
+      "intent": "MOFU",
+      "cluster": "Automation",
+      "category": "Marketing Automation",
+      "angle": "Good use cases, bad experiences, handoff to humans, data privacy, cost, measuring impact.",
+      "internalLinks": [
+        "/services/ai-machine-learning/",
+        "/services/marketing-automation/"
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
+    },
+    {
+      "day": 66,
+      "date": "2027-01-30",
+      "type": "article",
+      "title": "Website Development Cost in Dubai vs Hiring an Indian Team",
+      "slug": "website-development-cost-dubai",
+      "focusKeyword": "website development cost in dubai",
+      "icp": "UAE SMEs and consultancies planning a new website",
+      "intent": "BOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "What UAE agencies typically include, how an India-based team compares on cost, communication, time zone and ownership. AED figures only from sources opened that day or clearly labelled examples.",
+      "internalLinks": [
+        "/digital-marketing-agency-uae/",
+        "/web-development-company-india/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "pairs: UAE agency vs India-based team on cost, time zone, ownership"
+    },
+    {
+      "day": 67,
+      "date": "2027-01-31",
+      "type": "article",
+      "title": "Why Your Website Gets Visitors but No Enquiries: 9 Fixes",
+      "slug": "website-not-getting-enquiries",
+      "focusKeyword": "website not getting leads",
+      "icp": "Owners unhappy with their current website's results",
+      "intent": "MOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "Nine common causes (unclear offer, slow pages, weak forms, no proof, no tracking and so on) with a fix for each. How to measure the before and after.",
+      "internalLinks": [
+        "/blogs/landing-page-optimization/",
+        "/blogs/ga4-lead-tracking/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "bars or steps: where visitors drop off between landing and enquiry (worked example)"
+    },
+    {
+      "day": 68,
+      "date": "2027-02-01",
+      "type": "news-roundup",
+      "title": "Marketing News This Fortnight: Ads, Search and Social Updates (1 Feb 2027)",
+      "slug": "marketing-news-1-feb-2027",
+      "focusKeyword": "digital marketing news",
+      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
+      "intent": "TOFU",
+      "cluster": "Weekly news",
+      "category": "Marketing News",
+      "angle": "Research what changed in the last 14 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
+      "internalLinks": [
+        "/services/performance-marketing/",
+        "/services/search-engine-optimisation/"
+      ],
+      "diagram": "one summary graphic: the 4 to 6 changes and who each affects"
+    },
+    {
+      "day": 69,
+      "date": "2027-02-02",
+      "type": "article",
+      "title": "Custom Web App vs Off-the-Shelf Software: Cost and When to Build",
+      "slug": "custom-web-app-vs-off-the-shelf",
+      "focusKeyword": "custom web application development",
+      "icp": "Operations-heavy SMBs and startups in India and abroad",
+      "intent": "MOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "When SaaS is enough, when custom pays back, cost drivers, phased build, ownership and maintenance. Decision rules.",
+      "internalLinks": [
+        "/web-development-company-india/",
+        "/services/ai-machine-learning/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "steps: decision path from problem to buy or build"
+    },
+    {
+      "day": 70,
+      "date": "2027-02-03",
       "type": "article",
       "title": "Marketing Attribution for Small Businesses: Which Channel Really Brought the Sale?",
       "slug": "marketing-attribution-small-business",
@@ -920,11 +1295,31 @@
       "internalLinks": [
         "/services/analytics/",
         "/services/performance-marketing/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
-      "day": 52,
-      "date": "2027-01-16",
+      "day": 71,
+      "date": "2027-02-04",
+      "type": "article",
+      "title": "Website Hosting in India: Shared, VPS and Cloud Explained for Business Owners",
+      "slug": "website-hosting-india-explained",
+      "focusKeyword": "website hosting india",
+      "icp": "Non-technical business owners in India",
+      "intent": "MOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "What each hosting type is in plain words, who needs which, renewal price traps, sourced current prices, what to ask your developer.",
+      "internalLinks": [
+        "/services/devops-consulting/",
+        "/blogs/website-development-cost-india/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "cards: shared, VPS and cloud hosting and who each suits"
+    },
+    {
+      "day": 72,
+      "date": "2027-02-05",
       "type": "article",
       "title": "AI Search for Hotels: How Travellers Find Hotels Through ChatGPT and Google AI Mode",
       "slug": "ai-search-for-hotels",
@@ -937,11 +1332,31 @@
       "internalLinks": [
         "/services/search-engine-optimisation/",
         "/blogs/hotel-direct-booking-strategy/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
-      "day": 53,
-      "date": "2027-01-17",
+      "day": 73,
+      "date": "2027-02-06",
+      "type": "article",
+      "title": "Who Owns Your Website? Domain, Code and Hosting Access Checklist",
+      "slug": "who-owns-your-website-checklist",
+      "focusKeyword": "website ownership",
+      "icp": "Business owners whose developer controls their website",
+      "intent": "MOFU",
+      "cluster": "Web",
+      "category": "Web Development",
+      "angle": "How to check who owns the domain, hosting and code, how to get access back, what to put in a contract. WHOIS and registrar transfer rules from official sources.",
+      "internalLinks": [
+        "/web-development-company-india/",
+        "/services/web-development/",
+        "/website-cost-calculator/"
+      ],
+      "diagram": "steps: ownership check for domain, hosting, code and accounts"
+    },
+    {
+      "day": 74,
+      "date": "2027-02-07",
       "type": "article",
       "title": "Reviews, Reddit and Directories: The Off-Site Signals Behind AI Answers",
       "slug": "brand-mentions-ai-search",
@@ -954,28 +1369,12 @@
       "internalLinks": [
         "/services/search-engine-optimisation/",
         "/services/social-media-management/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
-      "day": 54,
-      "date": "2027-01-18",
-      "type": "news-roundup",
-      "title": "Marketing News This Week: Ads, Search and Social Updates (18 Jan 2027)",
-      "slug": "marketing-news-18-jan-2027",
-      "focusKeyword": "digital marketing news",
-      "icp": "Business owners and marketers in India, the UAE, the UK and the US",
-      "intent": "TOFU",
-      "cluster": "Weekly news",
-      "category": "Marketing News",
-      "angle": "Research what changed in the last 7 days across Google Search/Ads, Meta, Instagram, WhatsApp, LinkedIn, Indian/UAE regulation. Pick the 4-6 changes that matter to small businesses. For each: what changed (with source link and date), who it affects, what to do this week.",
-      "internalLinks": [
-        "/services/performance-marketing/",
-        "/services/search-engine-optimisation/"
-      ]
-    },
-    {
-      "day": 55,
-      "date": "2027-01-19",
+      "day": 75,
+      "date": "2027-02-08",
       "type": "article",
       "title": "B2B Lead Generation for Manufacturers and Exporters in India",
       "slug": "b2b-lead-generation-india",
@@ -988,11 +1387,12 @@
       "internalLinks": [
         "/case-studies/heavy-machinery-b2b-lead-generation/",
         "/services/search-engine-optimisation/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
-      "day": 56,
-      "date": "2027-01-20",
+      "day": 76,
+      "date": "2027-02-09",
       "type": "article",
       "title": "Agency vs In-House Marketing Team: The Real Cost Comparison",
       "slug": "agency-vs-in-house-marketing",
@@ -1005,11 +1405,12 @@
       "internalLinks": [
         "/digital-marketing-agency-india/",
         "/contactus/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
-      "day": 57,
-      "date": "2027-01-21",
+      "day": 77,
+      "date": "2027-02-10",
       "type": "article",
       "title": "AI Search for Real Estate: How Developers and Dubai Brokerages Show Up in AI Answers",
       "slug": "ai-search-real-estate",
@@ -1022,11 +1423,12 @@
       "internalLinks": [
         "/services/search-engine-optimisation/",
         "/digital-marketing-agency-mumbai/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
-      "day": 58,
-      "date": "2027-01-22",
+      "day": 78,
+      "date": "2027-02-11",
       "type": "article",
       "title": "AI Automation for Agencies and Consultancies: 7 Workflows Worth Building First",
       "slug": "ai-automation-workflows-agencies",
@@ -1039,11 +1441,12 @@
       "internalLinks": [
         "/services/marketing-automation/",
         "/blogs/lead-follow-up-automation/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
-      "day": 59,
-      "date": "2027-01-23",
+      "day": 79,
+      "date": "2027-02-12",
       "type": "article",
       "title": "Travel Agency Marketing: How to Sell Tour Packages Online",
       "slug": "travel-agency-marketing-ideas",
@@ -1056,11 +1459,12 @@
       "internalLinks": [
         "/case-studies/dubai-travel-storytelling-seo-conversion-platform/",
         "/services/web-development/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     },
     {
-      "day": 60,
-      "date": "2027-01-24",
+      "day": 80,
+      "date": "2027-02-13",
       "type": "article",
       "title": "What a Good Monthly Marketing Report Should Show You",
       "slug": "digital-marketing-report-template",
@@ -1073,7 +1477,9 @@
       "internalLinks": [
         "/services/analytics/",
         "/digital-marketing-agency-india/"
-      ]
+      ],
+      "diagram": "one diagram of the post's main table, process or worked example"
     }
-  ]
+  ],
+  "mix": "From 31 Dec 2026: website development posts on Tue, Thu, Sat, Sun and every other Monday; marketing posts on Wed and Fri; news once a fortnight on Monday. Goal: inbound website development leads."
 }

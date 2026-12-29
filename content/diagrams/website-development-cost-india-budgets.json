@@ -1,0 +1,38 @@
+{
+  "type": "cards",
+  "title": "What each website budget buys in India",
+  "subtitle": "Indicative ranges from our own quoting experience, before 18% GST",
+  "highlight": 1,
+  "items": [
+    {
+      "tag": "₹25,000 to ₹40,000",
+      "title": "Brochure site",
+      "points": [
+        "Ready-made theme, 5 to 8 pages",
+        "Contact form and WhatsApp button",
+        "Basic on-page SEO",
+        "You supply text and photos"
+      ]
+    },
+    {
+      "tag": "Around ₹1 lakh",
+      "title": "Lead generation site",
+      "points": [
+        "Custom design for key pages",
+        "Landing pages for ads",
+        "SEO setup and GA4 tracking",
+        "Speed work and consent-ready forms"
+      ]
+    },
+    {
+      "tag": "₹3 to ₹5 lakh and above",
+      "title": "Store, portal or bookings",
+      "points": [
+        "Online store with payments",
+        "Booking engine or logins",
+        "CRM and WhatsApp integration",
+        "Staging site and testing"
+      ]
+    }
+  ]
+}

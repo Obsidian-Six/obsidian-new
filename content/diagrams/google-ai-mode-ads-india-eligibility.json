@@ -1,0 +1,33 @@
+{
+  "type": "pairs",
+  "title": "Which Google Ads campaigns can show in AI Mode",
+  "subtitle": "Campaign setups and their eligibility for AI Mode and AI Overviews, as of November 2026",
+  "left": "Campaign setup",
+  "right": "Eligible?",
+  "rows": [
+    {
+      "left": "Search with broad match keywords and Smart Bidding",
+      "right": "Yes"
+    },
+    {
+      "left": "Search with AI Max for Search turned on",
+      "right": "Yes"
+    },
+    {
+      "left": "Performance Max",
+      "right": "Yes"
+    },
+    {
+      "left": "Shopping",
+      "right": "Yes"
+    },
+    {
+      "left": "Search with only exact match keywords",
+      "right": "No"
+    },
+    {
+      "left": "Search with phrase match only",
+      "right": "Not listed as eligible by Google"
+    }
+  ]
+}

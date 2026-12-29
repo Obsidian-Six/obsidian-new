@@ -6,6 +6,13 @@ const nextConfig = {
   // Send them to the current /case-studies/ pages so their ranking carries over.
   async redirects() {
     return [
+      // One address only: www.obsidiansix.com was showing in Google next to obsidiansix.com.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.obsidiansix.com" }],
+        destination: "https://obsidiansix.com/:path*",
+        permanent: true,
+      },
       { source: "/case-study/4dgc/", destination: "/case-studies/", permanent: true },
       { source: "/case-study/", destination: "/case-studies/", permanent: true },
       { source: "/case-study/:slug/", destination: "/case-studies/:slug/", permanent: true },

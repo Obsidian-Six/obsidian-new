@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import BlogSidebarForm from "../../_components/Blogs/BlogsSidebarForm";
+import BlogQuoteBlock from "../../_components/Blogs/BlogQuoteBlock";
 import { coverImage, getAllPosts, getPost, mediaUrl, optimizeBodyImages, stripHtml, trimTo, type CmsPost } from "@/lib/blog";
 import { pageMeta, breadcrumbSchema, faqSchema, jsonLd, canonicalUrl, SITE_URL } from "@/lib/seo";
 
@@ -36,6 +37,31 @@ function withHeadingIds(html: string) {
   return { html: out, toc };
 }
 
+/** Posts signed with the company name are shown under the founder, who reviews them. */
+const FOUNDER = {
+  name: "Aadarsh Kumar",
+  role: "Founder, Obsidian Six",
+  photo: "/founder.jpeg",
+  bio: "Aadarsh Kumar is the founder of Obsidian Six and a digital media consultant with more than seven years of work across e-commerce, hospitality, wellness, real estate and finance brands in India and the UAE.",
+};
+
+function authorName(author?: string) {
+  return !author || author.trim().toLowerCase() === "obsidian six" ? FOUNDER.name : author;
+}
+
+/** Website posts get the website quote offer; everything else gets the free audit offer. */
+function isWebsitePost(post: CmsPost) {
+  const text = [post.category, post.seo?.focusKeyword, ...(post.tags || [])].join(" ").toLowerCase();
+  return /web\s?(site|development|design| app)|e-?commerce|shopify|wordpress|next\.js|landing page/.test(text);
+}
+
+/** Splits the article before its third H2 so an offer can sit after the second section. */
+function splitAfterSecondSection(html: string): [string, string] {
+  const starts = [...html.matchAll(/<h2[\s>]/gi)].map((m) => m.index ?? 0);
+  const at = starts[2];
+  return at === undefined ? [html, ""] : [html.slice(0, at), html.slice(at)];
+}
+
 function formatDate(date?: string) {
   if (!date) return "";
   return new Date(date).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
@@ -66,7 +92,7 @@ export async function generateMetadata({ params }: Params) {
       type: "article",
       publishedTime: post.publishedAt,
       modifiedTime: post.updatedAt,
-      authors: [post.author || "Obsidian Six"],
+      authors: [authorName(post.author)],
       tags: post.tags,
     },
     ...(post.tags?.length ? { keywords: post.tags } : {}),
@@ -81,6 +107,10 @@ export default async function BlogPostPage({ params }: Params) {
 
   const post: CmsPost = found.post;
   const { html, toc } = withHeadingIds(optimizeBodyImages(post.content || ""));
+  const [htmlStart, htmlRest] = splitAfterSecondSection(html);
+  const offer = isWebsitePost(post) ? "website" : "general";
+  const author = authorName(post.author);
+  const byFounder = author === FOUNDER.name;
   const cover = coverImage(post.coverImage).url;
   const url = canonicalUrl(`/blogs/${post.slug}`);
   const related = (await getAllPosts(4)).filter((p) => p.slug !== post.slug).slice(0, 3);
@@ -97,7 +127,9 @@ export default async function BlogPostPage({ params }: Params) {
     keywords: post.tags?.join(", "),
     articleSection: post.category || undefined,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
-    author: { "@type": "Organization", name: post.author || "Obsidian Six", url: `${SITE_URL}/` },
+    author: byFounder
+      ? { "@type": "Person", name: FOUNDER.name, jobTitle: "Founder", url: `${SITE_URL}/aboutus/`, worksFor: { "@id": `${SITE_URL}/#organization` } }
+      : { "@type": "Person", name: author },
     publisher: { "@id": `${SITE_URL}/#organization` },
   };
 
@@ -141,7 +173,7 @@ export default async function BlogPostPage({ params }: Params) {
               {post.title}
             </h1>
             <div className="flex flex-wrap justify-center lg:justify-start items-center gap-4 md:gap-6 text-slate-600 text-sm md:text-base font-semibold">
-              <span className="text-[#052D69]">By {post.author || "Obsidian Six"}</span>
+              <span className="text-[#052D69]">By {author}</span>
               {post.publishedAt && <time dateTime={post.publishedAt}>{formatDate(post.publishedAt)}</time>}
               <span className="flex items-center gap-2 opacity-80">
                 <span className="w-1.5 h-1.5 bg-[#052D69] rounded-full" />
@@ -188,7 +220,16 @@ export default async function BlogPostPage({ params }: Params) {
             )}
 
             {html ? (
-              <div className="blog-content" dangerouslySetInnerHTML={{ __html: html }} />
+              <>
+                <div className="blog-content" dangerouslySetInnerHTML={{ __html: htmlStart }} />
+                {htmlRest && (
+                  <>
+                    <BlogQuoteBlock variant={offer} source={`${post.slug}, middle`} />
+                    <div className="blog-content" dangerouslySetInnerHTML={{ __html: htmlRest }} />
+                  </>
+                )}
+                <BlogQuoteBlock variant={offer} source={`${post.slug}, end`} />
+              </>
             ) : (
               <p className="text-slate-500">This article has no content yet.</p>
             )}
@@ -206,6 +247,20 @@ export default async function BlogPostPage({ params }: Params) {
                       <p className="mt-3 text-base leading-8 text-slate-700">{f.answer}</p>
                     </details>
                   ))}
+                </div>
+              </section>
+            )}
+
+            {byFounder && (
+              <section className="mt-12 flex items-start gap-5 rounded-3xl border border-slate-200 bg-slate-50 p-6" aria-label="About the author">
+                <Image src={FOUNDER.photo} alt={FOUNDER.name} width={72} height={72} className="h-[72px] w-[72px] shrink-0 rounded-full object-cover" unoptimized />
+                <div>
+                  <p className="text-lg font-bold text-slate-900">{FOUNDER.name}</p>
+                  <p className="text-sm font-semibold text-[#052D69]">{FOUNDER.role}</p>
+                  <p className="mt-2 text-sm leading-6 text-slate-700">{FOUNDER.bio}</p>
+                  <Link href="/aboutus/" className="mt-2 inline-block text-sm font-semibold text-[#052D69] hover:underline">
+                    More about Aadarsh and the team
+                  </Link>
                 </div>
               </section>
             )}

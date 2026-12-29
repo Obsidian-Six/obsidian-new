@@ -67,6 +67,8 @@ Here is how eligibility looks today:
 | Search with only exact match keywords | No |
 | Search with phrase match only | Not listed as eligible by Google |
 
+![Table of Google Ads campaign types that are eligible to show ads in AI Mode in India](/blog-diagrams/google-ai-mode-ads-india-eligibility.svg)
+
 The exact match point surprises people. Google Ads Liaison Ginny Marvin confirmed that [exact match keywords are not eligible to serve in AI Overviews](https://searchengineland.com/brand-campaign-not-ready-ai-max-479663), even when an identical broad match keyword sits in the same account. Google's [own help page on ads and AI Overviews](https://support.google.com/google-ads/answer/16297775) also says it relies on AI-powered targeting like broad match, AI Max, Performance Max, Shopping and Dynamic Search Ads to match ads to these longer queries.
 
 So if your account is built on tightly controlled exact match keywords, which is common for small Indian advertisers trying to protect a budget, you are simply not in this auction.

@@ -1,0 +1,29 @@
+{
+  "type": "pairs",
+  "title": "AI Overviews: what to skip",
+  "subtitle": "Common advice compared with what Google says",
+  "left": "Claim",
+  "right": "Reality",
+  "rows": [
+    {
+      "left": "\"Add llms.txt to rank in AI\"",
+      "right": "Google Search ignores it"
+    },
+    {
+      "left": "\"You need special AI schema\"",
+      "right": "Google says there is none"
+    },
+    {
+      "left": "\"Rewrite everything into short chunks\"",
+      "right": "Google advises against it"
+    },
+    {
+      "left": "\"Buy mentions on listicles\"",
+      "right": "Inauthentic mentions are explicitly discouraged"
+    },
+    {
+      "left": "\"AI search means SEO is dead\"",
+      "right": "Eligibility starts with being indexed in normal Search"
+    }
+  ]
+}

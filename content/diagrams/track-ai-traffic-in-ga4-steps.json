@@ -1,0 +1,23 @@
+{
+  "type": "steps",
+  "title": "How to track AI traffic in GA4",
+  "subtitle": "Four steps, from the built-in report to real leads",
+  "items": [
+    {
+      "title": "Check GA4's AI Assistant channel",
+      "text": "See what GA4 already groups as AI visits"
+    },
+    {
+      "title": "Build a custom AI channel that catches the rest",
+      "text": "Group chatbot referrers such as ChatGPT, Gemini, Claude and Perplexity"
+    },
+    {
+      "title": "Get AI Overviews and AI Mode data from Search Console",
+      "text": "These clicks count as Organic Search in GA4"
+    },
+    {
+      "title": "Track leads, not just sessions",
+      "text": "Measure key events from the AI channel and ask leads how they found you"
+    }
+  ]
+}

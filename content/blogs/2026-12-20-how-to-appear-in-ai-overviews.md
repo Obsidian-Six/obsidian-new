@@ -100,6 +100,8 @@ If Google cannot crawl or render your page, nothing else matters. Fast loading, 
 | "Buy mentions on listicles" | Inauthentic mentions are explicitly discouraged |
 | "AI search means SEO is dead" | Eligibility starts with being indexed in normal Search |
 
+![AI Overviews myths compared with what Google says](/blog-diagrams/how-to-appear-in-ai-overviews-myths.svg)
+
 ## How to measure AI visibility
 
 You can now see this in Google's own tools.

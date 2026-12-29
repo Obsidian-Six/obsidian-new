@@ -77,6 +77,8 @@ Instead of asking "how much should I spend?", ask "what can I afford to pay for 
 | Leads needed | 20 ÷ 20% | 100 |
 | Monthly budget | 100 × ₹300 | ₹30,000 |
 
+![Five steps to work out a Meta ads budget in India from the affordable cost per customer](/blog-diagrams/meta-ads-cost-india-budget-steps.svg)
+
 Now test whether the ads can actually hit ₹300 a lead. Suppose (again, illustrative) her CPM is ₹150, 1% of viewers click, and 5% of clickers fill the form:
 
 - Cost per click = ₹150 ÷ (1,000 × 1%) = ₹15

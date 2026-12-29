@@ -69,6 +69,8 @@ Most rejected ads we see fail on wording, not on the product. Here is the transl
 | "Doctor recommended" | Needs real, named, qualified doctors | "Formulated with Vaidya [name], BAMS" (with their consent and registration details) |
 | Before-and-after photos | Meta bans before-and-after weight loss imagery | Show the product, the ingredients, the daily ritual |
 
+![Risky Ayurveda advertising claims and safer wording to use instead](/blog-diagrams/ayurveda-brand-marketing-claims.svg)
+
 The pattern: talk about ingredients, tradition, quality testing and how the product fits into a day. Do not talk about diseases.
 
 ## Meta and Google: where Ayurvedic ads get rejected

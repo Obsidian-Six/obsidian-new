@@ -63,6 +63,8 @@ The build quote is only the first bill. This is an **example** for a 15-page lea
 | Fixes after a plugin conflict or hack | ₹25,000 | ₹0 to ₹10,000 |
 | **3-year total** | **₹2,62,000** | **₹2,99,000 to ₹3,09,000** |
 
+![Custom website vs WordPress 3-year cost comparison, ₹2,62,000 for WordPress and about ₹3 lakh for custom in the example](/blog-diagrams/custom-website-vs-wordpress-3-year-cost.svg)
+
 So in this example the custom site costs more, but the gap shrinks from ₹1.1 lakh on day one to roughly ₹37,000 to ₹47,000 over three years. If the business needs new features every few months, the custom site often comes out ahead, because you are not paying someone to fight a theme to do something it was not designed for.
 
 For a full breakdown of what different budgets buy, read our guide to [website development cost in India](/blogs/website-development-cost-india/). Remember to add 18% GST to any development quote.

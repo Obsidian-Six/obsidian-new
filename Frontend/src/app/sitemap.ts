@@ -73,6 +73,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry("/digital-marketing-agency-uae", 0.8, "monthly"),
     entry("/branding-agency-uae", 0.8, "monthly"),
     entry("/digital-marketing-agency-uae/blog", 0.5, "monthly"),
+    entry("/website-cost-calculator", 0.8, "monthly"),
     entry("/download-brochure", 0.4, "yearly"),
     entry("/terms", 0.2, "yearly"),
   ];

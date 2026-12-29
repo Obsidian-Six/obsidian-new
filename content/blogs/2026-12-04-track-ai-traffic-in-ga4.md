@@ -52,6 +52,8 @@ AI visitors reach your site in three different ways, and each lands in a differe
 
 There is also the visitor you will never see: someone who asks ChatGPT "best hotel in Pachmarhi for families", reads your name, then searches for you on Google or messages you on WhatsApp. That is why we pair analytics with a simple question on your enquiry form, covered below.
 
+![Four steps to track AI traffic in GA4](/blog-diagrams/track-ai-traffic-in-ga4-steps.svg)
+
 ## Step 1: Check GA4's AI Assistant channel
 
 Google's [default channel group documentation](https://support.google.com/analytics/answer/9164320?hl=en) lists a release dated 13 May 2026. When the referrer matches a recognised AI assistant, GA4 sets the medium to "ai-assistant", puts the visit under the "AI Assistant" channel, and labels the campaign "(ai-assistant)". Google names ChatGPT, Gemini and Claude as examples but does not publish the full list.

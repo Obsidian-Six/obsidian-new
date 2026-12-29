@@ -1,0 +1,35 @@
+{
+  "type": "steps",
+  "title": "The lead follow-up automation map for a small team",
+  "subtitle": "Seven steps from the first enquiry to the weekly report",
+  "items": [
+    {
+      "title": "Capture",
+      "text": "Every lead from website, Meta, Google and WhatsApp flows to one place"
+    },
+    {
+      "title": "Instant reply",
+      "text": "WhatsApp or SMS within a minute: thank you, what happens next, who will call"
+    },
+    {
+      "title": "Alert",
+      "text": "The right salesperson gets a notification with the lead's details"
+    },
+    {
+      "title": "Assign",
+      "text": "Leads are routed by city, product or language, or round-robin"
+    },
+    {
+      "title": "Remind",
+      "text": "No status update within an hour: salesperson and manager are reminded"
+    },
+    {
+      "title": "Nurture",
+      "text": "Leads not ready to buy get useful follow-ups over days or weeks"
+    },
+    {
+      "title": "Report",
+      "text": "Weekly: leads by source, response time, conversion"
+    }
+  ]
+}

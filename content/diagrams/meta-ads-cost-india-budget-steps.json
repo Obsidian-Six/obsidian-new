@@ -1,0 +1,27 @@
+{
+  "type": "steps",
+  "title": "Build your Meta ads budget backwards from one customer",
+  "subtitle": "Worked example for a clinic. Use your own numbers.",
+  "items": [
+    {
+      "title": "Decide what one new patient is worth paying for",
+      "text": "Affordable cost per patient: ₹1,500"
+    },
+    {
+      "title": "Check how many leads become patients",
+      "text": "1 in 5, so a 20% lead to patient rate"
+    },
+    {
+      "title": "Work out your affordable cost per lead",
+      "text": "₹1,500 × 20% = ₹300"
+    },
+    {
+      "title": "Set the number of patients you want",
+      "text": "20 patients a month means 100 leads"
+    },
+    {
+      "title": "Multiply to get the monthly budget",
+      "text": "100 leads × ₹300 = ₹30,000"
+    }
+  ]
+}

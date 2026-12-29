@@ -57,6 +57,8 @@ Here is the maths. These are example figures, not benchmarks.
 | Leads | 50 | 100 |
 | Cost per lead | ₹2,000 | ₹1,000 |
 
+![Before and after landing page optimization: conversion rate from 2% to 4% halves cost per lead from ₹2,000 to ₹1,000](/blog-diagrams/landing-page-optimization-before-after.svg)
+
 Same budget, same ads, same audience. The only thing that moved was the page. To see what a lead is worth to you before you set a target, use the method in our [cost per lead guide](/blogs/cost-per-lead/).
 
 What is a normal rate? WordStream's [2026 search ad benchmarks](https://www.wordstream.com/blog/2026-google-ads-benchmarks) cover 13,474 US campaigns. The middle conversion rate was 8.18%, but real estate sat at 3.70% and finance and insurance at 2.64%. This is US search data, so do not hold an Indian Meta campaign to it. Use it to see how much the industry changes the answer.

@@ -1,0 +1,29 @@
+{
+  "type": "pairs",
+  "title": "Ayurveda ads: claims to avoid and what to say instead",
+  "subtitle": "General information, not legal advice",
+  "left": "Risky claim",
+  "right": "Say this instead",
+  "rows": [
+    {
+      "left": "\"Reverses diabetes naturally\"",
+      "right": "\"Made with karela, jamun and methi, used in Ayurveda for centuries\""
+    },
+    {
+      "left": "\"Lose 5 kg in 30 days\"",
+      "right": "\"A daily herbal tea for your morning routine\""
+    },
+    {
+      "left": "\"100% safe, no side effects\"",
+      "right": "\"Tested for heavy metals by an NABL-accredited lab\", only if true"
+    },
+    {
+      "left": "\"Doctor recommended\"",
+      "right": "\"Formulated with Vaidya [name], BAMS\", with consent"
+    },
+    {
+      "left": "Before-and-after photos",
+      "right": "Show the product, the ingredients, the daily ritual"
+    }
+  ]
+}

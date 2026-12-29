@@ -1,0 +1,48 @@
+{
+  "type": "bars",
+  "title": "The real first-year cost of a ₹1 lakh website",
+  "subtitle": "Worked example for a Bhopal clinic. Inputs are made up but realistic.",
+  "highlight": 7,
+  "items": [
+    {
+      "label": "Website build",
+      "value": 100000,
+      "display": "₹1,00,000"
+    },
+    {
+      "label": "GST at 18% on the build",
+      "value": 18000,
+      "display": "₹18,000"
+    },
+    {
+      "label": "Hosting, one year",
+      "value": 8000,
+      "display": "₹8,000"
+    },
+    {
+      "label": "Domain renewal",
+      "value": 800,
+      "display": "₹800"
+    },
+    {
+      "label": "Business email, 3 users",
+      "value": 10800,
+      "display": "₹10,800"
+    },
+    {
+      "label": "Maintenance at ₹2,000 a month",
+      "value": 24000,
+      "display": "₹24,000"
+    },
+    {
+      "label": "Photo shoot",
+      "value": 15000,
+      "display": "₹15,000"
+    },
+    {
+      "label": "First-year total",
+      "value": 176600,
+      "display": "₹1,76,600"
+    }
+  ]
+}

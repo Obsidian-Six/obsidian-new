@@ -1,0 +1,39 @@
+{
+  "type": "pairs",
+  "title": "Custom website vs WordPress: cost over 3 years",
+  "subtitle": "Example figures for a lead generation site. Swap in your own quotes.",
+  "left": "WordPress (example)",
+  "right": "Custom (example)",
+  "rows": [
+    {
+      "label": "Build",
+      "left": "₹90,000",
+      "right": "₹2,00,000"
+    },
+    {
+      "label": "Theme and paid plugins",
+      "left": "₹45,000",
+      "right": "₹0"
+    },
+    {
+      "label": "Hosting",
+      "left": "₹30,000",
+      "right": "₹45,000"
+    },
+    {
+      "label": "Maintenance and updates",
+      "left": "₹72,000",
+      "right": "₹54,000"
+    },
+    {
+      "label": "Fixes after a conflict or hack",
+      "left": "₹25,000",
+      "right": "₹0 to ₹10,000"
+    },
+    {
+      "label": "3-year total",
+      "left": "₹2,62,000",
+      "right": "₹2,99,000 to ₹3,09,000"
+    }
+  ]
+}

@@ -42,6 +42,8 @@ Usually none of them are. They are quoting different things and not telling you 
 
 These ranges are from our own quoting experience at Obsidian Six, not a market survey. Every agency prices differently. What matters is knowing what should be inside each budget.
 
+![Comparison of what a ₹25,000 to ₹40,000, ₹1 lakh and ₹3 to ₹5 lakh website budget buys in India](/blog-diagrams/website-development-cost-india-budgets.svg)
+
 ## What ₹30,000 buys (and what it does not)
 
 At this budget you are paying for setup and assembly, not design. A good freelancer or small studio will take a ready-made WordPress theme, put your logo, colours, photos and text into it, and launch 5 to 8 pages: Home, About, Services, Gallery, Contact, maybe a blog.
@@ -120,6 +122,8 @@ Here is an **example** for a Bhopal clinic that picks a ₹1 lakh website. The i
 | Maintenance at ₹2,000 a month | ₹24,000 |
 | Photo shoot of the clinic and doctors | ₹15,000 |
 | **First-year total** | **₹1,76,600** |
+
+![Bar chart of the first-year cost of a ₹1 lakh website in India, adding up to ₹1,76,600 in the example](/blog-diagrams/website-development-cost-india-first-year.svg)
 
 So the "₹1 lakh website" is really about ₹1.77 lakh in year one, before a single rupee of ads. From year two, the running cost in this example is about ₹43,600. That is the number to plan for, not the headline quote.
 

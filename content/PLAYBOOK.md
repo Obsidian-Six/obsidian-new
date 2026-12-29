@@ -23,6 +23,14 @@ Write to one of them per post. The calendar says which.
 - Point the soft CTA to [/web-development-company-india/](/web-development-company-india/) or the relevant service page, and offer a small paid pilot or a free audit rather than a sales call.
 - When the calendar runs low, keep this balance in the new entries.
 
+**Website development leads are the first priority (from 31 December 2026).** The blog exists to bring enquiries, and the service that needs them most is website development. So:
+
+- The calendar runs website development posts on Tuesday, Thursday, Saturday, Sunday and every other Monday, marketing posts on Wednesday and Friday, and the news roundup once a fortnight.
+- Pick topics a buyer searches just before hiring someone: cost, comparison, "how to choose", timelines, and websites for one industry or one city. Avoid broad news-style keywords that large publishers own.
+- Every website post links to the [website cost calculator](/website-cost-calculator/) and to the matching buying page: [/web-development-company-india/](/web-development-company-india/), a city page (`/website-development-company-bhopal/`, `-mumbai/`, `-indore/`) or an industry page (`/hotel-website-development/`, `/clinic-website-development/`, `/school-college-website-development/`, `/ca-firm-website-development/`, `/real-estate-website-development/`).
+- The site adds a "Get a website quote in 24 hours" form after the second section and at the end of every website post by itself (free audit form on other posts). Do not write your own form or button into the body. Set `category` to `Web Development` so the right form shows.
+- When the calendar runs low, add new entries in the same mix.
+
 ## 2. Voice: sound like a person, not a machine
 
 Write like a senior marketer explaining something to a business owner over chai. Direct, practical, a little opinionated.
@@ -63,6 +71,7 @@ No emojis. No exclamation marks except inside quotes. No "Introduction" or "Conc
 | External links | 2–5 authoritative sources (see section 3). |
 | FAQ | 3–4 questions people actually search (check Google's "People also ask" and AI Mode follow-ups). 1–3 sentence answers. |
 | Images | Cover image: a real photo, not a text graphic. Use a free photo from Unsplash that shows the post's topic (a hotel lobby for a hotel post, a phone with WhatsApp for a WhatsApp post). Open the photo page and confirm it says it is free under the Unsplash License: never use Unsplash+ or premium photos (their image URL starts with `plus.unsplash.com`), Getty, Shutterstock or Adobe Stock images, photos of real public figures, or images with another brand's logo as the main subject. Use the photo's CDN URL in this exact form: `https://images.unsplash.com/photo-<id>?auto=format&fit=crop&w=1200&h=630&q=80`. Do not reuse a photo another post already uses. Alt text describes what the photo shows and links it to the topic. Fallback only if no fitting free photo exists: `https://obsidiansix.com/blog-cover/?title=<url-encoded short title>&category=<url-encoded category>&v=2`. |
+| Diagrams | **Every post has at least one diagram inside the article, two for long posts.** Not a stock photo: a chart, flow, comparison or timeline that shows the post's main table, worked example or process. The calendar's `diagram` field suggests which. Write a spec in `content/diagrams/<slug>-<what>.json`, run `python3 deploy/make-diagram.py content/diagrams/<file>.json` (types: `bars`, `steps`, `pairs`, `cards`; see the top of that script), and commit the spec and the SVG it writes to `Frontend/public/blog-diagrams/`. Place it in the body right after the table or paragraph it illustrates: `![Alt text that describes what the diagram shows, with the keyword where natural](/blog-diagrams/<file>.svg)`. Every number in a diagram must also be in the post text with its source, and example figures must say "example" in the subtitle. Keep labels short. |
 | Freshness | Put the month and year in the text where it matters ("as of November 2026"). |
 
 ## 5. Structure template (articles)
@@ -93,7 +102,7 @@ One file per post: `content/blogs/YYYY-MM-DD-<slug>.md`
   "excerpt": "1–2 sentences for the blog list (max 220 characters).",
   "category": "Performance Marketing",
   "tags": ["tag one", "tag two", "tag three"],
-  "author": "Obsidian Six",
+  "author": "Aadarsh Kumar",
   "coverImage": "https://images.unsplash.com/photo-<id>?auto=format&fit=crop&w=1200&h=630&q=80",
   "coverImageAlt": "What the cover shows",
   "seo": {
@@ -109,6 +118,8 @@ One file per post: `content/blogs/YYYY-MM-DD-<slug>.md`
 Markdown body. Starts with the hook paragraph. ## for sections, ### for sub-sections.
 ```
 
+`author` is `Aadarsh Kumar` (the founder reviews and signs the posts; the site shows his photo and bio under each one). Older posts signed `Obsidian Six` are shown under his name too.
+
 Check a file before committing:
 
 ```
@@ -118,7 +129,7 @@ python3 deploy/sync-blogs.py --check content/blogs/<file>.md
 ## 7. Publishing flow
 
 1. Commit the file to `main` in `Obsidian-Six/obsidian-new`.
-2. Within about 2 minutes the server notices the commit (`deploy/auto-deploy.sh`), sees that only `content/` changed, and pushes the post into the CMS with `deploy/sync-blogs.py`. No rebuild.
+2. Within about 2 minutes the server notices the commit (`deploy/auto-deploy.sh`). Because the commit includes the diagram SVG in `Frontend/public/`, the server rebuilds the site (a few minutes, the old version keeps running meanwhile) and then pushes the post into the CMS with `deploy/sync-blogs.py`. A commit that only touches `content/` skips the rebuild.
 3. A future `publishAt` makes the post *scheduled*; it goes live on the site at that time. A past `publishAt` publishes it right away.
 4. To fix a published post: edit the same file and commit again. The CMS copy is updated. Edits made in the admin panel are overwritten the next time the file changes, so for big edits change the file.
 
@@ -132,4 +143,6 @@ python3 deploy/sync-blogs.py --check content/blogs/<file>.md
 - [ ] Focus keyword placement and lengths match section 4.
 - [ ] 3+ internal links that exist, 2+ external links that load.
 - [ ] `sync-blogs.py --check` passes.
+- [ ] At least one diagram made with `deploy/make-diagram.py`, committed with its spec, placed in the body with descriptive alt text.
+- [ ] Website posts: `category` is `Web Development`, and the body links the cost calculator and one buying page.
 - [ ] `coverImage` is a free Unsplash photo (Unsplash License, not Unsplash+) in the URL form from section 4, fits the topic, and is not used by another post.

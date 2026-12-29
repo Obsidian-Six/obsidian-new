@@ -1,0 +1,34 @@
+{
+  "type": "pairs",
+  "title": "What doubling your landing page conversion rate does",
+  "subtitle": "Worked example: same ad spend, same clicks, a better page",
+  "left": "Before",
+  "right": "After",
+  "rows": [
+    {
+      "label": "Ad spend",
+      "left": "₹1,00,000",
+      "right": "₹1,00,000"
+    },
+    {
+      "label": "Clicks at ₹40 each",
+      "left": "2,500",
+      "right": "2,500"
+    },
+    {
+      "label": "Page conversion rate",
+      "left": "2%",
+      "right": "4%"
+    },
+    {
+      "label": "Leads",
+      "left": "50",
+      "right": "100"
+    },
+    {
+      "label": "Cost per lead",
+      "left": "₹2,000",
+      "right": "₹1,000"
+    }
+  ]
+}
