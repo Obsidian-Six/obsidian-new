@@ -349,6 +349,7 @@ type WorkCardProps = {
 };
 
 const PRIORITY_NAMES = [
+  "AIA INDIA",
   "PACHMARHI",
   // "FMCG",
   "AB-CAPITAL-DUBAI",

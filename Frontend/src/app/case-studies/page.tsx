@@ -103,6 +103,9 @@ import { normalizeMediaUrls, getSlug, cleanSlug } from "@/lib/utils";
 // New case studies from the admin panel still show up within a minute.
 export const revalidate = 60;
 
+// Case study shown first on this page
+const FEATURED_SLUG = "aia-india-website";
+
 export default async function Page() {
   const apiBase = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
   let dynamicCaseStudies: CaseStudy[] = [];
@@ -132,6 +135,10 @@ export default async function Page() {
       combinedCaseStudies.push(staticCase as CaseStudy);
     }
   }
+
+  // Newest work goes first; everything else keeps its order
+  const isFeatured = (cs: CaseStudy) => cleanSlug(cs.slug) === FEATURED_SLUG;
+  combinedCaseStudies.sort((a, b) => Number(isFeatured(b)) - Number(isFeatured(a)));
 
   return (
     <div className="px-5 md:px-14">
