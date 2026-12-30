@@ -1,6 +1,150 @@
 import type { TemplateCaseStudy } from "@/lib/models/case-study.types";
 
 const templateCaseStudiesData: TemplateCaseStudy[] = [
+  {
+    "id": "aia-india",
+    "name": "AIA India",
+    "slug": "aia-india-website",
+    "category": "Industry Association",
+    "pageType": "template",
+    "details": "An information and CRM website for India's automation industry body, with a member directory, searchable library and connected forms.",
+    "image": "/case-studies/aia-india/01-card-image.jpg",
+    "tags": [
+      "Custom CMS",
+      "CRM",
+      "Next.js",
+      "Google Sheets"
+    ],
+    "heroImage": "/case-studies/aia-india/02-hero-image.jpg",
+    "heroVideo": "",
+    "overviewVideo": "",
+    "ChallengeVideo": "",
+    "ApproachVideo": "",
+    "ResultVideo": "",
+    "caseSection": {
+      "data": "An information website that captures every enquiry for",
+      "highlight": "India's automation industry"
+    },
+    "overview": "The Automation Industry Association (AIA) brings together companies that build, sell and maintain automation technology in India. Obsidian Six built its website in partnership with Steady Pebbles. Visitors find information quickly, and the AIA team manages content and enquiries in one place.",
+    "gallery": [
+      {
+        "img": "/case-studies/aia-india/07-gallery-search.jpg",
+        "text": "One search across pages, members, events, articles and news"
+      },
+      {
+        "img": "/case-studies/aia-india/08-gallery-membership-form.jpg",
+        "text": "Membership application form"
+      },
+      {
+        "img": "/case-studies/aia-india/09-gallery-contact-form.jpg",
+        "text": "Contact form with privacy consent"
+      },
+      {
+        "img": "/case-studies/aia-india/10-gallery-newsletter-signup.jpg",
+        "text": "Newsletter sign-up"
+      },
+      {
+        "img": "/case-studies/aia-india/11-gallery-add-event.jpg",
+        "text": "Adding an event from the admin panel"
+      }
+    ],
+    "twoImage": {
+      "leftPanel": {
+        "bgImage": "/case-studies/aia-india/05-two-image-left-mobile-home.jpg",
+        "topLabel": "AIA India",
+        "bottomLabel": "Mobile website"
+      },
+      "rightPanel": {
+        "bgImage": "/case-studies/aia-india/06-two-image-right-mobile-directory.jpg"
+      }
+    },
+    "challenge": {
+      "data": "AIA had years of articles and events to organise, and four kinds of visitors, each with a different question.",
+      "image1": "/case-studies/aia-india/03-challenge-events-library.jpg",
+      "image2": "/case-studies/aia-india/04-challenge-self-assessment.jpg",
+      "point": [
+        {
+          "name": "Different visitors",
+          "detail": "Technology providers, service providers, manufacturers and institutes each needed their own path through the site."
+        },
+        {
+          "name": "A large library",
+          "detail": "81 articles, 11 news posts and 43 events had to be easy to browse and search."
+        },
+        {
+          "name": "Many types of enquiry",
+          "detail": "Membership, self-assessment, brochure and general enquiries needed separate forms and one place to track them."
+        }
+      ]
+    },
+    "approaches": [
+      {
+        "name": "Clear structure",
+        "detail": "Six main sections cover About AIA, Membership, Industry Insights, Talent Connect, Events and Contact."
+      },
+      {
+        "name": "Member directory",
+        "detail": "Visitors filter companies by manufacturing sector, technology or service. Every member has its own page."
+      },
+      {
+        "name": "Site-wide search",
+        "detail": "One search box covers pages, members, events, articles, news and leadership."
+      },
+      {
+        "name": "Connected forms",
+        "detail": "Enquiries are saved in the admin panel, the visitor gets a thank-you email, and a copy goes to Google Sheets."
+      },
+      {
+        "name": "Enquiry tracking",
+        "detail": "The team marks each enquiry New, Contacted or Closed, and can see what the visitor read or downloaded."
+      },
+      {
+        "name": "Privacy",
+        "detail": "Forms carry a consent notice, and analytics runs only after a visitor accepts cookies."
+      }
+    ],
+    "results": [
+      {
+        "img": "/case-studies/aia-india/12-result-article-library.jpg",
+        "title": "92 articles and news posts",
+        "highlight": "in one library",
+        "data": "Visitors filter articles and news by type, or search the full library by keyword."
+      },
+      {
+        "img": "/case-studies/aia-india/13-result-member-directory.jpg",
+        "title": "19 member companies",
+        "highlight": "in one directory",
+        "data": "Three filters and a keyword search help visitors find the right automation company."
+      },
+      {
+        "img": "/case-studies/aia-india/14-result-enquiry-panel-sample-data.jpg",
+        "title": "Every form enquiry",
+        "highlight": "saved with a status",
+        "data": "The team sees who enquired, what they read and who needs a follow-up. Shown with sample data."
+      },
+      {
+        "img": "/case-studies/aia-india/15-result-admin-dashboard.jpg",
+        "title": "Content updates",
+        "highlight": "without a developer",
+        "data": "The AIA team updates articles, events, members, FAQs and banners from one admin panel."
+      }
+    ],
+    "impacts": [
+      {
+        "name": "Easier to explore",
+        "detail": "Visitors reach articles, events and member details through one menu and one search."
+      },
+      {
+        "name": "Organised follow-up",
+        "detail": "Form enquiries and assessments sit in one panel with a status, so the team knows whom to contact next."
+      },
+      {
+        "name": "Ready to grow",
+        "detail": "New articles, events and members are added to the sitemap automatically, so search engines can find them."
+      }
+    ],
+    "detail": "AIA now has an information website and an enquiry system working together. Visitors find what they need, the right form captures their interest, and the AIA team manages content and follow-ups from one admin panel."
+  },
 
 
   // {
