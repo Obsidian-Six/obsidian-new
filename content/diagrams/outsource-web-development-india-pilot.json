@@ -1,0 +1,13 @@
+{
+  "type": "steps",
+  "title": "A two-week paid pilot for an offshore team",
+  "subtitle": "Example plan: one small job you can judge yourself",
+  "items": [
+    { "title": "Before day 1: sign", "text": "Short contract with IP assignment, fixed price and written acceptance checks" },
+    { "title": "Day 1: open your repository", "text": "The team works in your account, with test data only" },
+    { "title": "Day 3: first working link", "text": "You see something real on a staging site, even if it is rough" },
+    { "title": "Day 6: change one thing", "text": "A small, fair change. Watch how they estimate it and reply" },
+    { "title": "Day 10: test and hand over", "text": "Run your acceptance checks and have another developer read the code" },
+    { "title": "After: decide", "text": "Continue, run one more small job, or pay the invoice and stop" }
+  ]
+}
