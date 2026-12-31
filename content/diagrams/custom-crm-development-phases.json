@@ -1,0 +1,12 @@
+{
+  "type": "steps",
+  "title": "Build a custom CRM in five steps",
+  "subtitle": "Example plan: the team uses each step before the next one starts",
+  "items": [
+    { "title": "Map the process", "text": "Write down every stage, field and handover. Clean the old spreadsheet" },
+    { "title": "One list, every lead", "text": "Lead capture, owners, stages, reminders, search and logins by role" },
+    { "title": "Calls and WhatsApp", "text": "Click to call, call logs and chats saved on the lead's record" },
+    { "title": "Quotes and reports", "text": "Quotations, approvals, targets and the weekly report you read" },
+    { "title": "Only what the team asks for", "text": "Mobile app, accounting link or lead scoring, if daily use proves the need" }
+  ]
+}

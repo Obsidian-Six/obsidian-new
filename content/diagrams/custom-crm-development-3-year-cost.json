@@ -1,0 +1,13 @@
+{
+  "type": "bars",
+  "title": "Three-year CRM cost: subscription vs custom build",
+  "subtitle": "Example: ₹2,400 per user a month vs an ₹8 lakh build, before GST",
+  "items": [
+    { "label": "Subscription, 5 users", "value": 432000, "display": "₹4.32 lakh" },
+    { "label": "Subscription, 15 users", "value": 1296000, "display": "₹12.96 lakh" },
+    { "label": "Subscription, 30 users", "value": 2592000, "display": "₹25.92 lakh" },
+    { "label": "Custom build, any team size", "value": 1268000, "display": "₹12.68 lakh" }
+  ],
+  "highlight": 3,
+  "source": "Subscription: Zoho CRM Enterprise, yearly billing. Custom figures are an example, not a quote."
+}
