@@ -1,0 +1,14 @@
+{
+  "type": "bars",
+  "title": "Where ₹30,000 a month goes",
+  "subtitle": "Example split for a modular kitchen maker, before GST",
+  "items": [
+    { "label": "Google Search ads", "value": 12000, "display": "₹12,000 (40%)" },
+    { "label": "Instagram and Facebook ads", "value": 7500, "display": "₹7,500 (25%)" },
+    { "label": "Photos, pages and content", "value": 6000, "display": "₹6,000 (20%)" },
+    { "label": "Reviews, referrals, follow-up", "value": 3000, "display": "₹3,000 (10%)" },
+    { "label": "One test", "value": 1500, "display": "₹1,500 (5%)" }
+  ],
+  "highlight": 0,
+  "source": "Example figures, not a benchmark. Use your own profit and close rate."
+}

@@ -1,0 +1,13 @@
+{
+  "type": "steps",
+  "title": "The one-page marketing plan, filled in order",
+  "subtitle": "Example: a modular kitchen maker in Indore planning 2027",
+  "items": [
+    { "title": "Goal", "text": "50 kitchens in 2027, up from 40. Marketing has to bring 20 of them" },
+    { "title": "Customer", "text": "Families getting possession of a new flat in the next six months" },
+    { "title": "Offer", "text": "Free site measurement and a fixed quote within three days" },
+    { "title": "Channels and budget", "text": "Google Search first, Instagram second. ₹30,000 a month in total" },
+    { "title": "Monthly rhythm", "text": "One campaign, one new proof and one review meeting every month" },
+    { "title": "Numbers", "text": "17 real enquiries a month, each costing ₹1,800 or less" }
+  ]
+}
