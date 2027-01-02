@@ -983,6 +983,16 @@
         }
       }
     </style>
+    <!-- Meta Pixel: same pixel as src/app/layout.tsx -->
+    <script>
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1366919888153937');
+      fbq('track', 'PageView');
+    </script>
   </head>
   <body>
     <div class="wrap">
@@ -3155,7 +3165,9 @@ Give exactly 5 leaks (most important first), 4-5 channels, 5 ideas, 4 kpis, 3 tr
             page: location.href,
             details: "Audit score: " + scores.overall + "\n" + details,
           }),
-        }).catch(() => {});
+        })
+          .then(() => window.fbq && fbq("track", "Lead", { content_name: "Free Audit" }))
+          .catch(() => {});
       }
 
       function standaloneReport(d) {

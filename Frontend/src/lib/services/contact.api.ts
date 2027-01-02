@@ -1,4 +1,5 @@
 import type Contact from "../models/contact.types";
+import { trackMeta } from "../meta-pixel";
 
 // Web app URL of the script in the "Obsidian Six - Website Leads" Google Sheet.
 // The Free Audit page has its own copy: LEAD_WEBHOOK in public/ai-business-audit.html.
@@ -57,6 +58,8 @@ export async function handleContactUsFormSubmission(
     website: contactUs.companyWebsite || "",
   });
   if (!sent) await sendEmailViaFormSubmit(contactUs);
+  // Only reached when the lead was delivered. A failed backup email throws above.
+  trackMeta("Lead", isPopup ? "Popup" : "Website form");
 }
 
 /**

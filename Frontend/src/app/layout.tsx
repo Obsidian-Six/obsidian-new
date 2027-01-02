@@ -1,4 +1,5 @@
 import FloatingWhatsapp from "./_components/floating-whatsapp";
+import ContactClickTracker from "./_components/contact-click-tracker";
 import Footer from "./_components/footer";
 
 import { Poppins, Inter } from "next/font/google";
@@ -150,6 +151,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <Footer />
         </footer>
         <FloatingWhatsapp />
+        <ContactClickTracker />
         {/* <TabBlurProtection /> */}
       </body>
     </html>
