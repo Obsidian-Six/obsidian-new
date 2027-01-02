@@ -1,0 +1,10 @@
+{
+  "type": "bars",
+  "title": "First-year cost of the same online store",
+  "subtitle": "Example: 150 orders a month, ₹1,000 average order, 60% paid online. Includes 18% GST on build and maintenance.",
+  "items": [
+    {"label": "Shopify Basic, theme-based", "value": 238836, "display": "₹2,38,836"},
+    {"label": "WooCommerce", "value": 284156, "display": "₹2,84,156"},
+    {"label": "Custom-built store", "value": 649128, "display": "₹6,49,128"}
+  ]
+}

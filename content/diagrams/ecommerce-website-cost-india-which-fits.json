@@ -1,0 +1,10 @@
+{
+  "type": "cards",
+  "title": "Which store platform fits your business?",
+  "subtitle": "Start with how you sell, then look at price.",
+  "items": [
+    {"title": "Shopify", "tag": "Most new D2C brands", "points": ["Standard products and checkout", "No developer on call", "You accept a monthly plan and a fee on online sales"]},
+    {"title": "WooCommerce", "tag": "Content-led stores", "points": ["Blogs and guides bring buyers", "You want to choose your own host", "Someone maintains it every month"]},
+    {"title": "Custom", "tag": "Unusual selling rules", "points": ["Dealer pricing or product builders", "Deep ERP or stock links", "Volume that justifies the build"]}
+  ]
+}
